@@ -1,0 +1,772 @@
+[
+  {
+    "hán tự": "姓",
+    "pynin": "xìng",
+    "nghĩa": "họ",
+    "bộ thủ": [
+      "女 (nữ - phụ nữ)",
+      "生 (sinh - sinh ra, sinh sống)"
+    ],
+    "gợi ý cách nhớ": "Họ (姓) lấy theo mẹ (女), người sinh (生) ra mình.",
+    "các từ vựng liên quan": [
+      "您贵姓 (nín guìxìng - quý danh / họ của ngài là gì)",
+      "姓什么 (xìng shénme - họ gì)",
+      "名字 (míngzi - tên)",
+      "叫什么名字 (jiào shénme míngzi - tên là gì)"
+    ]
+  },
+  {
+    "hán tự": "贵",
+    "pynin": "guì",
+    "nghĩa": "quý, đắt, quý giá",
+    "bộ thủ": [
+      "中 (trung - trung tâm, chính giữa)",
+      "一 (nhất - số một)",
+      "贝 (bối - báu vật)"
+    ],
+    "gợi ý cách nhớ": "Vật quý (贵) nằm giữa (中) một đống (一) báu vật (贝).",
+    "các từ vựng liên quan": [
+      "您贵姓 (nín guìxìng - quý danh của ngài)",
+      "太贵了 (tài guì le - đắt quá)",
+      "很贵 (hěn guì - rất đắt)",
+      "便宜 (piányi - rẻ)"
+    ]
+  },
+  {
+    "hán tự": "贵姓",
+    "pynin": "guìxìng",
+    "nghĩa": "quý danh, họ (cách hỏi lịch sự)",
+    "bộ thủ": [
+      "中 (trung - trung tâm, chính giữa)",
+      "一 (nhất - số một)",
+      "贝 (bối - báu vật)",
+      "女 (nữ - phụ nữ)",
+      "生 (sinh - sinh ra, sinh sống)"
+    ],
+    "gợi ý cách nhớ": "Cách hỏi trang trọng, quý giá (贵) về họ (姓) của người đối diện.",
+    "các từ vựng liên quan": [
+      "姓 (xìng - họ)",
+      "姓什么 (xìng shénme - họ gì)",
+      "名字 (míngzi - tên)",
+      "您 (nín - ngài, ông/bà)"
+    ]
+  },
+  {
+    "hán tự": "什么",
+    "pynin": "shénme",
+    "nghĩa": "cái gì, gì",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "十 (thập - số mười)",
+      "丿 (phiệt - nét phẩy)",
+      "丨 (cổn - nét sổ)",
+      "丶 (chủ - nét chấm)",
+      "厶 (tư - riêng tư)"
+    ],
+    "gợi ý cách nhớ": "Người đứng (亻) hỏi thập (十) cái gì của cây mạ (么).",
+    "các từ vựng liên quan": [
+      "做什么 (zuò shénme - làm gì)",
+      "吃什么 (chī shénme - ăn gì)",
+      "姓什么 (xìng shénme - họ gì)",
+      "为什么 (wèishénme - tại sao)"
+    ]
+  },
+  {
+    "hán tự": "阮",
+    "pynin": "Ruǎn",
+    "nghĩa": "họ Nguyễn",
+    "bộ thủ": [
+      "阝 (phụ - đống đất, gò đất)",
+      "二 (nhị - số hai)",
+      "儿 (nhi - trẻ con)"
+    ],
+    "gợi ý cách nhớ": "Người họ Nguyễn (阮) có đống đất (阝) để cho hai (二) đứa nhỏ (儿) chơi.",
+    "các từ vựng liên quan": [
+      "姓 (xìng - họ)",
+      "贵姓 (guìxìng - quý danh, họ)",
+      "名字 (míngzi - tên)",
+      "人 (rén - người)"
+    ]
+  },
+  {
+    "hán tự": "陈",
+    "pynin": "Chén",
+    "nghĩa": "họ Trần",
+    "bộ thủ": [
+      "阝 (phụ - đống đất)",
+      "东 (đông - phía đông)"
+    ],
+    "gợi ý cách nhớ": "Nhà họ Trần (陈) có đống đất (阝) nằm ở phía Đông (东).",
+    "các từ vựng liên quan": [
+      "姓 (xìng - họ)",
+      "贵姓 (guìxìng - quý danh, họ)",
+      "东 (dōng - phía đông)",
+      "东西 (dōngxi - đồ vật)"
+    ]
+  },
+  {
+    "hán tự": "东",
+    "pynin": "dōng",
+    "nghĩa": "phía Đông, Đông",
+    "bộ thủ": [
+      "一 (nhất - nét ngang)",
+      "𠃋 (nét ngang gập móc)",
+      "丨 (cổn - nét sổ)",
+      "小 (tiểu - nhỏ)"
+    ],
+    "gợi ý cách nhớ": "Phía Đông (东) có 14 huyện nhỏ (小).",
+    "các từ vựng liên quan": [
+      "东西 (dōngxi - đồ vật)",
+      "东北 (dōngběi - Đông Bắc)",
+      "东京 (Dōngjīng - Tokyo)",
+      "广东 (Guǎngdōng - Quảng Đông)"
+    ]
+  },
+  {
+    "hán tự": "邓",
+    "pynin": "Dèng",
+    "nghĩa": "họ Đặng",
+    "bộ thủ": [
+      "又 (hựu - lặp đi lặp lại)",
+      "阝 (ấp - đất phong quan, đống đất)"
+    ],
+    "gợi ý cách nhớ": "Nhà họ Đặng (邓) bao đời lặp đi lặp lại (又) đến ở vùng đất phong quan/đống đất (阝).",
+    "các từ vựng liên quan": [
+      "姓 (xìng - họ)",
+      "贵姓 (guìxìng - quý danh, họ)",
+      "名字 (míngzi - tên)",
+      "人 (rén - người)"
+    ]
+  },
+  {
+    "hán tự": "张",
+    "pynin": "Zhāng",
+    "nghĩa": "họ Trương, căng, mở",
+    "bộ thủ": [
+      "弓 (cung - cái cung)",
+      "长 (trường - dài, lớn)"
+    ],
+    "gợi ý cách nhớ": "Nhà họ Trương (张) có cái cung (弓) dài (长).",
+    "các từ vựng liên quan": [
+      "姓 (xìng - họ)",
+      "贵姓 (guìxìng - quý danh, họ)",
+      "名字 (míngzi - tên)",
+      "人 (rén - người)"
+    ]
+  },
+  {
+    "hán tự": "范",
+    "pynin": "Fàn",
+    "nghĩa": "họ Phạm, khuôn mẫu, phạm vi",
+    "bộ thủ": [
+      "艹 (thảo - cỏ)",
+      "氵 (chấm thủy - nước)",
+      "巳 (tị - địa chi thứ 6)"
+    ],
+    "gợi ý cách nhớ": "Nhà họ Phạm (范) có nhiều cỏ (艹), đợi nước (氵) cho máy đốt (巳).",
+    "các từ vựng liên quan": [
+      "姓 (xìng - họ)",
+      "贵姓 (guìxìng - quý danh, họ)",
+      "名字 (míngzi - tên)",
+      "人 (rén - người)"
+    ]
+  },
+  {
+    "hán tự": "雨",
+    "pynin": "yǔ",
+    "nghĩa": "vũ, mưa",
+    "bộ thủ": [
+      "雨 (vũ - mưa)",
+      "一 (nhất - số một)",
+      "丨 (cổn - nét sổ)",
+      "冂 (quynh - biên giới)",
+      "丶 (chủ - nét chấm)"
+    ],
+    "gợi ý cách nhớ": "Nét ngang trên như đám mây, khung cửa/bầu trời bao lấy những hạt mưa rơi xuống.",
+    "các từ vựng liên quan": [
+      "下雨 (xià yǔ - mưa, trời mưa)",
+      "雨天 (yǔtiān - ngày mưa)",
+      "大雨 (dàyǔ - mưa to)",
+      "小雨 (xiǎoyǔ - mưa nhỏ)"
+    ]
+  },
+  {
+    "hán tự": "名字",
+    "pynin": "míngzi",
+    "nghĩa": "tên",
+    "bộ thủ": [
+      "夕 (tịch - đêm tối)",
+      "口 (khẩu - cái miệng)",
+      "宀 (miên - mái nhà)",
+      "子 (tử - con trai)"
+    ],
+    "gợi ý cách nhớ": "Danh xưng (名) và chữ viết (字) định danh một người chính là tên.",
+    "các từ vựng liên quan": [
+      "叫什么名字 (jiào shénme míngzi - tên là gì)",
+      "姓 (xìng - họ)",
+      "汉字 (hànzì - chữ Hán)",
+      "叫 (jiào - gọi, tên là)"
+    ]
+  },
+  {
+    "hán tự": "名",
+    "pynin": "míng",
+    "nghĩa": "danh, tên, tên gọi",
+    "bộ thủ": [
+      "夕 (tịch - đêm tối)",
+      "口 (khẩu - cái miệng)"
+    ],
+    "gợi ý cách nhớ": "Muốn biết tên (名) thì đợi đêm (夕) mở miệng (口) hỏi.",
+    "các từ vựng liên quan": [
+      "名字 (míngzi - tên)",
+      "有名 (yǒumíng - nổi tiếng)",
+      "名片 (míngpiàn - danh thiếp)",
+      "姓名 (xìngmíng - họ tên)"
+    ]
+  },
+  {
+    "hán tự": "字",
+    "pynin": "zì",
+    "nghĩa": "tự, chữ, chữ viết",
+    "bộ thủ": [
+      "宀 (miên - mái nhà)",
+      "子 (tử - con trai)"
+    ],
+    "gợi ý cách nhớ": "Dưới mái nhà (宀) có đứa con trai (子) đang học chữ (字).",
+    "các từ vựng liên quan": [
+      "汉字 (hànzì - chữ Hán)",
+      "名字 (míngzi - tên)",
+      "写字 (xiě zì - viết chữ)",
+      "生字 (shēngzì - từ mới)"
+    ]
+  },
+  {
+    "hán tự": "汉字",
+    "pynin": "hànzì",
+    "nghĩa": "chữ Hán",
+    "bộ thủ": [
+      "氵 (chấm thủy - nước)",
+      "又 (hựu - lặp đi lặp lại)",
+      "宀 (miên - mái nhà)",
+      "子 (tử - con trai)"
+    ],
+    "gợi ý cách nhớ": "Chữ viết (字) của người Hán (汉) chính là chữ Hán.",
+    "các từ vựng liên quan": [
+      "字 (zì - chữ)",
+      "名字 (míngzi - tên)",
+      "写汉字 (xiě hànzì - viết chữ Hán)",
+      "汉语 (Hànyǔ - tiếng Hán, tiếng Trung)"
+    ]
+  },
+  {
+    "hán tự": "叫",
+    "pynin": "jiào",
+    "nghĩa": "gọi, gọi là, tên là",
+    "bộ thủ": [
+      "口 (khẩu - miệng)",
+      "丩 (củ - dây leo, quấn lại)"
+    ],
+    "gợi ý cách nhớ": "Muốn gọi (叫) thì mở miệng (口) gần bốn lần.",
+    "các từ vựng liên quan": [
+      "叫什么名字 (jiào shénme míngzi - tên là gì)",
+      "叫做 (jiàozuò - gọi là)",
+      "叫醒 (jiàoxǐng - gọi dậy, đánh thức)",
+      "名字 (míngzi - tên)"
+    ]
+  },
+  {
+    "hán tự": "岁",
+    "pynin": "suì",
+    "nghĩa": "tuổi",
+    "bộ thủ": [
+      "山 (sơn - núi)",
+      "夕 (tịch - đêm tối)"
+    ],
+    "gợi ý cách nhớ": "Muốn biết tuổi (岁) thì lên núi (山) vào đêm tối (夕).",
+    "các từ vựng liên quan": [
+      "几岁 (jǐ suì - mấy tuổi)",
+      "多大 (duō dà - bao nhiêu tuổi / lớn cỡ nào)",
+      "今年几岁 (jīnnián jǐ suì - năm nay mấy tuổi)",
+      "岁数 (suìshu - số tuổi)"
+    ]
+  },
+  {
+    "hán tự": "越",
+    "pynin": "yuè",
+    "nghĩa": "họ Việt, vượt qua, càng",
+    "bộ thủ": [
+      "走 (tẩu - đi, chạy)",
+      "戉 (việt - rìu chiến)"
+    ],
+    "gợi ý cách nhớ": "Người Việt (越) có tính thích đi (走) cầm mác (戉).",
+    "các từ vựng liên quan": [
+      "越南 (Yuènán - Việt Nam)",
+      "越来越好 (yuèláiyuè hǎo - càng ngày càng tốt)",
+      "跨越 (kuàyuè - vượt qua)",
+      "超越 (chāoyuè - vượt trội)"
+    ]
+  },
+  {
+    "hán tự": "南",
+    "pynin": "nán",
+    "nghĩa": "nam, phía nam",
+    "bộ thủ": [
+      "十 (thập - số 10)",
+      "冂 (quynh - biên giới)",
+      "丶 (chủ - bạt ngựa)",
+      "干 (can - thiên can)"
+    ],
+    "gợi ý cách nhớ": "Phía Nam (南) với mười (十) biên giới (冂) và tám (丶) thiên can (干).",
+    "các từ vựng liên quan": [
+      "越南 (Yuènán - Việt Nam)",
+      "南方 (nánfāng - phương nam, miền nam)",
+      "南部 (nánbù - miền nam, phía nam)",
+      "东南 (dōngnán - đông nam)"
+    ]
+  },
+  {
+    "hán tự": "越南",
+    "pynin": "Yuènán",
+    "nghĩa": "Việt Nam",
+    "bộ thủ": [
+      "走 (tẩu - đi, chạy)",
+      "戉 (việt - rìu chiến)",
+      "十 (thập - số 10)",
+      "冂 (quynh - biên giới)",
+      "丶 (chủ - bạt ngựa)",
+      "干 (can - thiên can)"
+    ],
+    "gợi ý cách nhớ": "Ghép hai chữ 越 và 南 tạo thành tên nước Việt Nam.",
+    "các từ vựng liên quan": [
+      "越 (yuè - Việt)",
+      "南 (nán - phía nam)",
+      "中国 (Zhōngguó - Trung Quốc)",
+      "国家 (guójiā - quốc gia, đất nước)"
+    ]
+  },
+  {
+    "hán tự": "学习",
+    "pynin": "xuéxí",
+    "nghĩa": "học tập",
+    "bộ thủ": [
+      "⺌ / 小 (tiểu - nhỏ)",
+      "冖 (mịch - trùm khăn lên)",
+      "子 (tử - con trai)",
+      "羽 (vũ - lông vũ)"
+    ],
+    "gợi ý cách nhớ": "Học (学) hỏi và luyện tập (习) thường xuyên chính là học tập.",
+    "các từ vựng liên quan": [
+      "学生 (xuésheng - học sinh, sinh viên)",
+      "学校 (xuéxiào - trường học)",
+      "学汉语 (xué Hànyǔ - học tiếng Hán)",
+      "努力学习 (nǔlì xuéxí - chăm chỉ học tập)"
+    ]
+  },
+  {
+    "hán tự": "介绍自己",
+    "pynin": "jièshào zìjǐ",
+    "nghĩa": "giới thiệu bản thân",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "介 (giới - môi giới, giáp giới)",
+      "绍 (thiệu - nối tiếp)",
+      "自 (tự - bản thân)",
+      "己 (kỷ - chính mình)"
+    ],
+    "gợi ý cách nhớ": "Giới thiệu (介绍) về bản thân (自己) mình cho người khác biết.",
+    "các từ vựng liên quan": [
+      "自己 (zìjǐ - tự mình, bản thân)",
+      "名字 (míngzi - tên)",
+      "认识 (rènshi - quen, biết)",
+      "朋友 (péngyou - bạn bè)"
+    ]
+  },
+  {
+    "hán tự": "认识",
+    "pynin": "rènshi",
+    "nghĩa": "nhận biết, quen biết, biết",
+    "bộ thủ": [
+      "讠 (ngôn - lời nói)",
+      "人 (nhân - người)",
+      "卩 (tiết - đốt tre, ấn tín)"
+    ],
+    "gợi ý cách nhớ": "Dùng lời nói (讠) trao đổi và ghi nhớ (识) để quen biết, nhận ra nhau.",
+    "các từ vựng liên quan": [
+      "认识你很高兴 (rènshi nǐ hěn gāoxìng - rất vui được làm quen với bạn)",
+      "见面 (jiànmiàn - gặp mặt)",
+      "知道 (zhīdao - biết)",
+      "朋友 (péngyou - bạn bè)"
+    ]
+  },
+  {
+    "hán tự": "高兴",
+    "pynin": "gāoxìng",
+    "nghĩa": "vui mừng, vui vẻ, phấn khởi",
+    "bộ thủ": [
+      "亠 (đầu - chấm đầu)",
+      "口 (khẩu - miệng)",
+      "小 (tiểu - nhỏ)",
+      "一 (nhất - số một)",
+      "八 (bát - tám)"
+    ],
+    "gợi ý cách nhớ": "Lòng hân hoan, hứng khởi (兴) vươn cao (高) lên tạo nên niềm vui mừng.",
+    "các từ vựng liên quan": [
+      "很高兴 (hěn gāoxìng - rất vui)",
+      "认识你很高兴 (rènshi nǐ hěn gāoxìng - rất vui được làm quen với bạn)",
+      "开心 (kāixīn - vui vẻ)",
+      "高兴极了 (gāoxìng jí le - vui cực kỳ)"
+    ]
+  },
+  {
+    "hán tự": "发音",
+    "pynin": "fāyīn",
+    "nghĩa": "phát âm",
+    "bộ thủ": [
+      "癶 (bát tréo - chân giang ra)",
+      "又 (hựu - lặp đi lặp lại)",
+      "立 (lập - đứng)",
+      "日 (nhật - mặt trời)"
+    ],
+    "gợi ý cách nhớ": "Phát (发) ra âm thanh (音) chuẩn xác khi luyện nói tiếng Hán.",
+    "các từ vựng liên quan": [
+      "音 (yīn - âm, âm thanh)",
+      "读音 (dúyīn - cách đọc, phát âm)",
+      "汉字 (hànzì - chữ Hán)",
+      "汉语 (Hànyǔ - tiếng Hán)"
+    ]
+  },
+  {
+    "hán tự": "发",
+    "pynin": "fā",
+    "nghĩa": "phân phát, phát sinh, phát ra",
+    "bộ thủ": [
+      "癶 (bát tréo - chân giang ra)",
+      "又 (hựu - lặp đi lặp lại)"
+    ],
+    "gợi ý cách nhớ": "Phát (发) âm thanh gọi vài (丶) bạn tốt (友) đến nghe.",
+    "các từ vựng liên quan": [
+      "发音 (fāyīn - phát âm)",
+      "发生 (fāshēng - phát sinh, xảy ra)",
+      "出发 (chūfā - xuất phát)",
+      "发现 (fāxiàn - phát hiện)"
+    ]
+  },
+  {
+    "hán tự": "发生",
+    "pynin": "fāshēng",
+    "nghĩa": "phát sinh, xảy ra",
+    "bộ thủ": [
+      "癶 (bát tréo - chân giang ra)",
+      "又 (hựu - lặp đi lặp lại)",
+      "生 (sinh - sinh ra, sinh sống)"
+    ],
+    "gợi ý cách nhớ": "Sự việc nảy sinh, bắt đầu (发) và xuất hiện (生) chính là xảy ra.",
+    "các từ vựng liên quan": [
+      "发 (fā - phát sinh, phát ra)",
+      "生 (shēng - sinh ra)",
+      "发生什么事了 (fāshēng shénme shì le - xảy ra chuyện gì rồi)",
+      "生活 (shēnghuó - cuộc sống)"
+    ]
+  },
+  {
+    "hán tự": "音",
+    "pynin": "yīn",
+    "nghĩa": "âm, âm thanh",
+    "bộ thủ": [
+      "立 (lập - đứng)",
+      "日 (nhật - mặt trời)"
+    ],
+    "gợi ý cách nhớ": "Đứng (立) ngay mặt trời (日) sẽ phát ra âm thanh (音).",
+    "các từ vựng liên quan": [
+      "发音 (fāyīn - phát âm)",
+      "音乐 (yīnyuè - âm nhạc)",
+      "声音 (shēngyīn - âm thanh, tiếng)",
+      "读音 (dúyīn - cách đọc)"
+    ]
+  },
+  {
+    "hán tự": "语法",
+    "pynin": "yǔfǎ",
+    "nghĩa": "ngữ pháp",
+    "bộ thủ": [
+      "讠 (ngôn - lời nói)",
+      "五 (ngũ - số năm)",
+      "口 (khẩu - miệng)",
+      "氵 (chấm thủy - nước)",
+      "去 (khứ - đi)"
+    ],
+    "gợi ý cách nhớ": "Quy tắc, phép tắc (法) sắp xếp lời nói, ngôn ngữ (语) chính là ngữ pháp.",
+    "các từ vựng liên quan": [
+      "汉语 (Hànyǔ - tiếng Hán)",
+      "发音 (fāyīn - phát âm)",
+      "学习 (xuéxí - học tập)",
+      "书 (shū - sách)"
+    ]
+  },
+  {
+    "hán tự": "书",
+    "pynin": "shū",
+    "nghĩa": "sách, thư",
+    "bộ thủ": [
+      "乛 / 𠃋 (nét ngang gập)",
+      "丨 (cổn - nét sổ)",
+      "丶 (chủ - nét chấm)"
+    ],
+    "gợi ý cách nhớ": "Những trang sách gập lại có đường gáy sổ thẳng và dấu chấm đánh dấu.",
+    "các từ vựng liên quan": [
+      "看书 (kàn shū - đọc sách)",
+      "读书 (dú shū - đọc sách, đi học)",
+      "书包 (shūbāo - cặp sách)",
+      "图书馆 (túshūguǎn - thư viện)"
+    ]
+  },
+  {
+    "hán tự": "杂",
+    "pynin": "zá",
+    "nghĩa": "tạp, hỗn hợp, linh tinh",
+    "bộ thủ": [
+      "九 (cửu - số chín)",
+      "一 (nhất - số một)",
+      "小 (tiểu - nhỏ)"
+    ],
+    "gợi ý cách nhớ": "Có 9 (九) cái giá nhỏ (一, 小) tạo thành sự pha trộn, lẫn lộn (杂).",
+    "các từ vựng liên quan": [
+      "杂志 (zázhì - tạp chí)",
+      "复杂 (fùzá - phức tạp)",
+      "杂货 (záhuò - hàng tạp hóa)",
+      "志 (zhì - chí, chí hướng)"
+    ]
+  },
+  {
+    "hán tự": "志",
+    "pynin": "zhì",
+    "nghĩa": "chí, chí hướng, ý chí",
+    "bộ thủ": [
+      "士 (sĩ - kẻ sĩ)",
+      "心 (tâm - tấm lòng)"
+    ],
+    "gợi ý cách nhớ": "Có chí (志) thì sẽ là kẻ sĩ (士) và có tâm (心).",
+    "các từ vựng liên quan": [
+      "杂志 (zázhì - tạp chí)",
+      "同志 (tóngzhì - đồng chí)",
+      "志愿 (zhìyuàn - nguyện vọng, tình nguyện)",
+      "志气 (zhìqì - chí khí)"
+    ]
+  },
+  {
+    "hán tự": "胡志明",
+    "pynin": "Hú Zhìmíng",
+    "nghĩa": "Hồ Chí Minh (Bác Hồ Chí Minh)",
+    "bộ thủ": [
+      "古 (cổ - cổ xưa)",
+      "月 (nguyệt - mặt trăng)",
+      "士 (sĩ - kẻ sĩ)",
+      "心 (tâm - tấm lòng)",
+      "日 (nhật - mặt trời)"
+    ],
+    "gợi ý cách nhớ": "Tên lãnh tụ Hồ Chí Minh gắn với chí hướng lớn (志) và ánh sáng rạng rỡ (明).",
+    "các từ vựng liên quan": [
+      "越南 (Yuènán - Việt Nam)",
+      "名字 (míngzi - tên)",
+      "杂志 (zázhì - tạp chí)",
+      "人 (rén - người)"
+    ]
+  },
+  {
+    "hán tự": "杂志",
+    "pynin": "zázhì",
+    "nghĩa": "tạp chí",
+    "bộ thủ": [
+      "九 (cửu - số chín)",
+      "一 (nhất - số một)",
+      "小 (tiểu - nhỏ)",
+      "士 (sĩ - kẻ sĩ)",
+      "心 (tâm - tấm lòng)"
+    ],
+    "gợi ý cách nhớ": "Tập hợp nhiều nội dung phong phú (杂) và chí hướng/chuyên mục (志) xuất bản định kỳ chính là tạp chí.",
+    "các từ vựng liên quan": [
+      "看杂志 (kàn zázhì - đọc tạp chí)",
+      "书 (shū - sách)",
+      "报纸 (bàozhǐ - báo chí)",
+      "杂 (zá - tạp, lẫn lộn)"
+    ]
+  },
+  {
+    "hán tự": "报",
+    "pynin": "bào",
+    "nghĩa": "báo, báo cáo, báo chí",
+    "bộ thủ": [
+      "扌 (thủ - tay)",
+      "卩 (tiết - đốt tre)",
+      "又 (hựu - lặp đi lặp lại)"
+    ],
+    "gợi ý cách nhớ": "Báo (报) khi đọc phải dùng tay trái (扌) làm từ đốt tre (卩) có thể lặp lại (又).",
+    "các từ vựng liên quan": [
+      "报纸 (bàozhǐ - báo chí)",
+      "报告 (bàogào - báo cáo)",
+      "看报 (kàn bào - đọc báo)",
+      "杂志 (zázhì - tạp chí)"
+    ]
+  },
+  {
+    "hán tự": "纸",
+    "pynin": "zhǐ",
+    "nghĩa": "giấy",
+    "bộ thủ": [
+      "纟 (mịch - sợi tơ nhỏ)",
+      "氏 (thị - họ Thị)"
+    ],
+    "gợi ý cách nhớ": "Giấy (纸) làm từ sợi tơ nhỏ (纟) bởi cô gái họ Thị (氏).",
+    "các từ vựng liên quan": [
+      "报纸 (bàozhǐ - báo chí)",
+      "纸张 (zhǐzhāng - giấy, tờ giấy)",
+      "白纸 (báizhǐ - giấy trắng)",
+      "书 (shū - sách)"
+    ]
+  },
+  {
+    "hán tự": "报纸",
+    "pynin": "bàozhǐ",
+    "nghĩa": "báo chí, tờ báo",
+    "bộ thủ": [
+      "扌 (thủ - tay)",
+      "卩 (tiết - đốt tre)",
+      "又 (hựu - lặp đi lặp lại)",
+      "纟 (mịch - sợi tơ nhỏ)",
+      "氏 (thị - họ Thị)"
+    ],
+    "gợi ý cách nhớ": "Báo (报) in trên giấy (纸) tạo thành báo chí, tờ báo.",
+    "các từ vựng liên quan": [
+      "看报纸 (kàn bàozhǐ - đọc báo)",
+      "杂志 (zázhì - tạp chí)",
+      "书 (shū - sách)",
+      "纸 (zhǐ - giấy)"
+    ]
+  },
+  {
+    "hán tự": "朋",
+    "pynin": "péng",
+    "nghĩa": "bằng, bằng hữu, bạn bè",
+    "bộ thủ": [
+      "月 (nguyệt - mặt trăng / đôi trăng)"
+    ],
+    "gợi ý cách nhớ": "Bằng hữu như đôi trăng (朋) bên nhau.",
+    "các từ vựng liên quan": [
+      "朋友 (péngyou - bạn bè)",
+      "好朋友 (hǎo péngyou - bạn tốt)",
+      "男朋友 (nán péngyou - bạn trai)",
+      "女朋友 (nǚ péngyou - bạn gái)"
+    ]
+  },
+  {
+    "hán tự": "友",
+    "pynin": "yǒu",
+    "nghĩa": "hữu, bạn bè, thân thiện",
+    "bộ thủ": [
+      "一 (nhất - số một)",
+      "丿 (phiệt - nét phẩy)",
+      "又 (hựu - tay phải / lặp lại)"
+    ],
+    "gợi ý cách nhớ": "Người bạn thân thiết luôn đưa tay (又) hỗ trợ, đồng hành cùng nhau.",
+    "các từ vựng liên quan": [
+      "朋友 (péngyou - bạn bè)",
+      "好朋友 (hǎo péngyou - bạn tốt)",
+      "友好 (yǒuhǎo - hữu nghị, thân thiện)",
+      "友爱 (yǒu'ài - thân ái)"
+    ]
+  },
+  {
+    "hán tự": "朋友",
+    "pynin": "péngyou",
+    "nghĩa": "bạn bè",
+    "bộ thủ": [
+      "月 (nguyệt - mặt trăng / đôi trăng)",
+      "一 (nhất - số một)",
+      "丿 (phiệt - nét phẩy)",
+      "又 (hựu - tay phải)"
+    ],
+    "gợi ý cách nhớ": "Rủ bạn (朋友) đi đứng dậy ở trên mặt trăng.",
+    "các từ vựng liên quan": [
+      "好朋友 (hǎo péngyou - bạn tốt)",
+      "男朋友 (nán péngyou - bạn trai)",
+      "女朋友 (nǚ péngyou - bạn gái)",
+      "认识 (rènshi - quen biết)"
+    ]
+  },
+  {
+    "hán tự": "的",
+    "pynin": "de",
+    "nghĩa": "trợ từ (của)",
+    "bộ thủ": [
+      "白 (bạch - trắng)",
+      "勺 (chước - bao bọc)",
+      "丶 (chủ - chấm)"
+    ],
+    "gợi ý cách nhớ": "Trợ từ 的 (de) bao thích màu trắng (白) và bao bọc (勺) và chấm (丶).",
+    "các từ vựng liên quan": [
+      "我的 (wǒ de - của tôi)",
+      "你的 (nǐ de - của bạn)",
+      "他的 (tā de - của anh ấy)",
+      "好的 (hǎo de - được thôi, vâng)"
+    ]
+  },
+  {
+    "hán tự": "好朋友",
+    "pynin": "hǎo péngyou",
+    "nghĩa": "bạn tốt",
+    "bộ thủ": [
+      "女 (nữ - phụ nữ)",
+      "子 (tử - con trai)",
+      "月 (nguyệt - mặt trăng)",
+      "一 (nhất - số một)",
+      "丿 (phiệt - nét phẩy)",
+      "又 (hựu - tay phải)"
+    ],
+    "gợi ý cách nhớ": "Người bạn (朋友) gắn bó, tốt đẹp (好) với mình chính là bạn tốt.",
+    "các từ vựng liên quan": [
+      "朋友 (péngyou - bạn bè)",
+      "男朋友 (nán péngyou - bạn trai)",
+      "女朋友 (nǚ péngyou - bạn gái)",
+      "很好 (hěn hǎo - rất tốt)"
+    ]
+  },
+  {
+    "hán tự": "男朋友",
+    "pynin": "nán péngyou",
+    "nghĩa": "bạn trai",
+    "bộ thủ": [
+      "田 (điền - ruộng)",
+      "力 (lực - sức lực)",
+      "月 (nguyệt - mặt trăng)",
+      "一 (nhất - số một)",
+      "丿 (phiệt - nét phẩy)",
+      "又 (hựu - tay phải)"
+    ],
+    "gợi ý cách nhớ": "Người bạn (朋友) là nam giới (男) chính là bạn trai.",
+    "các từ vựng liên quan": [
+      "女朋友 (nǚ péngyou - bạn gái)",
+      "朋友 (péngyou - bạn bè)",
+      "好朋友 (hǎo péngyou - bạn tốt)",
+      "男人 (nánrén - đàn ông)"
+    ]
+  },
+  {
+    "hán tự": "女朋友",
+    "pynin": "nǚ péngyou",
+    "nghĩa": "bạn gái",
+    "bộ thủ": [
+      "女 (nữ - phụ nữ)",
+      "月 (nguyệt - mặt trăng)",
+      "一 (nhất - số một)",
+      "丿 (phiệt - nét phẩy)",
+      "又 (hựu - tay phải)"
+    ],
+    "gợi ý cách nhớ": "Người bạn (朋友) là nữ giới (女) chính là bạn gái.",
+    "các từ vựng liên quan": [
+      "男朋友 (nán péngyou - bạn trai)",
+      "朋友 (péngyou - bạn bè)",
+      "好朋友 (hǎo péngyou - bạn tốt)",
+      "女人 (nǚrén - phụ nữ)"
+    ]
+  }
+]

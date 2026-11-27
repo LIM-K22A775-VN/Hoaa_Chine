@@ -1,0 +1,828 @@
+[
+  {
+    "hán tự": "生日",
+    "pynin": "shēngrì",
+    "nghĩa": "sinh nhật",
+    "bộ thủ": [
+      "生 (sinh - sinh ra, sinh sống)",
+      "日 (nhật - ngày, mặt trời)"
+    ],
+    "gợi ý cách nhớ": "Ngày (日) đánh dấu sự ra đời, sinh ra (生) của một người chính là sinh nhật.",
+    "các từ vựng liên quan": [
+      "生日快乐 (shēngrì kuàilè - chúc mừng sinh nhật)",
+      "过生日 (guò shēngrì - đón sinh nhật)",
+      "出生 (chūshēng - sinh ra, chào đời)",
+      "节日 (jiérì - ngày lễ)"
+    ]
+  },
+  {
+    "hán tự": "生",
+    "pynin": "shēng",
+    "nghĩa": "sinh, sinh ra, sinh sống",
+    "bộ thủ": [
+      "生 (sinh - sinh ra, sinh sống)",
+      "丿 (phiệt - nét phẩy)",
+      "土 (thổ - đất)",
+      "一 (nhất - số một)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Cây mầm vươn lên từ mặt đất (土) và phát triển sinh sôi nảy nở.",
+    "các từ vựng liên quan": [
+      "生日 (shēngrì - sinh nhật)",
+      "学生 (xuésheng - học sinh, sinh viên)",
+      "生活 (shēnghuó - cuộc sống, sinh hoạt)",
+      "先生 (xiānsheng - tiên sinh, ông, anh)"
+    ]
+  },
+  {
+    "hán tự": "号",
+    "pynin": "hào",
+    "nghĩa": "ngày (trong tháng), số, hiệu",
+    "bộ thủ": [
+      "口 (khẩu - miệng)",
+      "丂 (khảo - khí uất kết)",
+      "一 (nhất - số một)",
+      "𠃋 (nét ngang gập móc)"
+    ],
+    "gợi ý cách nhớ": "Miệng (口) cất tiếng gọi hoặc đọc lên con số, ngày hiệu (丂) rõ ràng.",
+    "các từ vựng liên quan": [
+      "几号 (jǐ hào - ngày mùng mấy, số mấy)",
+      "今天几号 (jīntiān jǐ hào - hôm nay ngày mấy)",
+      "号码 (hàomǎ - dãy số, số hiệu)",
+      "手机号 (shǒujīhào - số điện thoại)"
+    ]
+  },
+  {
+    "hán tự": "昨天",
+    "pynin": "zuótiān",
+    "nghĩa": "hôm qua",
+    "bộ thủ": [
+      "日 (nhật - ngày, mặt trời)",
+      "乍 (sạ - bỗng nhiên)",
+      "丿 (phiệt - nét phẩy)",
+      "一 (nhất - số một)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Ngày (天) hôm qua (昨) trôi qua bỗng nhiên (乍) dưới ánh mặt trời (日).",
+    "các từ vựng liên quan": [
+      "今天 (jīntiān - hôm nay)",
+      "明天 (míngtiān - ngày mai)",
+      "昨天晚上 (zuótiān wǎnshang - tối hôm qua)",
+      "前天 (qiántiān - hôm kia)"
+    ]
+  },
+  {
+    "hán tự": "昨",
+    "pynin": "zuó",
+    "nghĩa": "hôm qua, vừa qua",
+    "bộ thủ": [
+      "日 (nhật - ngày, mặt trời)",
+      "乍 (sạ - bỗng nhiên)"
+    ],
+    "gợi ý cách nhớ": "Ngày (日) hôm qua trôi qua thật nhanh như bỗng nhiên (乍).",
+    "các từ vựng liên quan": [
+      "昨天 (zuótiān - hôm qua)",
+      "昨晚 (zuówǎn - tối hôm qua)",
+      "昨夜 (zuóyè - đêm qua)",
+      "昨日 (zuórì - ngày hôm qua)"
+    ]
+  },
+  {
+    "hán tự": "昨天",
+    "pynin": "zuótiān",
+    "nghĩa": "hôm qua",
+    "bộ thủ": [
+      "日 (nhật - ngày, mặt trời)",
+      "乍 (sạ - bỗng nhiên)",
+      "丿 (phiệt - nét phẩy)",
+      "一 (nhất - số một)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Mặt trời (日) bỗng nhiên (乍) chuyển sang hôm qua (昨天).",
+    "các từ vựng liên quan": [
+      "今天 (jīntiān - hôm nay)",
+      "明天 (míngtiān - ngày mai)",
+      "昨天晚上 (zuótiān wǎnshang - tối hôm qua)",
+      "前天 (qiántiān - hôm kia)"
+    ]
+  },
+  {
+    "hán tự": "今天",
+    "pynin": "jīntiān",
+    "nghĩa": "hôm nay",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "丶 (chủ - chấm)",
+      "乛 / 𠃋 (nét ngang gập)",
+      "一 (nhất - số một)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Thời nay (今) có ngày/trời (天) hiện tại chính là hôm nay.",
+    "các từ vựng liên quan": [
+      "明天 (míngtiān - ngày mai)",
+      "昨天 (zuótiān - hôm qua)",
+      "今天晚上 (jīntiān wǎnshang - tối hôm nay)",
+      "今天几号 (jīntiān jǐ hào - hôm nay mùng mấy)"
+    ]
+  },
+  {
+    "hán tự": "明天",
+    "pynin": "míngtiān",
+    "nghĩa": "ngày mai",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "月 (nguyệt - mặt trăng)",
+      "一 (nhất - số một)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Ánh sáng (明) của ngày/trời (天) tiếp theo chính là ngày mai.",
+    "các từ vựng liên quan": [
+      "今天 (jīntiān - hôm nay)",
+      "昨天 (zuótiān - hôm qua)",
+      "明天见 (míngtiān jiàn - ngày mai gặp lại)",
+      "明天上午 (míngtiān shàngwǔ - sáng mai)"
+    ]
+  },
+  {
+    "hán tự": "星期",
+    "pynin": "xīngqī",
+    "nghĩa": "tuần, thứ",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "生 (sinh - sinh ra, sinh sống)",
+      "其 (kỳ - ấy, kia)",
+      "月 (nguyệt - mặt trăng)"
+    ],
+    "gợi ý cách nhớ": "Ngôi sao (星) do mặt trời (日) sinh (生) ra, kết hợp cùng chu kỳ (期) trăng sao tạo nên tuần lễ.",
+    "các từ vựng liên quan": [
+      "星期一 (xīngqīyī - thứ hai)",
+      "星期五 (xīngqīwǔ - thứ sáu)",
+      "星期六 (xīngqīliù - thứ bảy)",
+      "星期天 (xīngqītiān - chủ nhật)"
+    ]
+  },
+  {
+    "hán tự": "星",
+    "pynin": "xīng",
+    "nghĩa": "tinh, sao, ngôi sao",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "生 (sinh - sinh ra, sinh sống)",
+      "丿 (phiệt - nét phẩy)",
+      "土 (thổ - đất)",
+      "一 (nhất - số một)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Ngôi sao (星) do mặt trời (日) sinh (生) ra.",
+    "các từ vựng liên quan": [
+      "星期 (xīngqī - tuần, thứ)",
+      "星星 (xīngxing - ngôi sao)",
+      "卫星 (wèixīng - vệ tinh)",
+      "行星 (xíngxīng - hành tinh)"
+    ]
+  },
+  {
+    "hán tự": "期",
+    "pynin": "qī",
+    "nghĩa": "kỳ, kỳ hạn, thời kỳ",
+    "bộ thủ": [
+      "其 (kỳ - ấy, kia)",
+      "月 (nguyệt - mặt trăng)"
+    ],
+    "gợi ý cách nhớ": "Mắt dị (其) đến mặt trăng (月) làm kỳ (期).",
+    "các từ vựng liên quan": [
+      "星期 (xīngqī - tuần, thứ)",
+      "期末 (qīmò - cuối kỳ)",
+      "日期 (rìqī - ngày tháng)",
+      "假期 (jiàqī - kỳ nghỉ)"
+    ]
+  },
+  {
+    "hán tự": "星期天",
+    "pynin": "xīngqītiān",
+    "nghĩa": "chủ nhật",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "生 (sinh - sinh ra, sinh sống)",
+      "其 (kỳ - ấy, kia)",
+      "月 (nguyệt - mặt trăng)",
+      "一 (nhất - số một)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Ngày cuối tuần (星期) gắn với trời (天) xanh rạng rỡ chính là chủ nhật.",
+    "các từ vựng liên quan": [
+      "星期日 (xīngqīrì - chủ nhật)",
+      "星期六 (xīngqīliù - thứ bảy)",
+      "星期 (xīngqī - tuần, thứ)",
+      "今天星期天 (jīntiān xīngqītiān - hôm nay là chủ nhật)"
+    ]
+  },
+  {
+    "hán tự": "几",
+    "pynin": "jǐ",
+    "nghĩa": "mấy, vài",
+    "bộ thủ": [
+      "几 (kỷ - ghế đẩu nhỏ)"
+    ],
+    "gợi ý cách nhớ": "Giống hình chiếc ghế đẩu nhỏ cong nhẹ, thường dùng để hỏi số lượng ít (mấy, vài).",
+    "các từ vựng liên quan": [
+      "几个 (jǐ ge - mấy cái / mấy người)",
+      "几号 (jǐ hào - ngày mùng mấy)",
+      "几月 (jǐ yuè - tháng mấy)",
+      "几点 (jǐ diǎn - mấy giờ)"
+    ]
+  },
+  {
+    "hán tự": "那",
+    "pynin": "nà",
+    "nghĩa": "kia, đó (chỉ người, vật ở xa)",
+    "bộ thủ": [
+      "刀 (đao - con dao)",
+      "二 (nhị - số 2)",
+      "阝 (ấp - vùng đất phong quan)"
+    ],
+    "gợi ý cách nhớ": "Dùng con dao (刀) vạch hai (二) nét phân chia vùng đất (阝) ở xa kia.",
+    "các từ vựng liên quan": [
+      "那儿 (nàr - chỗ đó, đằng đó)",
+      "那里 (nàli - chỗ đó, đằng đó)",
+      "那个 (nàge - cái kia, người kia)",
+      "那些 (nàxiē - những cái kia)"
+    ]
+  },
+  {
+    "hán tự": "那儿",
+    "pynin": "nàr",
+    "nghĩa": "chỗ đó, đằng đó",
+    "bộ thủ": [
+      "刀 (đao - con dao)",
+      "二 (nhị - số 2)",
+      "阝 (ấp - vùng đất phong quan)",
+      "儿 (nhi - trẻ nhỏ)"
+    ],
+    "gợi ý cách nhớ": "Ghép từ chỉ đằng xa (那) với hậu tố chỉ nơi chốn (儿) tạo thành chỗ đó.",
+    "các từ vựng liên quan": [
+      "那里 (nàli - chỗ đó, đằng đó)",
+      "这儿 (zhèr - chỗ này, đằng này)",
+      "去那儿 (qù nàr - đi đằng đó)",
+      "哪儿 (nǎr - đâu, chỗ nào)"
+    ]
+  },
+  {
+    "hán tự": "那里",
+    "pynin": "nàli",
+    "nghĩa": "chỗ đó, đằng đó",
+    "bộ thủ": [
+      "刀 (đao - con dao)",
+      "二 (nhị - số 2)",
+      "阝 (ấp - vùng đất phong quan)",
+      "里 (lý - dặm, bên trong)"
+    ],
+    "gợi ý cách nhớ": "Vùng đất, khu vực ở phía xa kia (那) bên trong (里) chính là chỗ đó.",
+    "các từ vựng liên quan": [
+      "那儿 (nàr - chỗ đó, đằng đó)",
+      "这里 (zhèli - chỗ này, ở đây)",
+      "去那里 (qù nàli - đi chỗ đó)",
+      "哪里 (nǎli - đâu, chỗ nào)"
+    ]
+  },
+  {
+    "hán tự": "哪",
+    "pynin": "nǎ",
+    "nghĩa": "nào, cái nào",
+    "bộ thủ": [
+      "口 (khẩu - miệng)",
+      "刀 (đao - con dao)",
+      "二 (nhị - số 2)",
+      "阝 (ấp - vùng đất phong quan)"
+    ],
+    "gợi ý cách nhớ": "Mở miệng (口) hỏi về sự lựa chọn trong những khu vực/đối tượng (那) là cái nào.",
+    "các từ vựng liên quan": [
+      "哪个 (nǎge - cái nào, người nào)",
+      "哪天 (nǎtiān - ngày nào)",
+      "哪儿 (nǎr - chỗ nào, đâu)",
+      "哪里 (nǎli - chỗ nào, đâu)"
+    ]
+  },
+  {
+    "hán tự": "哪一天",
+    "pynin": "nǎ yì tiān",
+    "nghĩa": "ngày nào",
+    "bộ thủ": [
+      "口 (khẩu - miệng)",
+      "刀 (đao - con dao)",
+      "二 (nhị - số 2)",
+      "阝 (ấp - vùng đất phong quan)",
+      "一 (nhất - số một)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Dùng từ hỏi nào (哪) kết hợp với một ngày (一天) để hỏi về một ngày cụ thể nào đó.",
+    "các từ vựng liên quan": [
+      "哪天 (nǎtiān - ngày nào)",
+      "今天 (jīntiān - hôm nay)",
+      "明天 (míngtiān - ngày mai)",
+      "昨天 (zuótiān - hôm qua)"
+    ]
+  },
+  {
+    "hán tự": "哪个人",
+    "pynin": "nǎ ge rén",
+    "nghĩa": "người nào",
+    "bộ thủ": [
+      "口 (khẩu - miệng)",
+      "刀 (đao - con dao)",
+      "二 (nhị - số 2)",
+      "阝 (ấp - vùng đất phong quan)",
+      "人 (nhân - người)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Từ để hỏi nào (哪) đi kèm lượng từ 个 và người (人) để hỏi người nào.",
+    "các từ vựng liên quan": [
+      "哪个 (nǎge - cái nào, người nào)",
+      "这个人 (zhège rén - người này)",
+      "那个人 (nàge rén - người kia)",
+      "谁 (shéi - ai)"
+    ]
+  },
+  {
+    "hán tự": "哪个银行",
+    "pynin": "nǎ ge yínháng",
+    "nghĩa": "ngân hàng nào",
+    "bộ thủ": [
+      "口 (khẩu - miệng)",
+      "刀 (đao - con dao)",
+      "二 (nhị - số 2)",
+      "阝 (ấp - vùng đất phong quan)",
+      "人 (nhân - người)",
+      "丨 (cổn - nét sổ)",
+      "钅 (kim - kim loại)",
+      "艮 (cấn - bền cứng)",
+      "彳 (sích - bước chân trái)",
+      "亍 (xúc - bước chân phải)"
+    ],
+    "gợi ý cách nhớ": "Dùng cụm hỏi nào (哪个) kết hợp với ngân hàng (银行) để hỏi chi nhánh/ngân hàng nào.",
+    "các từ vựng liên quan": [
+      "银行 (yínháng - ngân hàng)",
+      "哪个 (nǎge - cái nào, người nào)",
+      "去银行 (qù yínháng - đi ngân hàng)",
+      "取钱 (qǔ qián - rút tiền)"
+    ]
+  },
+  {
+    "hán tự": "这",
+    "pynin": "zhè",
+    "nghĩa": "đây, này (chỉ người, vật)",
+    "bộ thủ": [
+      "文 (văn - văn, nhà văn)",
+      "辶 / 辵 (sước - bước dài, đi lại)"
+    ],
+    "gợi ý cách nhớ": "Đây (这) là nhà văn (文) bước dài (辶).",
+    "các từ vựng liên quan": [
+      "这儿 (zhèr - chỗ này, ở đây)",
+      "这里 (zhèli - chỗ này, ở đây)",
+      "这个 (zhège - cái này, người này)",
+      "这些 (zhèxiē - những cái này)"
+    ]
+  },
+  {
+    "hán tự": "这儿",
+    "pynin": "zhèr",
+    "nghĩa": "ở đây, chỗ này",
+    "bộ thủ": [
+      "文 (văn - văn, nhà văn)",
+      "辶 / 辵 (sước - bước dài, đi lại)",
+      "儿 (nhi - trẻ nhỏ)"
+    ],
+    "gợi ý cách nhớ": "Ghép từ chỉ gần (这) với 儿 tạo thành chỉ vị trí ở đây, chỗ này.",
+    "các từ vựng liên quan": [
+      "这里 (zhèli - chỗ này, ở đây)",
+      "那儿 (nàr - chỗ đó, đằng đó)",
+      "来这儿 (lái zhèr - đến đây)",
+      "哪儿 (nǎr - đâu, chỗ nào)"
+    ]
+  },
+  {
+    "hán tự": "这里",
+    "pynin": "zhèli",
+    "nghĩa": "ở đây, chỗ này",
+    "bộ thủ": [
+      "文 (văn - văn, nhà văn)",
+      "辶 / 辵 (sước - bước dài, đi lại)",
+      "里 (lý - dặm, bên trong)"
+    ],
+    "gợi ý cách nhớ": "Không gian bên trong (里) ngay tại vị trí này (这) chính là ở đây.",
+    "các từ vựng liên quan": [
+      "这儿 (zhèr - chỗ này, ở đây)",
+      "那里 (nàli - chỗ đó, đằng đó)",
+      "在这里 (zài zhèli - ở đây)",
+      "哪里 (nǎli - đâu, chỗ nào)"
+    ]
+  },
+  {
+    "hán tự": "天安门",
+    "pynin": "Tiān'ānmén",
+    "nghĩa": "Thiên An Môn",
+    "bộ thủ": [
+      "一 (nhất - số một)",
+      "大 (đại - to, lớn)",
+      "宀 (miên - mái nhà)",
+      "女 (nữ - phụ nữ)",
+      "门 (môn - cửa)"
+    ],
+    "gợi ý cách nhớ": "Cổng thành (门) rộng lớn (天) mang lại sự bình yên, an tâm (安) ở trung tâm Bắc Kinh chính là Thiên An Môn.",
+    "các từ vựng liên quan": [
+      "北京 (Běijīng - Bắc Kinh)",
+      "安全 (ānquán - an toàn)",
+      "大门 (dàmén - cổng lớn)",
+      "去天安门 (qù Tiān'ānmén - đi Thiên An Môn)"
+    ]
+  },
+  {
+    "hán tự": "安",
+    "pynin": "ān",
+    "nghĩa": "an yên, an tâm, an toàn",
+    "bộ thủ": [
+      "宀 (miên - mái nhà)",
+      "女 (nữ - phụ nữ)"
+    ],
+    "gợi ý cách nhớ": "Dưới mái nhà (宀) có người phụ nữ (女) thì rất an tâm.",
+    "các từ vựng liên quan": [
+      "安全 (ānquán - an toàn)",
+      "平安 (píng'ān - bình an)",
+      "晚安 (wǎn'ān - chúc ngủ ngon)",
+      "安排 (ānpái - sắp xếp)"
+    ]
+  },
+  {
+    "hán tự": "玩",
+    "pynin": "wán",
+    "nghĩa": "chơi, chơi đùa",
+    "bộ thủ": [
+      "王 (vương - vua, ngọc)",
+      "二 (nhị - số hai)",
+      "儿 (nhi - trẻ con)"
+    ],
+    "gợi ý cách nhớ": "Ông vua (王) cùng hai (二) đứa trẻ (儿) đi chơi.",
+    "các từ vựng liên quan": [
+      "好玩 (hǎowán - hay, thú vị, vui)",
+      "玩儿 (wánr - chơi, đi chơi)",
+      "开玩笑 (kāi wánxiào - nói đùa)",
+      "玩具 (wánjù - đồ chơi)"
+    ]
+  },
+  {
+    "hán tự": "学校",
+    "pynin": "xuéxiào",
+    "nghĩa": "trường học",
+    "bộ thủ": [
+      "⺌ / 小 (tiểu - nhỏ)",
+      "冖 (mịch - trùm khăn lên)",
+      "子 (tử - con trai)",
+      "木 (mộc - cây)",
+      "亠 (đầu - chấm đầu)",
+      "父 (phụ - cha)"
+    ],
+    "gợi ý cách nhớ": "Nơi học tập (学) và trường học (校) xây từ cây (木), người đứng đầu (亠) là cha (父).",
+    "các từ vựng liên quan": [
+      "学生 (xuésheng - học sinh, sinh viên)",
+      "大学 (dàxué - đại học)",
+      "去学校 (qù xuéxiào - đi trường học)",
+      "学习 (xuéxí - học tập)"
+    ]
+  },
+  {
+    "hán tự": "校",
+    "pynin": "xiào",
+    "nghĩa": "trường học, hiệu, đối chiếu",
+    "bộ thủ": [
+      "木 (mộc - cây)",
+      "亠 (đầu - chấm đầu)",
+      "父 (phụ - cha)"
+    ],
+    "gợi ý cách nhớ": "Trường học (校) xây từ cây (木), người đứng đầu (亠) là cha (父).",
+    "các từ vựng liên quan": [
+      "学校 (xuéxiào - trường học)",
+      "校长 (xiàozhǎng - hiệu trưởng)",
+      "母校 (mǔxiào - trường cũ)",
+      "校园 (xiàoyuán - khuôn viên trường)"
+    ]
+  },
+  {
+    "hán tự": "家",
+    "pynin": "jiā",
+    "nghĩa": "nhà, gia đình",
+    "bộ thủ": [
+      "宀 (miên - mái nhà)",
+      "豕 (thỉ - con lợn, con heo)"
+    ],
+    "gợi ý cách nhớ": "Nhà (家) là nơi có mái nhà (宀) ở dưới có con heo (豕).",
+    "các từ vựng liên quan": [
+      "回家 (huíjiā - về nhà)",
+      "家人 (jiārén - người nhà)",
+      "大家 (dàjiā - mọi người)",
+      "家里 (jiāli - trong nhà, ở nhà)"
+    ]
+  },
+  {
+    "hán tự": "回",
+    "pynin": "huí",
+    "nghĩa": "về, trở về, lần",
+    "bộ thủ": [
+      "囗 (vi - vây quanh)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Về (回) thì mở miệng (口) hai lần.",
+    "các từ vựng liên quan": [
+      "回家 (huíjiā - về nhà)",
+      "回去 (huíqù - đi về, quay về)",
+      "回来 (huílái - quay lại, trở về)",
+      "回答 (huídá - trả lời)"
+    ]
+  },
+  {
+    "hán tự": "再见",
+    "pynin": "zàijiàn",
+    "nghĩa": "tạm biệt, hẹn gặp lại",
+    "bộ thủ": [
+      "一 (nhất - số một)",
+      "冂 (quynh - biên giới)",
+      "土 (thổ - đất)",
+      "见 (kiến - gặp, nhìn thấy)",
+      "儿 (nhi - trẻ em)"
+    ],
+    "gợi ý cách nhớ": "Lại (再) một lần nữa gặp gỡ (见) nhau chính là tạm biệt, hẹn gặp lại.",
+    "các từ vựng liên quan": [
+      "见面 (jiànmiàn - gặp mặt)",
+      "看见 (kànjiàn - nhìn thấy)",
+      "再 (zài - lại, thêm nữa)",
+      "明天见 (míngtiān jiàn - ngày mai gặp lại)"
+    ]
+  },
+  {
+    "hán tự": "再",
+    "pynin": "zài",
+    "nghĩa": "lại, nữa, thêm nữa",
+    "bộ thủ": [
+      "一 (nhất - số một)",
+      "冂 (quynh - biên giới)",
+      "土 (thổ - đất)",
+      "工 (công - công việc)",
+      "月 (nguyệt - mặt trăng)"
+    ],
+    "gợi ý cách nhớ": "Lại (再) làm công (工) việc nhỏ ở mặt trăng (月).",
+    "các từ vựng liên quan": [
+      "再见 (zàijiàn - tạm biệt, hẹn gặp lại)",
+      "再来 (zài lái - đến nữa, làm lại)",
+      "再说 (zài shuō - nói sau, tính sau)",
+      "再一次 (zài yí cì - thêm một lần nữa)"
+    ]
+  },
+  {
+    "hán tự": "听",
+    "pynin": "tīng",
+    "nghĩa": "nghe, lắng nghe",
+    "bộ thủ": [
+      "口 (khẩu - miệng)",
+      "斤 (cân - cái rìu)"
+    ],
+    "gợi ý cách nhớ": "Dùng tai/miệng lắng nghe âm thanh rõ ràng như tiếng búa rìu (斤).",
+    "các từ vựng liên quan": [
+      "听见 (tīngjiàn - nghe thấy)",
+      "听懂 (tīngdǒng - nghe hiểu)",
+      "好听 (hǎotīng - hay, dễ nghe)",
+      "听音乐 (tīng yīnyuè - nghe nhạc)"
+    ]
+  },
+  {
+    "hán tự": "说",
+    "pynin": "shuō",
+    "nghĩa": "nói, kể, thuyết minh",
+    "bộ thủ": [
+      "讠 (ngôn - lời nói)",
+      "兑 (duệ - vui vẻ, thông suốt)"
+    ],
+    "gợi ý cách nhớ": "Dùng lời nói (讠) trình bày, chia sẻ một cách rõ ràng, thông suốt.",
+    "các từ vựng liên quan": [
+      "说话 (shuōhuà - nói chuyện)",
+      "听说 (tīngshuō - nghe nói)",
+      "说明 (shuōmíng - giải thích, thuyết minh)",
+      "小说 (xiǎoshuō - tiểu thuyết)"
+    ]
+  },
+  {
+    "hán tự": "读",
+    "pynin": "dú",
+    "nghĩa": "đọc, học",
+    "bộ thủ": [
+      "讠 (ngôn - lời nói)",
+      "卖 (mại - bán)"
+    ],
+    "gợi ý cách nhớ": "Cất lời (讠) đọc lên từng câu chữ khi học tập.",
+    "các từ vựng liên quan": [
+      "读书 (dú shū - đọc sách, đi học)",
+      "阅读 (yuèdú - đọc, đọc hiểu)",
+      "读音 (dúyīn - cách đọc, phát âm)",
+      "朗读 (lǎngdú - đọc to, đọc diễn cảm)"
+    ]
+  },
+  {
+    "hán tự": "写",
+    "pynin": "xiě",
+    "nghĩa": "viết",
+    "bộ thủ": [
+      "冖 (mịch - trùm khăn lên)",
+      "与 (dữ - cùng, và)"
+    ],
+    "gợi ý cách nhớ": "Chắp bút viết nét chữ ngay ngắn dưới mái che/khăn (冖).",
+    "các từ vựng liên quan": [
+      "写字 (xiě zì - viết chữ)",
+      "写信 (xiě xìn - viết thư)",
+      "写作 (xiězuò - viết lách, sáng tác)",
+      "重写 (chóngxiě - viết lại)"
+    ]
+  },
+  {
+    "hán tự": "再听一遍",
+    "pynin": "zài tīng yí biàn",
+    "nghĩa": "nghe lại lần nữa",
+    "bộ thủ": [
+      "一 (nhất - số một)",
+      "冂 (quynh - biên giới)",
+      "土 (thổ - đất)",
+      "口 (khẩu - miệng)",
+      "斤 (cân - cái rìu)",
+      "行 (hành - đi, hàng)",
+      "丶 (chủ - chấm)",
+      "扁 (biển - dẹt)"
+    ],
+    "gợi ý cách nhớ": "Lại (再) lắng nghe (听) trọn vẹn một lần (一遍).",
+    "các từ vựng liên quan": [
+      "再听 (zài tīng - nghe lại)",
+      "再说一遍 (zài shuō yí biàn - nói lại một lần nữa)",
+      "听一遍 (tīng yí biàn - nghe một lần)",
+      "再见 (zàijiàn - tạm biệt)"
+    ]
+  },
+  {
+    "hán tự": "对不起",
+    "pynin": "duìbuqǐ",
+    "nghĩa": "xin lỗi",
+    "bộ thủ": [
+      "又 (hựu - lặp đi lặp lại)",
+      "寸 (thốn - tấc)",
+      "一 (nhất - số một)",
+      "丨 (cổn - nét sổ)",
+      "丿 (phiệt - nét phẩy)",
+      "丶 (chủ - nét chấm)",
+      "走 (tẩu - đi, chạy)",
+      "己 (kỷ - bản thân)"
+    ],
+    "gợi ý cách nhớ": "Khi lỡ làm điều chưa đúng (对) thì không (不) thể đứng dậy/gánh vác (起) nổi trước người kia -> xin lỗi.",
+    "các từ vựng liên quan": [
+      "没关系 (méi guānxi - không sao, không có gì)",
+      "对 (duì - đúng)",
+      "不好意思 (bù hǎoyìsi - ngại quá, xin lỗi)",
+      "起来 (qǐlái - đứng dậy, nổi lên)"
+    ]
+  },
+  {
+    "hán tự": "没关系",
+    "pynin": "méi guānxi",
+    "nghĩa": "không sao, không có gì",
+    "bộ thủ": [
+      "氵 (chấm thủy - nước)",
+      "殳 (thù - binh khí dài)",
+      "丶 (chủ - nét chấm)",
+      "天 (thiên - trời)",
+      "丨 (cổn - nét sổ)",
+      "糸 (mịch - sợi tơ)"
+    ],
+    "gợi ý cách nhớ": "Đáp lại lời xin lỗi rằng chẳng có (没) sự liên quan, vướng bận (关系) gì cả -> không sao.",
+    "các từ vựng liên quan": [
+      "对不起 (duìbuqǐ - xin lỗi)",
+      "没有 (méiyǒu - không có)",
+      "关系 (guānxi - quan hệ, liên quan)",
+      "没问题 (méi wèntí - không vấn đề gì)"
+    ]
+  },
+  {
+    "hán tự": "没",
+    "pynin": "méi",
+    "nghĩa": "không có, hết, chìm",
+    "bộ thủ": [
+      "氵 (chấm thủy - nước)",
+      "殳 (thù - binh khí dài)"
+    ],
+    "gợi ý cách nhớ": "Nước (氵) dâng ngập cả binh khí dài (殳) khiến vật chìm mất -> không có.",
+    "các từ vựng liên quan": [
+      "没有 (méiyǒu - không có)",
+      "没关系 (méi guānxi - không sao)",
+      "没问题 (méi wèntí - không vấn đề gì)",
+      "没意思 (méi yìsi - không thú vị, chán)"
+    ]
+  },
+  {
+    "hán tự": "没有",
+    "pynin": "méiyǒu",
+    "nghĩa": "không có",
+    "bộ thủ": [
+      "氵 (chấm thủy - nước)",
+      "殳 (thù - binh khí dài)",
+      "一 (nhất - số một)",
+      "丿 (phiệt - nét phẩy)",
+      "月 (nguyệt - mặt trăng)"
+    ],
+    "gợi ý cách nhớ": "Ghép hai từ phủ định sự tồn tại (没 + 有) để diễn tả không có.",
+    "các từ vựng liên quan": [
+      "没 (méi - không có)",
+      "有 (yǒu - có)",
+      "没关系 (méi guānxi - không sao)",
+      "有没有 (yǒuméiyǒu - có hay không)"
+    ]
+  },
+  {
+    "hán tự": "关",
+    "pynin": "guān",
+    "nghĩa": "quan hệ, liên quan, đóng",
+    "bộ thủ": [
+      "丶 (chủ - nét chấm)",
+      "天 (thiên - trời)"
+    ],
+    "gợi ý cách nhớ": "Quan (关) đội bạt ngựa (丶) lên trời (天).",
+    "các từ vựng liên quan": [
+      "没关系 (méi guānxi - không sao)",
+      "关系 (guānxi - quan hệ, mối quan hệ)",
+      "关心 (guānxīn - quan tâm)",
+      "关门 (guān mén - đóng cửa)"
+    ]
+  },
+  {
+    "hán tự": "关心",
+    "pynin": "guānxīn",
+    "nghĩa": "quan tâm",
+    "bộ thủ": [
+      "丶 (chủ - nét chấm)",
+      "天 (thiên - trời)",
+      "心 (tâm - tấm lòng, trái tim)"
+    ],
+    "gợi ý cách nhớ": "Dành tấm lòng (心) để ý, lo lắng và quan tâm (关) đến người khác.",
+    "các từ vựng liên quan": [
+      "关 (guān - quan hệ, liên quan)",
+      "关系 (guānxi - quan hệ, liên quan)",
+      "开心 (kāixīn - vui vẻ)",
+      "放心 (fàngxīn - yên tâm)"
+    ]
+  },
+  {
+    "hán tự": "关门",
+    "pynin": "guān mén",
+    "nghĩa": "đóng cửa",
+    "bộ thủ": [
+      "丶 (chủ - nét chấm)",
+      "天 (thiên - trời)",
+      "门 (môn - cửa)"
+    ],
+    "gợi ý cách nhớ": "Thực hiện thao tác đóng lại (关) cánh cửa (门).",
+    "các từ vựng liên quan": [
+      "开门 (kāi mén - mở cửa)",
+      "关 (guān - đóng, quan hệ)",
+      "大门 (dàmén - cổng lớn)",
+      "门口 (ménkǒu - cửa ra vào)"
+    ]
+  },
+  {
+    "hán tự": "系",
+    "pynin": "xì",
+    "nghĩa": "hệ thống, quan hệ, buộc, nối",
+    "bộ thủ": [
+      "丿 (phiệt - nét phẩy)",
+      "糸 (mịch - sợi tơ nhỏ)",
+      "小 (tiểu - nhỏ)"
+    ],
+    "gợi ý cách nhớ": "Nét phẩy (丿) móc nối những sợi tơ nhỏ (糸) lại với nhau tạo thành hệ thống và mối liên kết.",
+    "các từ vựng liên quan": [
+      "关系 (guānxi - quan hệ, liên quan)",
+      "没关系 (méi guānxi - không sao)",
+      "联系 (liánxì - liên lạc, liên hệ)",
+      "系统 (xìtǒng - hệ thống)"
+    ]
+  },
+  {
+    "hán tự": "关系",
+    "pynin": "guānxi",
+    "nghĩa": "quan hệ, liên quan",
+    "bộ thủ": [
+      "丶 (chủ - nét chấm)",
+      "天 (thiên - trời)",
+      "丿 (phiệt - nét phẩy)",
+      "糸 (mịch - sợi tơ nhỏ)",
+      "小 (tiểu - nhỏ)"
+    ],
+    "gợi ý cách nhớ": "Những sợi tơ liên kết (系) chằng chịt, gắn bó (关) giữa người với người hoặc sự việc tạo nên quan hệ.",
+    "các từ vựng liên quan": [
+      "没关系 (méi guānxi - không sao, không có gì)",
+      "关心 (guānxīn - quan tâm)",
+      "关 (guān - liên quan, đóng)",
+      "系 (xì - hệ thống, quan hệ)"
+    ]
+  }
+]

@@ -1,0 +1,752 @@
+[
+  {
+    "hán tự": "住",
+    "pynin": "zhù",
+    "nghĩa": "trú - ở, cư trú, sống tại",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "主 (chủ - chủ, người chủ)",
+      "丶 (chủ - chấm)",
+      "王 (vương - vua / ngọc)"
+    ],
+    "gợi ý cách nhớ": "Nơi cư trú (住) dành cho người đứng (亻) làm chủ (主).",
+    "các từ vựng liên quan": [
+      "住在哪儿 (zhù zài nǎr - ở đâu)",
+      "住在 (zhù zài - sống ở)",
+      "住所 (zhùsuǒ - nơi ở, chỗ ở)",
+      "酒店 (jiǔdiàn - khách sạn)"
+    ]
+  },
+  {
+    "hán tự": "在",
+    "pynin": "zài",
+    "nghĩa": "tại - ở, tồn tại, có mặt, đang (trước động từ)",
+    "bộ thủ": [
+      "十 (thập - mười)",
+      "厂 (hán - sườn núi)",
+      "土 (thổ - đất)"
+    ],
+    "gợi ý cách nhớ": "Tồn tại, có mặt ngay trên mảnh đất (土) thực tế (十, 厂).",
+    "các từ vựng liên quan": [
+      "现在 (xiànzài - bây giờ, hiện tại)",
+      "在家 (zài jiā - ở nhà)",
+      "正在 (zhèngzài - đang)",
+      "住 (zhù - ở, cư trú)"
+    ]
+  },
+  {
+    "hán tự": "公寓",
+    "pynin": "gōngyù",
+    "nghĩa": "chung cư, căn hộ",
+    "bộ thủ": [
+      "八 (bát - tám)",
+      "厶 (tư - riêng tư)",
+      "宀 (miên - mái nhà)",
+      "田 (điền - ruộng)",
+      "冂 (quynh - biên giới)"
+    ],
+    "gợi ý cách nhớ": "Chung cư (公寓) cần có mái nhà (宀) được xây trên ruộng (田) để đánh dấu vùng biên giới (冂).",
+    "các từ vựng liên quan": [
+      "楼 (lóu - nhà lầu, tầng)",
+      "房间 (fángjiān - căn phòng)",
+      "住 (zhù - ở, cư trú)",
+      "家 (jiā - nhà, gia đình)"
+    ]
+  },
+  {
+    "hán tự": "公",
+    "pynin": "gōng",
+    "nghĩa": "công - công cộng, công bằng, ông (cách gọi tôn kính)",
+    "bộ thủ": [
+      "八 (bát - tám)",
+      "厶 (tư - riêng tư)"
+    ],
+    "gợi ý cách nhớ": "Chia đều, công bằng (八) không vì lợi ích riêng tư (厶) tạo nên chữ 公.",
+    "các từ vựng liên quan": [
+      "公寓 (gōngyù - chung cư)",
+      "公共 (gōnggòng - công cộng)",
+      "老公 (lǎogōng - chồng)",
+      "公园 (gōngyuán - công viên)"
+    ]
+  },
+  {
+    "hán tự": "寓",
+    "pynin": "yù",
+    "nghĩa": "ngụ - nơi ở, cư ngụ, gửi gắm ý nghĩa",
+    "bộ thủ": [
+      "宀 (miên - mái nhà)",
+      "田 (điền - ruộng)",
+      "冂 (quynh - biên giới)"
+    ],
+    "gợi ý cách nhớ": "Dưới mái nhà (宀) có khuôn viên vuông vức (田) và ranh giới rõ ràng (冂) làm nơi cư ngụ (寓).",
+    "các từ vựng liên quan": [
+      "公寓 (gōngyù - chung cư)",
+      "住 (zhù - ở, cư trú)",
+      "房间 (fángjiān - căn phòng)",
+      "家 (jiā - nhà, gia đình)"
+    ]
+  },
+  {
+    "hán tự": "老公",
+    "pynin": "lǎogōng",
+    "nghĩa": "chồng, ông xã",
+    "bộ thủ": [
+      "耂 / 老 (lão - già, lớn tuổi)",
+      "丿 (phiệt - nét phẩy)",
+      "八 (bát - tám)",
+      "厶 (tư - riêng tư)"
+    ],
+    "gợi ý cách nhớ": "Từ gọi thân mật trong gia đình dành cho chồng (老公).",
+    "các từ vựng liên quan": [
+      "老婆 (lǎopó - vợ)",
+      "丈夫 (zhàngfu - chồng)",
+      "结婚 (jiéhūn - kết hôn)",
+      "家 (jiā - nhà, gia đình)"
+    ]
+  },
+  {
+    "hán tự": "楼",
+    "pynin": "lóu",
+    "nghĩa": "lâu - nhà lầu, tòa nhà, tầng",
+    "bộ thủ": [
+      "木 (mộc - cây, gỗ)",
+      "米 (mễ - gạo)",
+      "女 (nữ - phụ nữ)"
+    ],
+    "gợi ý cách nhớ": "Nhà lầu, tầng (楼) xây dựng vững chãi từ gỗ (木), lưu trữ lương thực (米) cho gia đình.",
+    "các từ vựng liên quan": [
+      "几楼 (jǐ lóu - tầng mấy)",
+      "一楼 (yī lóu - tầng một)",
+      "公寓 (gōngyù - chung cư)",
+      "房间 (fángjiān - căn phòng)"
+    ]
+  },
+  {
+    "hán tự": "房",
+    "pynin": "fáng",
+    "nghĩa": "phòng - nhà, phòng",
+    "bộ thủ": [
+      "户 (hộ - cửa một cánh, hộ gia đình)",
+      "方 (phương - vuông, phương hướng)",
+      "亠 (đầu - nét chấm đầu)",
+      "𠃋 (nét ngang gập móc)",
+      "丿 (phiệt - nét phẩy)"
+    ],
+    "gợi ý cách nhớ": "Nhà, phòng (房) là nơi các hộ (户) gia đình sinh sống với phương (方) hướng tốt.",
+    "các từ vựng liên quan": [
+      "房子 (fángzi - nhà, cái nhà)",
+      "房间 (fángjiān - căn phòng)",
+      "楼房 (lóufáng - nhà lầu)",
+      "房间号 (fángjiānhào - số phòng)"
+    ]
+  },
+  {
+    "hán tự": "房子",
+    "pynin": "fángzi",
+    "nghĩa": "nhà, cái nhà",
+    "bộ thủ": [
+      "户 (hộ - cửa một cánh, hộ gia đình)",
+      "方 (phương - vuông, phương hướng)",
+      "子 (tử - con trai, hậu tố danh từ)"
+    ],
+    "gợi ý cách nhớ": "Ghép 房 (nhà, phòng) với hậu tố 子 tạo thành danh từ chỉ ngôi nhà, căn nhà.",
+    "các từ vựng liên quan": [
+      "房 (fáng - nhà, phòng)",
+      "楼房 (lóufáng - nhà lầu)",
+      "房间 (fángjiān - căn phòng)",
+      "住 (zhù - ở, cư trú)"
+    ]
+  },
+  {
+    "hán tự": "楼房",
+    "pynin": "lóufáng",
+    "nghĩa": "nhà lầu, nhà cao tầng",
+    "bộ thủ": [
+      "木 (mộc - cây, gỗ)",
+      "米 (mễ - gạo)",
+      "女 (nữ - phụ nữ)",
+      "户 (hộ - cửa một cánh)",
+      "方 (phương - vuông, phương hướng)"
+    ],
+    "gợi ý cách nhớ": "Nhà lầu (楼房) kết hợp giữa nhà tầng (楼) và nhà/phòng (房).",
+    "các từ vựng liên quan": [
+      "楼 (lóu - nhà lầu, tầng)",
+      "房子 (fángzi - nhà, cái nhà)",
+      "公寓 (gōngyù - chung cư)",
+      "房间 (fángjiān - căn phòng)"
+    ]
+  },
+  {
+    "hán tự": "房间",
+    "pynin": "fángjiān",
+    "nghĩa": "phòng, căn phòng",
+    "bộ thủ": [
+      "户 (hộ - cửa một cánh)",
+      "方 (phương - vuông, phương hướng)",
+      "门 (môn - cửa)",
+      "日 (nhật - mặt trời)"
+    ],
+    "gợi ý cách nhớ": "Không gian riêng (间) bên trong ngôi nhà (房) chính là căn phòng.",
+    "các từ vựng liên quan": [
+      "房 (fáng - nhà, phòng)",
+      "房子 (fángzi - nhà, cái nhà)",
+      "房间号 (fángjiānhào - số phòng)",
+      "几楼 (jǐ lóu - tầng mấy)"
+    ]
+  },
+  {
+    "hán tự": "间",
+    "pynin": "jiān",
+    "nghĩa": "gian - phòng, gian (lượng từ cho phòng/nhà), khoảng thời gian hoặc không gian",
+    "bộ thủ": [
+      "门 (môn - cửa)",
+      "日 (nhật - mặt trời)"
+    ],
+    "gợi ý cách nhớ": "Nhìn qua cổng (门) hướng về mặt trời (日) sẽ thấy gian (间) mới.",
+    "các từ vựng liên quan": [
+      "房间 (fángjiān - căn phòng)",
+      "时间 (shíjiān - thời gian)",
+      "中间 (zhōngjiān - ở giữa, chính giữa)",
+      "房间号 (fángjiānhào - số phòng)"
+    ]
+  },
+  {
+    "hán tự": "问",
+    "pynin": "wèn",
+    "nghĩa": "vấn - hỏi",
+    "bộ thủ": [
+      "门 (môn - cửa)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Đứng ở cửa (门) mở miệng (口) cất tiếng chính là hỏi (问).",
+    "các từ vựng liên quan": [
+      "问好 (wènhǎo - thăm hỏi, chào hỏi)",
+      "请问 (qǐngwèn - xin hỏi)",
+      "问题 (wèntí - vấn đề, câu hỏi)",
+      "间 (jiān - gian)"
+    ]
+  },
+  {
+    "hán tự": "房间号",
+    "pynin": "fángjiānhào",
+    "nghĩa": "số phòng",
+    "bộ thủ": [
+      "户 (hộ - cửa một cánh)",
+      "方 (phương - vuông, phương hướng)",
+      "门 (môn - cửa)",
+      "日 (nhật - mặt trời)",
+      "号 (hiệu - số, hiệu)",
+      "口 (khẩu - miệng)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)"
+    ],
+    "gợi ý cách nhớ": "Ghép 房间 (căn phòng) với 号 (số, hiệu) tạo thành số phòng.",
+    "các từ vựng liên quan": [
+      "房间 (fángjiān - căn phòng)",
+      "几楼 (jǐ lóu - tầng mấy)",
+      "号码 (hàomǎ - dãy số, số)",
+      "问 (wèn - hỏi)"
+    ]
+  },
+  {
+    "hán tự": "电话",
+    "pynin": "diànhuà",
+    "nghĩa": "điện thoại",
+    "bộ thủ": [
+      "日 (nhật - mặt trời, ngày)",
+      "乚 (ất - nét móc)",
+      "丨 (cổn - nét sổ)",
+      "讠 (ngôn - lời nói)",
+      "舌 (thiệt - cái lưỡi)"
+    ],
+    "gợi ý cách nhớ": "Ghép điện (电) với lời nói (话) tạo thành điện thoại.",
+    "các từ vựng liên quan": [
+      "打电话 (dǎ diànhuà - gọi điện thoại)",
+      "电话号码 (diànhuà hàomǎ - số điện thoại)",
+      "话 (huà - lời, lời nói)",
+      "手机 (shǒujī - điện thoại di động)"
+    ]
+  },
+  {
+    "hán tự": "电视",
+    "pynin": "diànshì",
+    "nghĩa": "ti vi",
+    "bộ thủ": [
+      "日 (nhật - mặt trời, ngày)",
+      "乚 (ất - nét móc)",
+      "丨 (cổn - nét sổ)",
+      "见 (kiến - nhìn thấy)"
+    ],
+    "gợi ý cách nhớ": "Màn hình điện tử (电) giúp ta nhìn thấy (视) hình ảnh từ xa chính là ti vi.",
+    "các từ vựng liên quan": [
+      "看电视 (kàn diànshì - xem ti vi)",
+      "电脑 (diànnǎo - máy tính)",
+      "电话 (diànhuà - điện thoại)",
+      "看 (kàn - nhìn, xem)"
+    ]
+  },
+  {
+    "hán tự": "电脑",
+    "pynin": "diànnǎo",
+    "nghĩa": "máy tính",
+    "bộ thủ": [
+      "日 (nhật - mặt trời, ngày)",
+      "乚 (ất - nét móc)",
+      "丨 (cổn - nét sổ)",
+      "月 (nguyệt - mặt trăng / thịt)",
+      "凶 (hung - hung dữ, cái hố)"
+    ],
+    "gợi ý cách nhớ": "Bộ não (脑) điện tử (电) xử lý thông tin chính là máy tính.",
+    "các từ vựng liên quan": [
+      "看电脑 (kàn diànnǎo - dùng/xem máy tính)",
+      "电视 (diànshì - ti vi)",
+      "手机 (shǒujī - điện thoại di động)",
+      "工作 (gōngzuò - công việc, làm việc)"
+    ]
+  },
+  {
+    "hán tự": "话",
+    "pynin": "huà",
+    "nghĩa": "lời, lời nói, ngôn ngữ",
+    "bộ thủ": [
+      "讠 (ngôn - lời nói)",
+      "舌 (thiệt - cái lưỡi)"
+    ],
+    "gợi ý cách nhớ": "Lời nói (话) cần được nói (讠) bằng lưỡi (舌).",
+    "các từ vựng liên quan": [
+      "说话 (shuōhuà - nói chuyện)",
+      "电话 (diànhuà - điện thoại)",
+      "汉语 (Hànyǔ - tiếng Hán)",
+      "什么话 (shénme huà - lời gì)"
+    ]
+  },
+  {
+    "hán tự": "电话号码",
+    "pynin": "diànhuà hàomǎ",
+    "nghĩa": "số điện thoại",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "乚 (ất - nét móc)",
+      "丨 (cổn - nét sổ)",
+      "讠 (ngôn - lời nói)",
+      "舌 (thiệt - cái lưỡi)",
+      "号 (hiệu - số, hiệu)",
+      "口 (khẩu - miệng)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)",
+      "石 (thạch - đá)",
+      "马 (mã - con ngựa)"
+    ],
+    "gợi ý cách nhớ": "Ghép 电话 (điện thoại) với 号码 (dãy số, số) tạo thành số điện thoại.",
+    "các từ vựng liên quan": [
+      "电话 (diànhuà - điện thoại)",
+      "号码 (hàomǎ - số, dãy số)",
+      "房间号 (fángjiānhào - số phòng)",
+      "手机 (shǒujī - điện thoại di động)"
+    ]
+  },
+  {
+    "hán tự": "号码",
+    "pynin": "hàomǎ",
+    "nghĩa": "số, con số, mã số, số thứ tự",
+    "bộ thủ": [
+      "号 (hiệu - số, hiệu)",
+      "口 (khẩu - miệng)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)",
+      "石 (thạch - đá)",
+      "马 (mã - con ngựa)"
+    ],
+    "gợi ý cách nhớ": "Ghép 号 (số, hiệu) với 码 (con số, mã số) chỉ dãy số định danh.",
+    "các từ vựng liên quan": [
+      "电话号码 (diànhuà hàomǎ - số điện thoại)",
+      "号 (hào - số, ngày)",
+      "房间号 (fángjiānhào - số phòng)",
+      "几号 (jǐ hào - ngày mấy / số mấy)"
+    ]
+  },
+  {
+    "hán tự": "号",
+    "pynin": "hào",
+    "nghĩa": "hiệu - số, ngày (trong tháng)",
+    "bộ thủ": [
+      "口 (khẩu - miệng)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)"
+    ],
+    "gợi ý cách nhớ": "Dùng để chỉ ngày trong tháng hoặc số hiệu, số thứ tự (như 几号, 房间号).",
+    "các từ vựng liên quan": [
+      "几号 (jǐ hào - ngày mấy)",
+      "号码 (hàomǎ - số, dãy số)",
+      "房间号 (fángjiānhào - số phòng)",
+      "电话号码 (diànhuà hàomǎ - số điện thoại)"
+    ]
+  },
+  {
+    "hán tự": "房间号",
+    "pynin": "fángjiānhào",
+    "nghĩa": "số phòng",
+    "bộ thủ": [
+      "户 (hộ - cửa một cánh)",
+      "方 (phương - vuông, phương hướng)",
+      "门 (môn - cửa)",
+      "日 (nhật - mặt trời)",
+      "号 (hiệu - số, hiệu)",
+      "口 (khẩu - miệng)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)"
+    ],
+    "gợi ý cách nhớ": "Ghép 房间 (căn phòng) với 号 (số) tạo thành số phòng.",
+    "các từ vựng liên quan": [
+      "房间 (fángjiān - căn phòng)",
+      "号 (hào - số, ngày)",
+      "号码 (hàomǎ - số, dãy số)",
+      "几楼 (jǐ lóu - tầng mấy)"
+    ]
+  },
+  {
+    "hán tự": "码",
+    "pynin": "mǎ",
+    "nghĩa": "mã - con số, mã số",
+    "bộ thủ": [
+      "石 (thạch - đá)",
+      "马 (mã - con ngựa)"
+    ],
+    "gợi ý cách nhớ": "Khắc ký hiệu, con số lên đá (石) như đánh dấu ngựa (马) -> con số, mã số.",
+    "các từ vựng liên quan": [
+      "号码 (hàomǎ - số, dãy số)",
+      "电话号码 (diànhuà hàomǎ - số điện thoại)",
+      "号 (hào - số, ngày)",
+      "数字 (shùzì - chữ số, con số)"
+    ]
+  },
+  {
+    "hán tự": "手机",
+    "pynin": "shǒujī",
+    "nghĩa": "điện thoại di động",
+    "bộ thủ": [
+      "手 (thủ - tay)",
+      "木 (mộc - cây, gỗ)",
+      "乚 (ất - nét móc)",
+      "丿 (phiệt - nét phẩy)"
+    ],
+    "gợi ý cách nhớ": "Thiết bị máy móc (机) nhỏ gọn cầm vừa trong tay (手) chính là điện thoại di động.",
+    "các từ vựng liên quan": [
+      "电话 (diànhuà - điện thoại)",
+      "电脑 (diànnǎo - máy tính)",
+      "手 (shǒu - tay)",
+      "机 (jī - cơ, máy móc)"
+    ]
+  },
+  {
+    "hán tự": "手",
+    "pynin": "shǒu",
+    "nghĩa": "thủ - tay",
+    "bộ thủ": [
+      "手 (thủ - tay)",
+      "丿 (phiệt - nét phẩy)",
+      "一 (nhất - số một)",
+      "亅 (quyết - nét sổ móc)"
+    ],
+    "gợi ý cách nhớ": "Hình vẽ bàn tay với các ngón tay xòe ra.",
+    "các từ vựng liên quan": [
+      "手机 (shǒujī - điện thoại di động)",
+      "分手 (fēnshǒu - chia tay)",
+      "手表 (shǒubiǎo - đồng hồ đeo tay)",
+      "洗 (xǐ - rửa)"
+    ]
+  },
+  {
+    "hán tự": "分手",
+    "pynin": "fēnshǒu",
+    "nghĩa": "chia tay",
+    "bộ thủ": [
+      "八 (bát - chia ra)",
+      "刀 (đao - con dao)",
+      "手 (thủ - tay)"
+    ],
+    "gợi ý cách nhớ": "Buông tay (手) tách rời nhau ra (分) chính là chia tay.",
+    "các từ vựng liên quan": [
+      "手 (shǒu - tay)",
+      "再见 (zàijiàn - tạm biệt)",
+      "朋友 (péngyou - bạn bè)",
+      "离开 (líkāi - rời đi)"
+    ]
+  },
+  {
+    "hán tự": "机",
+    "pynin": "jī",
+    "nghĩa": "cơ - máy móc, cơ hội",
+    "bộ thủ": [
+      "木 (mộc - cây, gỗ)",
+      "乚 (ất - nét móc)",
+      "丿 (phiệt - nét phẩy)"
+    ],
+    "gợi ý cách nhớ": "Cấu tạo máy móc (机) dùng trong đời sống và công việc.",
+    "các từ vựng liên quan": [
+      "手机 (shǒujī - điện thoại di động)",
+      "飞机 (fēijī - máy bay)",
+      "机会 (jīhuì - cơ hội)",
+      "电脑 (diànnǎo - máy tính)"
+    ]
+  },
+  {
+    "hán tự": "机会",
+    "pynin": "jīhuì",
+    "nghĩa": "cơ hội",
+    "bộ thủ": [
+      "木 (mộc - cây, gỗ)",
+      "乚 (ất - nét móc)",
+      "丿 (phiệt - nét phẩy)",
+      "人 (nhân - người)",
+      "二 (nhị - số hai)",
+      "厶 (tư - riêng tư)"
+    ],
+    "gợi ý cách nhớ": "Thời điểm thuận lợi (机) đến khi con người hiểu và nắm bắt được (会) chính là cơ hội.",
+    "các từ vựng liên quan": [
+      "机 (jī - cơ, máy móc, cơ hội)",
+      "会 (huì - biết, hiểu, sẽ)",
+      "时间 (shíjiān - thời gian)",
+      "工作 (gōngzuò - công việc)"
+    ]
+  },
+  {
+    "hán tự": "手机号码",
+    "pynin": "shǒujī hàomǎ",
+    "nghĩa": "số điện thoại di động",
+    "bộ thủ": [
+      "手 (thủ - tay)",
+      "木 (mộc - cây, gỗ)",
+      "乚 (ất - nét móc)",
+      "丿 (phiệt - nét phẩy)",
+      "号 (hiệu - số, hiệu)",
+      "口 (khẩu - miệng)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)",
+      "石 (thạch - đá)",
+      "马 (mã - con ngựa)"
+    ],
+    "gợi ý cách nhớ": "Ghép 手机 (điện thoại di động) với 号码 (dãy số, mã số) tạo thành số điện thoại di động.",
+    "các từ vựng liên quan": [
+      "手机 (shǒujī - điện thoại di động)",
+      "电话号码 (diànhuà hàomǎ - số điện thoại)",
+      "号码 (hàomǎ - số, dãy số)",
+      "电话 (diànhuà - điện thoại)"
+    ]
+  },
+  {
+    "hán tự": "知道",
+    "pynin": "zhīdào",
+    "nghĩa": "biết, hiểu biết",
+    "bộ thủ": [
+      "矢 (thỉ - mũi tên)",
+      "口 (khẩu - miệng)",
+      "辶 / ⻌ (sước - bước dài, đi)",
+      "首 (thủ - đầu)"
+    ],
+    "gợi ý cách nhớ": "Có tri thức (知) và đạo đức (道) sẽ biết nhiều; con người có đạo đức (道) có đôi chân thích bước dài (辶) với cái đầu (首) lạnh.",
+    "các từ vựng liên quan": [
+      "不知道 (bù zhīdào - không biết)",
+      "知 (zhī - tri, tri thức)",
+      "认识 (rènshi - quen biết, nhận biết)",
+      "明白 (míngbai - hiểu, rõ)"
+    ]
+  },
+  {
+    "hán tự": "知",
+    "pynin": "zhī",
+    "nghĩa": "tri - tri thức, hiểu biết, tri kỷ",
+    "bộ thủ": [
+      "矢 (thỉ - mũi tên)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Lấy mũi tên (矢) bắn trúng vào miệng (口) / truyền đạt lời nói sắc bén chuẩn xác tạo nên sự hiểu biết (知).",
+    "các từ vựng liên quan": [
+      "知道 (zhīdào - biết)",
+      "不知道 (bù zhīdào - không biết)",
+      "认识 (rènshi - quen biết)",
+      "懂 (dǒng - hiểu)"
+    ]
+  },
+  {
+    "hán tự": "道",
+    "pynin": "dào",
+    "nghĩa": "đạo - đạo đức, đạo lý, con đường, nói",
+    "bộ thủ": [
+      "辶 / ⻌ (sước - bước dài, đi)",
+      "首 (thủ - đầu)",
+      "自 (tự - tự mình)",
+      "丶 (chủ - nét chấm)"
+    ],
+    "gợi ý cách nhớ": "Người có đạo đức (道) có đôi chân thích bước dài (辶) với cái đầu (首) lạnh.",
+    "các từ vựng liên quan": [
+      "知道 (zhīdào - biết)",
+      "不知道 (bù zhīdào - không biết)",
+      "走 (zǒu - đi)",
+      "说 (shuō - nói)"
+    ]
+  },
+  {
+    "hán tự": "首",
+    "pynin": "shǒu",
+    "nghĩa": "thủ - đầu, đứng đầu, bài (lượng từ cho bài hát/thơ)",
+    "bộ thủ": [
+      "自 (tự - tự mình / mũi)",
+      "丶 (chủ - nét chấm)",
+      "一 (nhất - số một)"
+    ],
+    "gợi ý cách nhớ": "Từ đôi mắt (目) phát triển thành chữ 自 và thêm nét đầu (首) chỉ phần đầu.",
+    "các từ vựng liên quan": [
+      "知道 (zhīdào - biết)",
+      "道 (dào - đạo đức, con đường)",
+      "先 (xiān - trước tiên)",
+      "头 (tóu - đầu)"
+    ]
+  },
+  {
+    "hán tự": "办公室",
+    "pynin": "bàngōngshì",
+    "nghĩa": "văn phòng, phòng làm việc",
+    "bộ thủ": [
+      "力 (lực - sức lực)",
+      "丶 (chủ - nét chấm)",
+      "八 (bát - tám)",
+      "厶 (tư - riêng tư)",
+      "宀 (miên - mái nhà)",
+      "至 (chí - đến)"
+    ],
+    "gợi ý cách nhớ": "Nơi làm việc công vụ (办公) trong căn phòng (室) chính là văn phòng.",
+    "các từ vựng liên quan": [
+      "工作 (gōngzuò - công việc, làm việc)",
+      "房间 (fángjiān - căn phòng)",
+      "公司 (gōngsī - công ty)",
+      "学校 (xuéxiào - trường học)"
+    ]
+  },
+  {
+    "hán tự": "办公",
+    "pynin": "bàngōng",
+    "nghĩa": "làm việc công vụ, xử lý công việc văn phòng",
+    "bộ thủ": [
+      "力 (lực - sức lực)",
+      "丶 (chủ - nét chấm)",
+      "八 (bát - tám)",
+      "厶 (tư - riêng tư)"
+    ],
+    "gợi ý cách nhớ": "Ghép 办 (làm, xử lý) với 公 (công việc chung, công vụ) chỉ việc xử lý công việc hành chính/văn phòng.",
+    "các từ vựng liên quan": [
+      "办公室 (bàngōngshì - văn phòng)",
+      "工作 (gōngzuò - công việc, làm việc)",
+      "公司 (gōngsī - công ty)",
+      "公 (gōng - công cộng, công bằng)"
+    ]
+  },
+  {
+    "hán tự": "室",
+    "pynin": "shì",
+    "nghĩa": "thất - phòng, buồng",
+    "bộ thủ": [
+      "宀 (miên - mái nhà)",
+      "至 (chí - đến)"
+    ],
+    "gợi ý cách nhớ": "Phòng (室) cần có mái (宀) là nơi của anh Chí (至).",
+    "các từ vựng liên quan": [
+      "办公室 (bàngōngshì - văn phòng)",
+      "教室 (jiàoshì - phòng học)",
+      "卧室 (wòshì - phòng ngủ)",
+      "房间 (fángjiān - căn phòng)"
+    ]
+  },
+  {
+    "hán tự": "至",
+    "pynin": "zhì",
+    "nghĩa": "chí - đến, tới",
+    "bộ thủ": [
+      "一 (nhất - số một)",
+      "厶 (tư - riêng tư)",
+      "土 (thổ - đất)"
+    ],
+    "gợi ý cách nhớ": "Anh Chí (至) ở 1 mảnh đất (土).",
+    "các từ vựng liên quan": [
+      "室 (shì - phòng, buồng)",
+      "办公室 (bàngōngshì - văn phòng)",
+      "到 (dào - đến, tới)",
+      "去 (qù - đi)"
+    ]
+  },
+  {
+    "hán tự": "呢",
+    "pynin": "ne",
+    "nghĩa": "trợ từ ngữ khí (còn... thì sao?, ...đâu?, diễn tả sự việc đang tiếp diễn)",
+    "bộ thủ": [
+      "口 (khẩu - miệng)",
+      "尼 (ni - thân thiết, ni cô)",
+      "尸 (thi - xác chết / thân thể)",
+      "匕 (chủy - cái thìa)"
+    ],
+    "gợi ý cách nhớ": "Trợ từ đặt ở cuối câu (口) dùng để hỏi ngược lại ('còn... thì sao?'), hỏi vị trí ('...đâu?') hoặc nhấn mạnh hành động đang tiếp diễn.",
+    "các từ vựng liên quan": [
+      "你呢 (nǐ ne - còn bạn thì sao?)",
+      "呢 (ma - trợ từ nghi vấn)",
+      "吧 (ba - trợ từ ngữ khí)",
+      "在 (zài - ở, đang)"
+    ]
+  },
+  {
+    "hán tự": "你呢",
+    "pynin": "nǐ ne",
+    "nghĩa": "còn bạn thì sao?, thế còn anh/chị?",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "尔 (nhĩ - bạn, ấy)",
+      "口 (khẩu - miệng)",
+      "尼 (ni - thân thiết)",
+      "尸 (thi - thân thể)",
+      "匕 (chủy - cái thìa)"
+    ],
+    "gợi ý cách nhớ": "Ghép 你 (bạn) với 呢 (còn... thì sao?) tạo thành câu hỏi ngược lại lịch sự và tự nhiên.",
+    "các từ vựng liên quan": [
+      "呢 (ne - trợ từ ngữ khí)",
+      "你 (nǐ - bạn, anh, chị)",
+      "我呢 (wǒ ne - còn tôi thì sao?)",
+      "他呢 (tā ne - còn anh ấy thì sao?)"
+    ]
+  },
+  {
+    "hán tự": "人呢",
+    "pynin": "rén ne",
+    "nghĩa": "người đâu rồi?, người đâu?",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "口 (khẩu - miệng)",
+      "尼 (ni - thân thiết)",
+      "尸 (thi - thân thể)",
+      "匕 (chủy - cái thìa)"
+    ],
+    "gợi ý cách nhớ": "Ghép 人 (người) với 呢 (đâu?) để hỏi xem người/ai đó đang ở đâu.",
+    "các từ vựng liên quan": [
+      "呢 (ne - trợ từ ngữ khí)",
+      "人 (rén - người)",
+      "哪儿 (nǎr - đâu, chỗ nào)",
+      "在 (zài - ở)"
+    ]
+  },
+  {
+    "hán tự": "你学生找你呢",
+    "pynin": "nǐ xuésheng zhǎo nǐ ne",
+    "nghĩa": "học sinh của anh/chị (đang) tìm anh/chị kìa",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "尔 (nhĩ - bạn)",
+      "学 (học - học tập)",
+      "生 (sinh - sinh ra)",
+      "扌 (thủ - tay)",
+      "戈 (qua - binh khí dài)",
+      "口 (khẩu - miệng)",
+      "尼 (ni - thân thiết)",
+      "尸 (thi - thân thể)",
+      "匕 (chủy - cái thìa)"
+    ],
+    "gợi ý cách nhớ": "Trợ từ 呢 đứng cuối câu trần thuật giúp nhấn mạnh sự việc (学生找你) đang diễn ra ngay lúc này.",
+    "các từ vựng liên quan": [
+      "学生 (xuésheng - học sinh, sinh viên)",
+      "找 (zhǎo - tìm kiếm)",
+      "呢 (ne - trợ từ ngữ khí)",
+      "你 (nǐ - bạn, anh, chị)"
+    ]
+  }
+]

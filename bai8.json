@@ -1,0 +1,675 @@
+[
+  {
+    "hán tự": "买",
+    "pynin": "mǎi",
+    "nghĩa": "mua",
+    "bộ thủ": [
+      "乛 / 𠃋 (ất - nét ngang gập móc)",
+      "头 (đầu - đầu)"
+    ],
+    "gợi ý cách nhớ": "Mua (买) gì thì đội mũ lên đầu (头) ất (乛).",
+    "các từ vựng liên quan": [
+      "买东西 (mǎi dōngxi - mua đồ)",
+      "卖 (mài - bán)",
+      "买卖 (mǎimài - mua bán)",
+      "买票 (mǎi piào - mua vé)"
+    ]
+  },
+  {
+    "hán tự": "卖",
+    "pynin": "mài",
+    "nghĩa": "bán",
+    "bộ thủ": [
+      "十 (thập - số 10)",
+      "买 (mǎi - mua)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)",
+      "头 (đầu - đầu)"
+    ],
+    "gợi ý cách nhớ": "Người bán (卖) cần 10 (十) người mua (买).",
+    "các từ vựng liên quan": [
+      "买 (mǎi - mua)",
+      "买卖 (mǎimài - mua bán)",
+      "卖东西 (mài dōngxi - bán đồ)",
+      "商店 (shāngdiàn - cửa hàng)"
+    ]
+  },
+  {
+    "hán tự": "水果",
+    "pynin": "shuǐguǒ",
+    "nghĩa": "trái cây, hoa quả",
+    "bộ thủ": [
+      "水 (thủy - nước)",
+      "田 (điền - ruộng)",
+      "木 (mộc - cây, gỗ)"
+    ],
+    "gợi ý cách nhớ": "Quả, trái cây (果) mọng nước (水) chính là trái cây, hoa quả.",
+    "các từ vựng liên quan": [
+      "苹果 (píngguǒ - quả táo)",
+      "果 (guǒ - quả, trái cây)",
+      "吃水果 (chī shuǐguǒ - ăn trái cây)",
+      "水 (shuǐ - nước)"
+    ]
+  },
+  {
+    "hán tự": "果",
+    "pynin": "guǒ",
+    "nghĩa": "quả, trái cây",
+    "bộ thủ": [
+      "田 (điền - ruộng)",
+      "木 (mộc - cây, gỗ)"
+    ],
+    "gợi ý cách nhớ": "Trên ruộng (田) có cây (木) đang ra quả (果).",
+    "các từ vựng liên quan": [
+      "水果 (shuǐguǒ - trái cây)",
+      "苹果 (píngguǒ - quả táo)",
+      "如果 (rúguǒ - nếu, nếu như)",
+      "结果 (jiéguǒ - kết quả)"
+    ]
+  },
+  {
+    "hán tự": "苹果",
+    "pynin": "píngguǒ",
+    "nghĩa": "quả táo",
+    "bộ thủ": [
+      "艹 (thảo - cỏ)",
+      "平 (bình - bằng phẳng)",
+      "田 (điền - ruộng)",
+      "木 (mộc - cây, gỗ)"
+    ],
+    "gợi ý cách nhớ": "Loại quả (果) mọc trên cây/vườn bình yên (苹) chính là quả táo.",
+    "các từ vựng liên quan": [
+      "水果 (shuǐguǒ - trái cây)",
+      "果 (guǒ - quả, trái cây)",
+      "吃苹果 (chī píngguǒ - ăn táo)",
+      "几个苹果 (jǐ gè píngguǒ - mấy quả táo)"
+    ]
+  },
+  {
+    "hán tự": "苹",
+    "pynin": "píng",
+    "nghĩa": "cây táo, quả táo",
+    "bộ thủ": [
+      "艹 (thảo - cỏ)",
+      "平 (bình - bình an, bằng phẳng)",
+      "干 (can - can thiệp, thiên can)"
+    ],
+    "gợi ý cách nhớ": "Táo (苹) là loại cây cỏ (艹) mang đến bình an (平).",
+    "các từ vựng liên quan": [
+      "苹果 (píngguǒ - quả táo)",
+      "水果 (shuǐguǒ - trái cây)",
+      "果 (guǒ - quả, trái cây)",
+      "吃苹果 (chī píngguǒ - ăn táo)"
+    ]
+  },
+  {
+    "hán tự": "橘子",
+    "pynin": "júzi",
+    "nghĩa": "quýt",
+    "bộ thủ": [
+      "木 (mộc - cây, gỗ)",
+      "矛 (mâu - cái mâu)",
+      "冂 (quynh - biên giới)",
+      "八 (bát - tám)",
+      "口 (khẩu - miệng)",
+      "子 (tử - con trai, hậu tố danh từ)"
+    ],
+    "gợi ý cách nhớ": "Quýt (橘) là loại cây (木) giúp giải quyết mâu thuẫn (矛) ở biên giới (冂) của 8 cái (八) miệng (口) cãi nhau.",
+    "các từ vựng liên quan": [
+      "水果 (shuǐguǒ - trái cây)",
+      "苹果 (píngguǒ - quả táo)",
+      "吃水果 (chī shuǐguǒ - ăn trái cây)",
+      "几个 (jǐ gè - mấy cái)"
+    ]
+  },
+  {
+    "hán tự": "多少",
+    "pynin": "duōshao",
+    "nghĩa": "bao nhiêu",
+    "bộ thủ": [
+      "夕 (tịch - chiều tối)",
+      "小 (tiểu - nhỏ, ít)"
+    ],
+    "gợi ý cách nhớ": "Hỏi mức độ từ nhiều (多) đến ít (少) chính là bao nhiêu.",
+    "các từ vựng liên quan": [
+      "多少钱 (duōshao qián - bao nhiêu tiền)",
+      "多 (duō - nhiều)",
+      "少 (shǎo - ít)",
+      "几个 (jǐ gè - mấy cái)"
+    ]
+  },
+  {
+    "hán tự": "斤",
+    "pynin": "jīn",
+    "nghĩa": "cân (đơn vị trọng lượng Trung Quốc = 500g / 0,5 kg)",
+    "bộ thủ": [
+      "斤 (cân - cái cân, rìu)",
+      "丿 (phiệt - nét phẩy)",
+      "一 (nhất - số một)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Hình dáng chiếc rìu / cái cân cổ dùng để đong đo trọng lượng.",
+    "các từ vựng liên quan": [
+      "公斤 (gōngjīn - ki-lô-gam, 1 kg)",
+      "一斤苹果 (yì jīn píngguǒ - một cân táo)",
+      "多少钱一斤 (duōshao qián yì jīn - bao nhiêu tiền một cân)",
+      "买 (mǎi - mua)"
+    ]
+  },
+  {
+    "hán tự": "公斤",
+    "pynin": "gōngjīn",
+    "nghĩa": "ki-lô-gam (kg = 1 kg)",
+    "bộ thủ": [
+      "八 (bát - tám)",
+      "厶 (tư - riêng tư)",
+      "斤 (cân - cái cân, rìu)",
+      "丿 (phiệt - nét phẩy)",
+      "一 (nhất - số một)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Đơn vị cân (斤) chuẩn công cộng/quốc tế (公) tương đương 1 kg.",
+    "các từ vựng liên quan": [
+      "斤 (jīn - cân [500g])",
+      "多少 (duōshao - bao nhiêu)",
+      "买 (mǎi - mua)",
+      "卖 (mài - bán)"
+    ]
+  },
+  {
+    "hán tự": "怎么",
+    "pynin": "zěnme",
+    "nghĩa": "thế nào, làm sao (+ động từ)",
+    "bộ thủ": [
+      "𠂉 (nhân nằm - nét phẩy + ngang)",
+      "心 (tâm - tấm lòng)",
+      "丿 (phiệt - nét phẩy)",
+      "丨 (cổn - nét sổ)",
+      "丶 (chủ - nét chấm)",
+      "厶 (tư - riêng tư)"
+    ],
+    "gợi ý cách nhớ": "Hỏi cách thức, trạng thái diễn ra (怎么) trước một hành động (+ V) như thế nào.",
+    "các từ vựng liên quan": [
+      "怎么样 (zěnmeyàng - thế nào, ra sao)",
+      "为什么 (wèishénme - tại sao)",
+      "怎么走 (zěnme zǒu - đi thế nào)",
+      "怎么卖 (zěnme mài - bán thế nào)"
+    ]
+  },
+  {
+    "hán tự": "怎么卖",
+    "pynin": "zěnme mài",
+    "nghĩa": "bán thế nào, bán ra sao",
+    "bộ thủ": [
+      "𠂉 (nhân nằm - nét phẩy + ngang)",
+      "心 (tâm - tấm lòng)",
+      "丿 (phiệt - nét phẩy)",
+      "丨 (cổn - nét sổ)",
+      "丶 (chủ - nét chấm)",
+      "厶 (tư - riêng tư)",
+      "十 (thập - số 10)",
+      "买 (mǎi - mua)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)",
+      "头 (đầu - đầu)"
+    ],
+    "gợi ý cách nhớ": "Ghép 怎么 (thế nào) với 卖 (bán) để hỏi giá cả hoặc cách thức bán hàng.",
+    "các từ vựng liên quan": [
+      "怎么 (zěnme - thế nào)",
+      "卖 (mài - bán)",
+      "买 (mǎi - mua)",
+      "多少钱 (duōshao qián - bao nhiêu tiền)"
+    ]
+  },
+  {
+    "hán tự": "元",
+    "pynin": "yuán",
+    "nghĩa": "đồng (đơn vị tiền tệ chính thức), nguyên",
+    "bộ thủ": [
+      "二 (nhị - số hai)",
+      "儿 (nhi - trẻ con / chân người)"
+    ],
+    "gợi ý cách nhớ": "Hai nét ngang (二) vững chãi nâng đỡ đôi chân (儿) đứng trên mặt đất tạo thành đơn vị tiền tệ gốc (元).",
+    "các từ vựng liên quan": [
+      "块 (kuài - đồng [khẩu ngữ])",
+      "角 (jiǎo - hào = 1/10 đồng)",
+      "分 (fēn - xu = 1/100 đồng)",
+      "块钱 (kuàiqián - tiền đồng)"
+    ]
+  },
+  {
+    "hán tự": "角",
+    "pynin": "jiǎo",
+    "nghĩa": "hào (1/10 đồng), góc, sừng",
+    "bộ thủ": [
+      "𠂉 (nhân nằm - nét phẩy + ngang)",
+      "用 (dụng - dùng)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Đơn vị tiền nhỏ hơn đồng/tệ một bậc (10 hào/mao = 1 đồng) và cũng là góc nhọn.",
+    "các từ vựng liên quan": [
+      "毛 (máo - hào/mao [khẩu ngữ])",
+      "元 (yuán - đồng)",
+      "块 (kuài - đồng [khẩu ngữ])",
+      "分 (fēn - xu)"
+    ]
+  },
+  {
+    "hán tự": "分",
+    "pynin": "fēn",
+    "nghĩa": "xu (1/100 đồng), chia, phân, phút",
+    "bộ thủ": [
+      "八 (bát - tám, chia ra)",
+      "刀 (đao - con dao)"
+    ],
+    "gợi ý cách nhớ": "Dùng dao (刀) chia tách (八) ra thành từng phần nhỏ (1/100 đồng hoặc phút).",
+    "các từ vựng liên quan": [
+      "元 (yuán - đồng)",
+      "角 (jiǎo - hào)",
+      "块 (kuài - đồng [khẩu ngữ])",
+      "分钟 (fēnzhōng - phút)"
+    ]
+  },
+  {
+    "hán tự": "块",
+    "pynin": "kuài",
+    "nghĩa": "đồng (khẩu ngữ), miếng, cục, tảng",
+    "bộ thủ": [
+      "土 (thổ - đất)",
+      "丨 (cổn - nét sổ)",
+      "𠂉 (nhân nằm - nét phẩy + ngang)",
+      "丶 (chủ - nét chấm)"
+    ],
+    "gợi ý cách nhớ": "Một cục/miếng đất (土) rắn chắc, trong giao tiếp hằng ngày dùng thay cho 元 làm đơn vị tiền (1 块 = 10 毛 = 100 分).",
+    "các từ vựng liên quan": [
+      "毛 (máo - hào/mao)",
+      "分 (fēn - xu)",
+      "元 (yuán - đồng)",
+      "一块钱 (yí kuài qián - một đồng tiền)"
+    ]
+  },
+  {
+    "hán tự": "毛",
+    "pynin": "máo",
+    "nghĩa": "hào, mao (1/10 đồng trong khẩu ngữ), lông",
+    "bộ thủ": [
+      "丿 (phiệt - nét phẩy)",
+      "一 (nhất - số một)",
+      "丨 (cổn - nét sổ)",
+      "乚 (ất - nét móc)"
+    ],
+    "gợi ý cách nhớ": "Những sợi lông mảnh nhỏ tượng trưng cho đơn vị tiền lẻ trong khẩu ngữ (10 毛 = 1 块).",
+    "các từ vựng liên quan": [
+      "块 (kuài - đồng [khẩu ngữ])",
+      "角 (jiǎo - hào)",
+      "元 (yuán - đồng)",
+      "分 (fēn - xu)"
+    ]
+  },
+  {
+    "hán tự": "快",
+    "pynin": "kuài",
+    "nghĩa": "nhanh, mau",
+    "bộ thủ": [
+      "忄 (tâm đứng - tâm trí)",
+      "夬 (quyết - quyết đoán)"
+    ],
+    "gợi ý cách nhớ": "Tâm trí (忄) quyết đoán (夬), dứt khoát thì hành động sẽ rất nhanh.",
+    "các từ vựng liên quan": [
+      "慢 (màn - chậm)",
+      "很快 (hěn kuài - rất nhanh)",
+      "快乐 (kuàilè - vui vẻ, hạnh phúc)",
+      "快点 (kuài diǎn - nhanh lên)"
+    ]
+  },
+  {
+    "hán tự": "筷子",
+    "pynin": "kuàizi",
+    "nghĩa": "đũa",
+    "bộ thủ": [
+      "⺮ / 竹 (trúc - tre, trúc)",
+      "忄 (tâm đứng - tâm trí)",
+      "夬 (quyết - quyết đoán)",
+      "子 (tử - con trai, hậu tố danh từ)"
+    ],
+    "gợi ý cách nhớ": "Đôi đũa làm từ tre (竹) gắp thức ăn nhanh nhẹn (快) trên bàn ăn.",
+    "các từ vựng liên quan": [
+      "碗 (wǎn - bát, chén)",
+      "吃饭 (chī fàn - ăn cơm)",
+      "吃 (chī - ăn)",
+      "快 (kuài - nhanh)"
+    ]
+  },
+  {
+    "hán tự": "慢",
+    "pynin": "màn",
+    "nghĩa": "chậm, thong thả",
+    "bộ thủ": [
+      "忄 (tâm đứng - tâm trí)",
+      "日 (nhật - mặt trời)",
+      "罒 / 网 (võng - cái lưới)",
+      "又 (hựu - lặp đi lặp lại)"
+    ],
+    "gợi ý cách nhớ": "Tâm trạng (忄) thong thả, chậm rãi dưới ánh mặt trời (日) qua nhiều lần (又).",
+    "các từ vựng liên quan": [
+      "快 (kuài - nhanh)",
+      "很慢 (hěn màn - rất chậm)",
+      "慢慢 (mànmàn - chậm chậm, từ từ)",
+      "走 (zǒu - đi)"
+    ]
+  },
+  {
+    "hán tự": "百",
+    "pynin": "bǎi",
+    "nghĩa": "trăm (100)",
+    "bộ thủ": [
+      "一 (nhất - số một)",
+      "白 (bạch - trắng)"
+    ],
+    "gợi ý cách nhớ": "Một (一) trăm (百) trang giấy trắng (白) xếp chồng lên nhau.",
+    "các từ vựng liên quan": [
+      "千 (qiān - nghìn)",
+      "万 (wàn - vạn / mười nghìn)",
+      "一百 (yìbǎi - một trăm)",
+      "几百 (jǐbǎi - mấy trăm)"
+    ]
+  },
+  {
+    "hán tự": "千",
+    "pynin": "qiān",
+    "nghĩa": "nghìn, ngàn (1.000)",
+    "bộ thủ": [
+      "丿 (phiệt - nét phẩy)",
+      "十 (thập - số mười)"
+    ],
+    "gợi ý cách nhớ": "Nét phẩy (丿) ở trên chữ thập (十) biểu thị con số lớn gấp bội: một nghìn.",
+    "các từ vựng liên quan": [
+      "百 (bǎi - trăm)",
+      "万 (wàn - vạn / mười nghìn)",
+      "一千 (yìqiān - một nghìn)",
+      "几千 (jǐqiān - mấy nghìn)"
+    ]
+  },
+  {
+    "hán tự": "万",
+    "pynin": "wàn",
+    "nghĩa": "vạn, mười nghìn (10.000)",
+    "bộ thủ": [
+      "一 (nhất - số một)",
+      "𠃋 (nét ngang gập móc)",
+      "丿 (phiệt - nét phẩy)"
+    ],
+    "gợi ý cách nhớ": "Đơn vị đếm lớn của tiếng Hán: 1 万 = 10.000 (1 vạn).",
+    "các từ vựng liên quan": [
+      "千 (qiān - nghìn)",
+      "百 (bǎi - trăm)",
+      "一万 (yí wàn - một vạn / 10.000)",
+      "几万 (jǐ wàn - mấy vạn)"
+    ]
+  },
+  {
+    "hán tự": "亿",
+    "pynin": "yì",
+    "nghĩa": "ức, trăm triệu (100.000.000)",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "乙 (ất - nét móc)"
+    ],
+    "gợi ý cách nhớ": "Con số cực lớn (1 亿 = 100 triệu = 1 vạn vạn) tính theo hệ đếm Hán ngữ.",
+    "các từ vựng liên quan": [
+      "万 (wàn - vạn / 10.000)",
+      "千 (qiān - nghìn)",
+      "百 (bǎi - trăm)",
+      "一亿 (yí yì - một trăm triệu)"
+    ]
+  },
+  {
+    "hán tự": "二",
+    "pynin": "èr",
+    "nghĩa": "hai (2, dùng đếm số, số thứ tự, < 200)",
+    "bộ thủ": [
+      "二 (nhị - số hai)",
+      "一 (nhất - số một)"
+    ],
+    "gợi ý cách nhớ": "Hai nét ngang song song biểu thị số hai.",
+    "các từ vựng liên quan": [
+      "两 (liǎng - hai [dùng trước lượng từ])",
+      "二十 (èrshí - hai mươi)",
+      "二百 (èrbǎi - hai trăm)",
+      "一 (yī - một)"
+    ]
+  },
+  {
+    "hán tự": "便",
+    "pynin": "pián",
+    "nghĩa": "tiện, tiện lợi (trong 便宜 piányi; đọc là biàn khi nghĩa là thuận tiện, đại tiện)",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "一 (nhất - số một)",
+      "日 (nhật - mặt trời, ngày)",
+      "八 (bát - phẩy mác)"
+    ],
+    "gợi ý cách nhớ": "Thật tiện (便) khi có người (亻) 1 (一) vào 1 ngày (日) đánh dấu X giúp mình (八).",
+    "các từ vựng liên quan": [
+      "便宜 (piányi - rẻ)",
+      "方便 (fāngbiàn - thuận tiện, tiện lợi)",
+      "随便 (suíbiàn - tùy tiện, cứ tự nhiên)",
+      "贵 (guì - đắt, quý)"
+    ]
+  },
+  {
+    "hán tự": "宜",
+    "pynin": "yí",
+    "nghĩa": "nghi, thích nghi, phù hợp",
+    "bộ thủ": [
+      "宀 (miên - mái nhà)",
+      "且 (thả - chồng cốp / đồng tiền cổ xếp chồng)"
+    ],
+    "gợi ý cách nhớ": "Thích nghi (宜) với cuộc sống dưới mái nhà (宀) có chồng cốp (且).",
+    "các từ vựng liên quan": [
+      "便宜 (piányi - rẻ)",
+      "适宜 (shìyí - thích hợp, thích nghi)",
+      "合宜 (héyí - phù hợp)",
+      "便 (pián - tiện)"
+    ]
+  },
+  {
+    "hán tự": "便宜",
+    "pynin": "piányi",
+    "nghĩa": "rẻ (giá cả rẻ)",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "一 (nhất - số một)",
+      "日 (nhật - mặt trời, ngày)",
+      "八 (bát - phẩy mác)",
+      "宀 (miên - mái nhà)",
+      "且 (thả - chồng cốp)"
+    ],
+    "gợi ý cách nhớ": "Ghép 便 và 宜 tạo thành từ chỉ giá cả rẻ, đối lập với 贵 (đắt).",
+    "các từ vựng liên quan": [
+      "贵 (guì - đắt, quý)",
+      "太便宜了 (tài piányi le - rẻ quá)",
+      "很便宜 (hěn piányi - rất rẻ)",
+      "买 (mǎi - mua)"
+    ]
+  },
+  {
+    "hán tự": "还",
+    "pynin": "hái",
+    "nghĩa": "còn, vẫn còn (đọc là huán khi nghĩa là trả lại)",
+    "bộ thủ": [
+      "辶 / ⻌ (sước - bước dài, đi)",
+      "不 (bất - không)"
+    ],
+    "gợi ý cách nhớ": "Vẫn còn (还) người bước dài (辶) không (不) trở lại.",
+    "các từ vựng liên quan": [
+      "还有 (háiyǒu - còn có, ngoài ra còn)",
+      "还是 (háishi - hay là, vẫn)",
+      "还没 (hái méi - vẫn chưa)",
+      "还钱 (huán qián - trả tiền)"
+    ]
+  },
+  {
+    "hán tự": "还",
+    "pynin": "huán",
+    "nghĩa": "hoàn, trả lại",
+    "bộ thủ": [
+      "辶 / ⻌ (sước - bước dài, đi)",
+      "不 (bất - không)"
+    ],
+    "gợi ý cách nhớ": "Đem đồ đi trả lại (还) cho người chủ sau khi mượn hoặc sử dụng.",
+    "các từ vựng liên quan": [
+      "还钱 (huán qián - trả tiền)",
+      "还书 (huán shū - trả sách)",
+      "还 (hái - còn, vẫn còn)",
+      "借 (jiè - mượn, cho mượn)"
+    ]
+  },
+  {
+    "hán tự": "别",
+    "pynin": "bié",
+    "nghĩa": "biệt, khác, ngoài ra, đừng (khi đi với động từ)",
+    "bộ thủ": [
+      "口 (khẩu - cái miệng)",
+      "力 (lực - sức lực, sức mạnh)",
+      "刂 (đao đứng - con dao)"
+    ],
+    "gợi ý cách nhớ": "Khi ly biệt (别) mưa đầy miệng (口) gồng sức (力) cầm dao (刂) tiễn.",
+    "các từ vựng liên quan": [
+      "别人 (biérén - người khác)",
+      "别的 (bié de - cái khác, khác)",
+      "别客气 (bié kèqi - đừng khách sáo)",
+      "别忘了 (bié wàng le - đừng quên)"
+    ]
+  },
+  {
+    "hán tự": "别人",
+    "pynin": "biérén",
+    "nghĩa": "người khác",
+    "bộ thủ": [
+      "口 (khẩu - cái miệng)",
+      "力 (lực - sức lực)",
+      "刂 (đao đứng - con dao)",
+      "人 (nhân - người)"
+    ],
+    "gợi ý cách nhớ": "Ghép 别 (khác) với 人 (người) chỉ những người xung quanh không phải mình.",
+    "các từ vựng liên quan": [
+      "别 (bié - khác, người khác)",
+      "别的 (bié de - cái khác)",
+      "大家 (dàjiā - mọi người)",
+      "自己 (zìjǐ - tự mình)"
+    ]
+  },
+  {
+    "hán tự": "别的",
+    "pynin": "bié de",
+    "nghĩa": "cái khác, khác",
+    "bộ thủ": [
+      "口 (khẩu - cái miệng)",
+      "力 (lực - sức lực)",
+      "刂 (đao đứng - con dao)",
+      "白 (bạch - trắng)",
+      "勺 (chước - bao bọc)",
+      "丶 (chủ - chấm)"
+    ],
+    "gợi ý cách nhớ": "Dùng 别 (khác) kèm trợ từ 的 tạo thành cụm từ chỉ sự vật, lựa chọn khác.",
+    "các từ vựng liên quan": [
+      "别人 (biérén - người khác)",
+      "别 (bié - khác)",
+      "其他 (qítā - khác, những cái khác)",
+      "还有 (háiyǒu - còn có)"
+    ]
+  },
+  {
+    "hán tự": "别的国家",
+    "pynin": "bié de guójiā",
+    "nghĩa": "quốc gia khác, nước khác",
+    "bộ thủ": [
+      "口 (khẩu - cái miệng)",
+      "力 (lực - sức lực)",
+      "刂 (đao đứng - con dao)",
+      "白 (bạch - trắng)",
+      "勺 (chước - bao bọc)",
+      "丶 (chủ - chấm)",
+      "囗 (vi - bao quanh)",
+      "玉 (ngọc - ngọc)",
+      "宀 (miên - mái nhà)",
+      "亠 (đầu - chấm đầu)",
+      "小 (tiểu - nhỏ)"
+    ],
+    "gợi ý cách nhớ": "Ghép cụm 别的 (khác) với 国家 (quốc gia, đất nước) để chỉ các nước khác.",
+    "các từ vựng liên quan": [
+      "国家 (guójiā - quốc gia, đất nước)",
+      "别的 (bié de - cái khác)",
+      "中国 (Zhōngguó - Trung Quốc)",
+      "越南 (Yuènán - Việt Nam)"
+    ]
+  },
+  {
+    "hán tự": "给",
+    "pynin": "gěi",
+    "nghĩa": "cho, đưa cho, cấp",
+    "bộ thủ": [
+      "纟 (mịch - sợi tơ nhỏ)",
+      "合 (hợp - hợp lại, phù hợp)",
+      "人 (nhân - người)",
+      "一 (nhất - số một)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Đưa cho (给) ai sợi tơ nhỏ (纟) xem có hợp (合) hay không.",
+    "các từ vựng liên quan": [
+      "给你 (gěi nǐ - đưa cho bạn)",
+      "送给 (sònggěi - tặng cho)",
+      "借给 (jiègěi - cho mượn)",
+      "打电话 (dǎ diànhuà - gọi điện thoại)"
+    ]
+  },
+  {
+    "hán tự": "合",
+    "pynin": "hé",
+    "nghĩa": "hợp, hợp lại, phù hợp",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "一 (nhất - số một)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Mọi người (人) cùng đồng lòng nhất (一) trí mở miệng (口) nói chuyện tạo nên sự phù hợp (合).",
+    "các từ vựng liên quan": [
+      "合适 (héshì - thích hợp, phù hợp)",
+      "合作 (hézuò - hợp tác)",
+      "给 (gěi - cho, đưa cho)",
+      "集合 (jíhé - tập hợp)"
+    ]
+  },
+  {
+    "hán tự": "一共",
+    "pynin": "yígòng",
+    "nghĩa": "tổng cộng",
+    "bộ thủ": [
+      "一 (nhất - số một)",
+      "艹 (thảo - cỏ)",
+      "八 (bát - tám)"
+    ],
+    "gợi ý cách nhớ": "Gom tất cả (共) lại thành một (一) khối thống nhất chính là tổng cộng.",
+    "các từ vựng liên quan": [
+      "一共多少钱 (yígòng duōshao qián - tổng cộng bao nhiêu tiền)",
+      "共同 (gòngtóng - cùng nhau, chung)",
+      "多少 (duōshao - bao nhiêu)",
+      "买 (mǎi - mua)"
+    ]
+  },
+  {
+    "hán tự": "找",
+    "pynin": "zhǎo",
+    "nghĩa": "tìm kiếm, thối lại (tiền thừa)",
+    "bộ thủ": [
+      "扌 (thủ - tay)",
+      "戈 (qua - binh khí dài / cái mác)"
+    ],
+    "gợi ý cách nhớ": "Tìm (找) gì thì tay (扌) cầm theo vũ khí qua (戈).",
+    "các từ vựng liên quan": [
+      "找钱 (zhǎo qián - thối tiền, trả lại tiền thừa)",
+      "找到 (zhǎodào - tìm thấy)",
+      "找人 (zhǎo rén - tìm người)",
+      "看 (kàn - nhìn, xem)"
+    ]
+  }
+]

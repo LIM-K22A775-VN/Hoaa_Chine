@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中文阅读室 · Tài liệu đọc tiếng Trung</title>
+<style>
+:root{
+ --bg:#fdf6f8;
+ --paper:#fffdfd;
+ --ink:#382e32;
+ --muted:#8e7c83;
+ --line:#f3e1e8;
+ --accent:#c86d88;
+ --accent-deep:#a9526c;
+ --soft:#fcebf1;
+ --blush:#f7dce5;
+ --shadow:0 12px 32px rgba(186,118,140,.08)
+}
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:
+  radial-gradient(circle at 8% 12%, rgba(249,214,226,.55) 0%, transparent 28%),
+  radial-gradient(circle at 92% 18%, rgba(252,226,235,.6) 0%, transparent 30%),
+  radial-gradient(circle at 85% 88%, rgba(246,205,220,.45) 0%, transparent 32%),
+  var(--bg);
+ color:var(--ink);
+ font-family:Inter,"Segoe UI",Arial,sans-serif;
+ min-height:100vh
+}
+button,input,select{font:inherit}
+button{cursor:pointer}
+
+.top{
+ height:68px;
+ background:rgba(255,253,253,.92);
+ backdrop-filter:blur(8px);
+ border-bottom:1px solid var(--line);
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ padding:0 max(20px,calc((100vw - 960px)/2));
+ position:sticky;
+ top:0;
+ z-index:20
+}
+.brand{display:flex;align-items:center;gap:11px;font-weight:750;letter-spacing:.2px}
+.brandmark{
+ width:35px;height:35px;border-radius:12px;
+ background:linear-gradient(135deg,#d8829c,#b95c78);
+ color:white;display:grid;place-items:center;
+ font-family:serif;font-size:20px;flex:none;
+ box-shadow:0 4px 12px rgba(200,109,136,.22)
+}
+.brand small{display:block;color:var(--muted);font-size:11px;font-weight:500;letter-spacing:1.4px;margin-top:2px}
+.topright{display:flex;align-items:center;gap:10px}
+.rate{font-size:12px;color:var(--muted)}
+.rate input{width:82px;vertical-align:middle;accent-color:var(--accent)}
+
+.wrap{max-width:960px;margin:28px auto;padding:0 20px}
+
+.hero{
+ background:linear-gradient(135deg,#fcebf1 0%,#f7dce6 55%,#f9e5ec 100%);
+ border:1px solid #f2d5e0;
+ border-radius:20px;
+ padding:24px 28px;
+ margin-bottom:18px;
+ position:relative;
+ overflow:hidden;
+ box-shadow:0 8px 24px rgba(196,125,148,.08)
+}
+.hero:before{
+ content:"✿";
+ position:absolute;
+ right:84px;
+ top:12px;
+ font-size:28px;
+ color:rgba(214,122,150,.28);
+ pointer-events:none
+}
+.hero:after{
+ content:"❀";
+ position:absolute;
+ right:22px;
+ bottom:-16px;
+ font-size:105px;
+ color:rgba(255,255,255,.55);
+ transform:rotate(12deg);
+ pointer-events:none
+}
+.eyebrow{font-size:10.5px;letter-spacing:2px;color:var(--accent-deep);font-weight:750;position:relative;z-index:1}
+.hero h1{font-family:Georgia,serif;font-weight:500;font-size:29px;margin:8px 0 6px;position:relative;z-index:1;color:#3b2b31}
+.hero p{font-size:13px;color:#735f67;margin:0;max-width:540px;line-height:1.6;position:relative;z-index:1}
+
+.toolbar{display:flex;align-items:center;gap:10px;margin:0 0 15px;flex-wrap:wrap}
+.lesson-col{position:relative;flex:none}
+.btn{
+ border:1px solid var(--line);
+ background:var(--paper);
+ padding:9px 13px;
+ border-radius:11px;
+ font-size:12px;
+ color:#635259;
+ white-space:nowrap;
+ display:inline-flex;
+ align-items:center;
+ gap:6px;
+ transition:.15s
+}
+.btn:hover,.btn.active-toggle{border-color:#e8bfd0;color:var(--accent-deep);background:var(--soft)}
+.btn.primary{
+ background:linear-gradient(135deg,#d47b96,#b75976);
+ border-color:#c66985;
+ color:white;
+ justify-content:center
+}
+.btn.primary:hover{opacity:.95;color:white}
+
+.lesson-dropdown{
+ display:none;
+ position:absolute;
+ top:calc(100% + 8px);
+ left:0;
+ width:310px;
+ max-width:calc(100vw - 40px);
+ background:var(--paper);
+ border:1px solid #efd6e0;
+ border-radius:16px;
+ padding:12px;
+ box-shadow:var(--shadow);
+ z-index:30
+}
+.lesson-dropdown.open{display:block}
+.drop-head{display:flex;align-items:center;justify-content:space-between;padding:2px 4px 10px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.drop-title{font-size:11px;letter-spacing:1.5px;color:var(--muted);font-weight:700}
+.close-drop{border:1px solid var(--line);background:#fdf7f9;color:#756269;border-radius:7px;padding:3px 8px;font-size:11px}
+.close-drop:hover{border-color:#e8bfd0;color:var(--accent-deep)}
+
+.lessons{display:grid;gap:5px;max-height:55vh;overflow-y:auto;padding-right:2px}
+.lesson{
+ width:100%;
+ border:1px solid transparent;
+ background:transparent;
+ border-radius:11px;
+ padding:9px 11px;
+ text-align:left;
+ display:flex;
+ align-items:center;
+ gap:10px;
+ color:#5c4c52;
+ transition:.15s
+}
+.lesson:hover{background:#fdf3f7}
+.lesson.active{background:var(--soft);border-color:#f0cedb;color:var(--accent-deep)}
+.num{
+ width:27px;height:27px;border-radius:8px;
+ background:#f8eaef;color:#8c6a76;
+ display:grid;place-items:center;font-size:12px;font-weight:700;flex:none
+}
+.lesson.active .num{background:#fffdfd;color:var(--accent-deep)}
+.lessoninfo{display:flex;flex-direction:column;min-width:0}
+.lessonname{font-size:13px;font-weight:650;line-height:1.3}
+.lessonmeta{font-size:11px;color:#9c8890;margin-top:2px}
+.drop-actions{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.drop-actions p{font-size:11px;color:#826e76;line-height:1.5;margin:0 0 8px}
+
+.search{flex:1;min-width:190px;position:relative}
+.search input{
+ width:100%;
+ border:1px solid var(--line);
+ background:var(--paper);
+ border-radius:11px;
+ padding:10px 13px 10px 36px;
+ outline:none;
+ font-size:13px;
+ color:var(--ink)
+}
+.search input:focus{border-color:#e4b6c8;box-shadow:0 0 0 3px rgba(214,122,150,.12)}
+.search:before{content:"⌕";position:absolute;left:12px;top:4px;font-size:21px;color:#b297a1;pointer-events:none}
+.count{font-size:12px;color:var(--muted);white-space:nowrap}
+
+.cards{display:grid;gap:12px}
+.word{
+ background:var(--paper);
+ border:1px solid var(--line);
+ border-radius:16px;
+ padding:18px 20px;
+ box-shadow:0 6px 18px rgba(196,125,148,.06);
+ position:relative;
+ overflow:hidden
+}
+.word:after{
+ content:"✿";
+ position:absolute;
+ right:14px;
+ bottom:8px;
+ font-size:18px;
+ color:rgba(218,136,162,.18);
+ pointer-events:none
+}
+.wordtop{display:grid;grid-template-columns:80px minmax(0,1fr) auto;align-items:center;gap:16px}
+.hanzi{
+ font-family:"Noto Serif CJK SC","Songti SC",serif;
+ font-size:43px;line-height:1.2;
+ color:#3b2c32;text-align:center;
+ background:#fdf4f7;
+ border:1px solid #f6e1e9;
+ border-radius:14px;
+ padding:6px 4px
+}
+.wordinfo{min-width:0}
+.pinyin{font-size:15.5px;color:var(--accent-deep);font-weight:700;letter-spacing:.3px}
+.meaning{font-size:13.5px;color:#68565d;margin-top:5px}
+.sound{
+ width:38px;height:38px;
+ border:1px solid #efd2dd;
+ background:#fdf2f6;
+ border-radius:50%;
+ color:var(--accent-deep);
+ font-size:16px;
+ display:grid;place-items:center;
+ flex:none;
+ transition:.15s
+}
+.sound:hover{background:var(--accent);border-color:var(--accent);color:white}
+
+.details{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0 0 96px;position:relative;z-index:1}
+.detailbtn{
+ border:1px solid #f4e3ea;
+ background:#fdf8fa;
+ color:#7c6770;
+ padding:7px 10px;
+ border-radius:8px;
+ font-size:11px;
+ transition:.15s
+}
+.detailbtn:hover,.detailbtn.open{color:var(--accent-deep);border-color:#e7bfd0;background:var(--soft)}
+.detailpanel{
+ margin:10px 0 0 96px;
+ padding:12px 14px;
+ background:#fdf6f8;
+ border:1px solid #f4e2e9;
+ border-radius:11px;
+ font-size:12px;line-height:1.8;
+ color:#615057;
+ position:relative;z-index:1
+}
+.detailpanel ul{padding-left:18px;margin:3px 0}
+.detailpanel p{margin:0}
+.detailpanel .vocab{display:flex;flex-wrap:wrap;gap:7px}
+.vocabitem{background:#fffdfd;border:1px solid #f1dce4;padding:6px 9px;border-radius:8px}
+.vocabitem b{font-size:14px;color:#3b2c32}
+.vocabitem span{color:#b55b77}
+
+.empty{
+ background:var(--paper);
+ border:1px dashed #e7c7d4;
+ border-radius:16px;
+ padding:40px 25px;
+ text-align:center;
+ color:var(--muted)
+}
+.empty strong{display:block;color:#4a3940;margin-bottom:7px}
+.footer{text-align:center;color:#b29ca4;font-size:11.5px;padding:25px 0 40px}
+.fileinput{display:none}
+
+@media(max-width:760px){
+ .top{height:60px;padding:0 14px}
+ .brandmark{width:32px;height:32px;font-size:19px;border-radius:10px}
+ .brand small{font-size:10px;letter-spacing:1.1px}
+ .rate{display:none}
+ .wrap{margin:14px auto;padding:0 12px}
+ .hero{padding:18px 18px;border-radius:16px;margin-bottom:14px}
+ .hero:before{right:54px;top:10px;font-size:22px}
+ .hero:after{font-size:88px;right:12px;bottom:-14px}
+ .hero h1{font-size:23px}
+ .hero p{font-size:12.5px}
+ .toolbar{display:grid;grid-template-columns:1fr auto;gap:8px;margin-bottom:12px}
+ .lesson-col{grid-column:1 / -1}
+ #toggleLessons{width:100%;justify-content:space-between;padding:10px 13px;font-size:12.5px}
+ .lesson-dropdown{width:100%;max-width:100%}
+ .search{min-width:0}
+ .search input{padding:9px 12px 9px 34px;font-size:13px}
+ .search:before{top:3px;left:11px}
+ #readAll{padding:9px 11px}
+ .count{display:none}
+ .word{padding:14px;border-radius:14px}
+ .wordtop{grid-template-columns:58px minmax(0,1fr) auto;gap:11px}
+ .hanzi{font-size:35px;border-radius:12px}
+ .pinyin{font-size:14px}
+ .meaning{font-size:12.5px}
+ .sound{width:34px;height:34px;font-size:15px}
+ .details{margin:12px 0 0 69px;gap:6px}
+ .detailbtn{padding:6px 9px}
+ .detailpanel{margin:9px 0 0 0;padding:11px 12px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="brand"><div class="brandmark">❀</div><div>中文阅读室<small>CHINESE READING NOTES</small></div></div>
+ <div class="topright"><span class="rate">Tốc độ đọc <input id="speed" type="range" min=".65" max="1.15" step=".05" value=".85"></span><button class="btn" id="stopBtn">■ Dừng đọc</button></div>
+</header>
+<div class="wrap">
+ <section class="hero">
+  <div class="eyebrow" id="eyebrow">✿ BÀI 01 · TÀI LIỆU ĐỌC</div>
+  <h1 id="lessonTitle">Từ vựng cơ bản</h1>
+  <p id="lessonDesc">Đọc Hán tự, quan sát pinyin và nghĩa tiếng Việt. Nhấn biểu tượng loa để nghe phát âm tiếng Trung.</p>
+ </section>
+ <div class="toolbar">
+  <div class="lesson-col" id="lessonCol">
+   <button class="btn" id="toggleLessons" aria-expanded="false" aria-controls="lessonDropdown">
+    <span>✿ Danh sách bài học</span>
+    <span id="currentBadge" style="color:var(--accent-deep);font-weight:700">01</span>
+   </button>
+   <div class="lesson-dropdown" id="lessonDropdown" role="region" aria-label="Danh sách bài học">
+    <div class="drop-head">
+     <span class="drop-title">❀ CHỌN BÀI HỌC</span>
+     <button class="close-drop" id="closeLessons" title="Đóng danh sách">✕ Đóng</button>
+    </div>
+    <nav class="lessons" id="lessons"></nav>
+    <div class="drop-actions">
+     <p>Tự động đọc <code>bai1.json</code> – <code>bai11.json</code> qua máy chủ cục bộ, hoặc chọn file JSON cho bài đang mở.</p>
+     <button class="btn primary" id="importBtn" style="width:100%">＋ Nhập dữ liệu bài này</button>
+     <input class="fileinput" type="file" id="fileInput" accept=".json,application/json">
+    </div>
+   </div>
+  </div>
+  <div class="search"><input id="search" type="search" placeholder="Tìm Hán tự, pinyin hoặc nghĩa tiếng Việt..."></div>
+  <span class="count" id="count"></span>
+  <button class="btn" id="readAll">▶ Đọc bài</button>
+ </div>
+ <section class="cards" id="cards"></section>
+ <div class="footer">❀ 中文阅读室 · Học chậm, đọc kỹ, nhớ lâu ✿</div>
+</div>
+<script>
+const initialData = [{"hán tự": "你", "pinyin": "nǐ", "nghĩa": "bạn", "bộ thủ": ["亻 (nhân đứng)"], "gợi ý cách nhớ": "Người đứng (亻) ở cạnh mình thì chính là bạn.", "các từ vựng liên quan": ["你们 (nǐmen - các bạn)", "你好 (nǐhǎo - xin chào)", "你的 (nǐ de - của bạn)", "你呢 (nǐ ne - còn bạn thì sao)"]}, {"hán tự": "您", "pinyin": "nín", "nghĩa": "ngài", "bộ thủ": ["心 (tâm)", "你 (bạn - thành phần trên)"], "gợi ý cách nhớ": "Dùng cả tấm lòng (心) để kính trọng gọi người đối diện (你) là ngài.", "các từ vựng liên quan": ["您好 (nín hǎo - kính chào ngài)", "您贵姓 (nín guìxìng - quý danh của ngài là gì)", "请您 (qǐng nín - mời ngài)", "您的 (nín de - của ngài)"]}, {"hán tự": "好", "pinyin": "hǎo", "nghĩa": "tốt, đẹp", "bộ thủ": ["女 (nữ)", "子 (tử - con trai)"], "gợi ý cách nhớ": "Có người phụ nữ (女) và con trai (子) bên nhau tạo nên gia đình trọn vẹn, tốt đẹp.", "các từ vựng liên quan": ["你好 (nǐhǎo - xin chào)", "很好 (hěn hǎo - rất tốt)", "好吃 (hǎochī - ngon)", "好看 (hǎokàn - đẹp, hay)"]}, {"hán tự": "我", "pinyin": "wǒ", "nghĩa": "tôi", "bộ thủ": ["手 (thủ - tay)", "戈 (qua - vũ khí)"], "gợi ý cách nhớ": "Tay (手) cầm vũ khí (戈) để tự bảo vệ bản thân mình (tôi).", "các từ vựng liên quan": ["我们 (wǒmen - chúng tôi)", "我的 (wǒ de - của tôi)", "我也 (wǒ yě - tôi cũng)", "我是 (wǒ shì - tôi là)"]}, {"hán tự": "爱", "pinyin": "ài", "nghĩa": "yêu", "bộ thủ": ["爫 / 爪 (trảo - móng)", "冖 (mịch - trùm khăn lên)", "友 (hữu - bạn)"], "gợi ý cách nhớ": "Bàn tay đưa ra che chở (爪 + 冖) cho người bạn (友) thân thiết chính là yêu.", "các từ vựng liên quan": ["爱情 (àiqíng - tình yêu)", "喜欢 (xǐhuan - thích)", "可爱 (kě'ài - đáng yêu)", "爱人 (àirén - người yêu, bạn đời)"]}, {"hán tự": "他", "pinyin": "tā", "nghĩa": "anh ấy, ông ấy", "bộ thủ": ["亻 (nhân đứng)", "也 (dã - cũng)"], "gợi ý cách nhớ": "Người đứng (亻) kia cũng (也) là một người nam giới -> anh ấy/ông ấy.", "các từ vựng liên quan": ["他们 (tāmen - họ, các anh ấy)", "他的 (tā de - của anh ấy)", "其他 (qítā - khác, những cái khác)", "他人 (tārén - người khác)"]}, {"hán tự": "她", "pinyin": "tā", "nghĩa": "cô ấy", "bộ thủ": ["女 (nữ)", "也 (dã - cũng)"], "gợi ý cách nhớ": "Người phụ nữ (女) kia cũng (也) là một người -> cô ấy.", "các từ vựng liên quan": ["她们 (tāmen - họ, các cô ấy)", "她的 (tā de - của cô ấy)", "她呢 (tā ne - còn cô ấy thì sao)", "她是 (tā shì - cô ấy là)"]}, {"hán tự": "们", "pinyin": "men", "nghĩa": "biểu thị số nhiều cho người và đại từ", "bộ thủ": ["亻 (nhân đứng)", "门 (môn - cửa)"], "gợi ý cách nhớ": "Nhiều người đứng (亻) sau cánh cửa (门) tạo thành một tập thể/nhóm người.", "các từ vựng liên quan": ["我们 (wǒmen - chúng tôi)", "你们 (nǐmen - các bạn)", "他们 (tāmen - họ)", "同学们 (tóngxuémen - các bạn học)"]}, {"hán tự": "不", "pinyin": "bù", "nghĩa": "không", "bộ thủ": ["一 (nhất - một)", "丨 (cổn - nét sổ)", "丿 (phiệt - nét phẩy)", "丶 (chủ - nét chấm)"], "gợi ý cách nhớ": "Chim bay lên trời gặp trần ngang (一) cản lại, không bay lên được nữa.", "các từ vựng liên quan": ["不是 (bù shì - không phải)", "不好 (bù hǎo - không tốt)", "不用 (bù yòng - không cần)", "不行 (bù xíng - không được)"]}, {"hán tự": "吗", "pinyin": "ma", "nghĩa": "...không? ...à? (trợ từ nghi vấn)", "bộ thủ": ["口 (khẩu - miệng)", "马 (mã - con ngựa)"], "gợi ý cách nhớ": "Mở miệng (口) ra hỏi xem có phải là con ngựa (马) không?", "các từ vựng liên quan": ["好吗 (hǎo ma - được không?)", "是吗 (shì ma - vậy sao?)", "对吗 (duì ma - đúng không?)", "行吗 (xíng ma - được không?)"]}, {"hán tự": "大", "pinyin": "dà", "nghĩa": "to, lớn", "bộ thủ": ["大 (đại - to, lớn)"], "gợi ý cách nhớ": "Hình ảnh một người (人) dang rộng hai tay (一) để diễn tả thứ gì đó rất to lớn.", "các từ vựng liên quan": ["大学 (dàxué - đại học)", "大家 (dàjiā - mọi người)", "多大 (duō dà - bao nhiêu tuổi / lớn cỡ nào)", "大人 (dàrén - người lớn)"]}, {"hán tự": "小", "pinyin": "xiǎo", "nghĩa": "nhỏ, bé", "bộ thủ": ["小 (tiểu - nhỏ)"], "gợi ý cách nhớ": "Một vật bị chia nhỏ thành những mảnh vụn li ti hai bên.", "các từ vựng liên quan": ["小姐 (xiǎojiě - cô, tiểu thư)", "小朋友 (xiǎo péngyǒu - bạn nhỏ)", "大小 (dàxiǎo - lớn nhỏ, kích cỡ)", "小猫 (xiǎo māo - mèo con)"]}, {"hán tự": "白", "pinyin": "bái", "nghĩa": "trắng", "bộ thủ": ["白 (bạch - trắng)"], "gợi ý cách nhớ": "Mặt trời (日) vừa ló rạng tỏa ra một tia sáng (丿) trắng tinh khôi.", "các từ vựng liên quan": ["白色 (báisè - màu trắng)", "明白 (míngbai - hiểu, rõ)", "白天 (báitiān - ban ngày)", "白开水 (báikāishuǐ - nước đun sôi để nguội)"]}, {"hán tự": "一", "pinyin": "yī", "nghĩa": "số 1", "bộ thủ": ["一 (nhất - một)"], "gợi ý cách nhớ": "Một nét gạch ngang duy nhất tượng trưng cho số 1.", "các từ vựng liên quan": ["一个 (yí ge - một cái / một người)", "一起 (yìqǐ - cùng nhau)", "一点 (yìdiǎn - một chút)", "第一 (dì-yī - thứ nhất)"]}, {"hán tự": "二", "pinyin": "èr", "nghĩa": "số 2", "bộ thủ": ["二 (nhị - hai)"], "gợi ý cách nhớ": "Hai nét gạch ngang song song tượng trưng cho số 2.", "các từ vựng liên quan": ["二十 (èrshí - hai mươi)", "二月 (èryuè - tháng hai)", "第二 (dì-èr - thứ hai)", "二百 (èrbǎi - hai trăm)"]}, {"hán tự": "三", "pinyin": "sān", "nghĩa": "số 3", "bộ thủ": ["一 (nhất - một)", "二 (nhị - hai)"], "gợi ý cách nhớ": "Ba nét gạch ngang xếp chồng lên nhau tượng trưng cho số 3.", "các từ vựng liên quan": ["三天 (sān tiān - ba ngày)", "三月 (sānyuè - tháng ba)", "三十 (sānshí - ba mươi)", "第三 (dì-sān - thứ ba)"]}, {"hán tự": "四", "pinyin": "sì", "nghĩa": "số 4", "bộ thủ": ["囗 (vi - vây quanh)", "儿 (nhi - trẻ nhỏ)"], "gợi ý cách nhớ": "Không gian khép kín bốn bức tường (囗) bao bọc lấy đứa trẻ (儿) bên trong.", "các từ vựng liên quan": ["四月 (sìyuè - tháng tư)", "四十 (sìshí - bốn mươi)", "四季 (sìjì - bốn mùa)", "四处 (sìchù - khắp nơi)"]}, {"hán tự": "五", "pinyin": "wǔ", "nghĩa": "số 5", "bộ thủ": ["二 (nhị - hai)", "丨 (cổn - nét sổ)", "𠃍 (nét ngang gập)"], "gợi ý cách nhớ": "Chữ số 5 cách điệu nằm gọn giữa hai nét ngang trên và dưới (二).", "các từ vựng liên quan": ["五月 (wǔyuè - tháng năm)", "五十 (wǔshí - năm mươi)", "五颜六色 (wǔyán-liùsè - ngũ sắc, nhiều màu)", "周五 (zhōuwǔ - thứ sáu)"]}, {"hán tự": "六", "pinyin": "liù", "nghĩa": "số 6", "bộ thủ": ["亠 (đầu - nét chấm ngang)", "八 (bát - số tám)"], "gợi ý cách nhớ": "Mái nhà che (亠) phía trên hai chân dang rộng (八) giống hình người đứng.", "các từ vựng liên quan": ["六月 (liùyuè - tháng sáu)", "六十 (liùshí - sáu mươi)", "周六 (zhōuliù - thứ bảy)", "六点 (liù diǎn - 6 giờ)"]}, {"hán tự": "七", "pinyin": "qī", "nghĩa": "số 7", "bộ thủ": ["一 (nhất - một)", "乚 (ẩn - nét sổ cong móc)"], "gợi ý cách nhớ": "Giống số 7 viết ngược lộn đầu xuống dưới.", "các từ vựng liên quan": ["七月 (qīyuè - tháng bảy)", "七十 (qīshí - bảy mươi)", "七上八下 (qīshàng-bāxià - bồn chồn, lo lắng)", "七点 (qī diǎn - 7 giờ)"]}, {"hán tự": "八", "pinyin": "bā", "nghĩa": "số 8", "bộ thủ": ["八 (bát - số tám)"], "gợi ý cách nhớ": "Hai nét phẩy và mác tách đôi sang hai bên, chia đều thành 8.", "các từ vựng liên quan": ["八月 (bāyuè - tháng tám)", "八十 (bāshí - tám mươi)", "八点 (bā diǎn - 8 giờ)", "八方 (bāfāng - tứ phía, tám phương)"]}, {"hán tự": "九", "pinyin": "jiǔ", "nghĩa": "số 9", "bộ thủ": ["丿 (phiệt - nét phẩy)", "乙 (ất - can Ất)"], "gợi ý cách nhớ": "Nét phẩy (丿) xuyên qua nét móc cong (乙) tạo thành hình số 9 cách điệu.", "các từ vựng liên quan": ["九月 (jiǔyuè - tháng chín)", "九十 (jiǔshí - chín mươi)", "九点 (jiǔ diǎn - 9 giờ)", "长久 (chángjiǔ - lâu dài)"]}, {"hán tự": "十", "pinyin": "shí", "nghĩa": "số 10", "bộ thủ": ["十 (thập - mười)"], "gợi ý cách nhớ": "Hình dấu cộng (+) biểu thị sự tổng hợp trọn vẹn đủ 10.", "các từ vựng liên quan": ["十月 (shíyuè - tháng mười)", "十分 (shífēn - vô cùng, rất)", "二十 (èrshí - hai mươi)", "十点 (shí diǎn - 10 giờ)"]}, {"hán tự": "百", "pinyin": "bǎi", "nghĩa": "trăm", "bộ thủ": ["一 (nhất - một)", "白 (bạch - trắng)"], "gợi ý cách nhớ": "Một (一) tờ giấy trắng (白) viết kín được một trăm chữ.", "các từ vựng liên quan": ["一百 (yìbǎi - một trăm)", "百分之百 (bǎifēn zhī bǎi - một trăm phần trăm)", "百货 (bǎihuò - bách hóa)", "百花 (bǎihuā - trăm hoa)"]}, {"hán tự": "千", "pinyin": "qiān", "nghĩa": "nghìn", "bộ thủ": ["丿 (phiệt - nét phẩy)", "十 (thập - mười)"], "gợi ý cách nhớ": "Thêm một nét phẩy (丿) lên đầu chữ mười (十) là tăng gấp trăm lần thành một nghìn.", "các từ vựng liên quan": ["一千 (yìqiān - một nghìn)", "千万 (qiānwàn - nghìn vạn, nhất định)", "千秋 (qiānqiū - thiên thu, muôn đời)", "成千上万 (chéngqiān-shàngwàn - hàng nghìn hàng vạn)"]}, {"hán tự": "个", "pinyin": "gè", "nghĩa": "cái, con... (lượng từ)", "bộ thủ": ["人 (nhân - người)", "丨 (cổn - nét sổ)"], "gợi ý cách nhớ": "Một người (人) đứng thẳng (丨) dùng để đếm từng cá thể, cái, con.", "các từ vựng liên quan": ["一个 (yí ge - một cái / một người)", "这个 (zhège - cái này)", "那个 (nàge - cái kia)", "几个 (jǐ ge - mấy cái / mấy người)"]}, {"hán tự": "人", "pinyin": "rén", "nghĩa": "người", "bộ thủ": ["人 (nhân - người)"], "gợi ý cách nhớ": "Hình dáng một người đang đứng bước đi bằng hai chân.", "các từ vựng liên quan": ["中国人 (Zhōngguórén - người Trung Quốc)", "家人 (jiārén - người nhà)", "别人 (biérén - người khác)", "人们 (rénmen - mọi người, loài người)"]}, {"hán tự": "老师", "pinyin": "lǎoshī", "nghĩa": "thầy giáo, cô giáo", "bộ thủ": ["老 (lão - già)", "土 (thổ - đất)", "丿 (phiệt - nét phẩy)", "匕 (chủy - cái muỗng)", "师 (sư - thầy, quân đội)", "丨 (cổn - nét sổ)", "巾 (cân - cái khăn)"], "gợi ý cách nhớ": "Người lớn tuổi (老) có nhiều trải nghiệm gắn bó với đất đai (土) và dùng chiếc khăn (巾) cầm tay (丨) chỉ dạy học trò thành thầy/cô giáo (师).", "các từ vựng liên quan": ["王老师 (Wáng lǎoshī - thầy/cô Vương)", "老师好 (lǎoshī hǎo - chào thầy/cô)", "语文老师 (yǔwén lǎoshī - giáo viên ngữ văn)", "请教老师 (qǐngjiào lǎoshī - thỉnh giáo thầy/cô)"]}, {"hán tự": "老", "pinyin": "lǎo", "nghĩa": "già, lớn tuổi", "bộ thủ": ["老 (lão - già)", "土 (thổ - đất)", "丿 (phiệt - nét phẩy)", "匕 (chủy - cái muỗng)"], "gợi ý cách nhớ": "Người lớn tuổi sống lâu năm trên mặt đất (土) với nét phẩy (丿) tóc bạc và chiếc muỗng (匕) ăn cơm.", "các từ vựng liên quan": ["老师 (lǎoshī - thầy/cô giáo)", "老人 (lǎorén - người già, người lớn tuổi)", "老家 (lǎojiā - quê nhà)", "老板 (lǎobǎn - ông chủ)"]}, {"hán tự": "师", "pinyin": "shī", "nghĩa": "thầy, sư phụ, quân đội", "bộ thủ": ["丨 (cổn - nét sổ)", "巾 (cân - cái khăn)"], "gợi ý cách nhớ": "Một cây gậy/cây cờ dựng thẳng (丨) bên cạnh tấm khăn/vải (巾) — biểu tượng của người dẫn dắt và truyền dạy.", "các từ vựng liên quan": ["老师 (lǎoshī - thầy/cô giáo)", "律师 (lǜshī - luật sư)", "医师 (yīshī - bác sĩ)", "师傅 (shīfu - sư phụ, bác thợ)"]}];
+const lessonNames = ["Từ vựng cơ bản","Bài 02","Bài 03","Bài 04","Bài 05","Bài 06","Bài 07","Bài 08","Bài 09","Bài 10","Bài 11"];
+const lessons = Array.from({length:11},(_,i)=>({baseName:lessonNames[i],name:lessonNames[i],items:i===0?initialData:null}));
+let current=0, speechQueue=[], queueIndex=0, isDropdownOpen=false;
+const $=id=>document.getElementById(id);
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function getPinyin(item){return item?.pinyin ?? item?.pynin ?? "";}
+
+function setDropdownOpen(open){
+ isDropdownOpen=Boolean(open);
+ $('lessonDropdown').classList.toggle('open',isDropdownOpen);
+ $('toggleLessons').classList.toggle('active-toggle',isDropdownOpen);
+ $('toggleLessons').setAttribute('aria-expanded',String(isDropdownOpen));
+}
+
+function renderLessons(){
+ $('currentBadge').textContent=String(current+1).padStart(2,'0');
+ $('lessons').innerHTML=lessons.map((l,i)=>`<button class="lesson ${i===current?'active':''}" data-i="${i}"><span class="num">${String(i+1).padStart(2,'0')}</span><span class="lessoninfo"><span class="lessonname">${escapeHtml(l.name)}</span><span class="lessonmeta">${l.items?l.items.length+' mục từ':'Chưa có dữ liệu'}</span></span></button>`).join('');
+ document.querySelectorAll('.lesson').forEach(b=>b.addEventListener('click',()=>{
+  selectLesson(+b.dataset.i);
+  setDropdownOpen(false);
+ }));
+}
+
+function selectLesson(i){
+ current=i;
+ $('search').value='';
+ renderLessons();
+ $('eyebrow').textContent=`✿ BÀI ${String(i+1).padStart(2,'0')} · TÀI LIỆU ĐỌC`;
+ $('lessonTitle').textContent=lessons[i].name;
+ $('lessonDesc').textContent=lessons[i].items?'Đọc Hán tự, quan sát pinyin và nghĩa tiếng Việt. Nhấn biểu tượng loa để nghe phát âm tiếng Trung.':'Bài học này chưa có dữ liệu. Hãy nhập file JSON của bài tương ứng để bắt đầu đọc.';
+ renderCards();
+}
+
+function play(text){
+ if(!('speechSynthesis'in window)){alert('Trình duyệt này chưa hỗ trợ đọc văn bản.');return;}
+ speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='zh-CN';u.rate=+$('speed').value;
+ const voices=speechSynthesis.getVoices();const zh=voices.find(v=>v.lang.toLowerCase().startsWith('zh-cn'))||voices.find(v=>v.lang.toLowerCase().startsWith('zh'));
+ if(zh)u.voice=zh;speechSynthesis.speak(u);
+}
+
+function playSequence(){
+ const items=lessons[current].items||[];if(!items.length)return;
+ speechSynthesis.cancel();speechQueue=items.map(x=>x['hán tự']);queueIndex=0;
+ const next=()=>{if(queueIndex>=speechQueue.length)return;const u=new SpeechSynthesisUtterance(speechQueue[queueIndex++]);u.lang='zh-CN';u.rate=+$('speed').value;const v=speechSynthesis.getVoices();u.voice=v.find(x=>x.lang.toLowerCase().startsWith('zh-cn'))||v.find(x=>x.lang.toLowerCase().startsWith('zh'))||null;u.onend=next;speechSynthesis.speak(u)};next();
+}
+
+function renderCards(){
+ const items=lessons[current].items;
+ if(!items){$('cards').innerHTML='<div class="empty"><strong>❀ Bài học chưa có nội dung</strong>Mở “Danh sách bài học” và nhấn “Nhập dữ liệu bài này” để tải file JSON.</div>';$('count').textContent='0 mục từ';return;}
+ const q=$('search').value.trim().toLowerCase();
+ const filtered=items.filter(x=>[x['hán tự'],getPinyin(x),x['nghĩa']].join(' ').toLowerCase().includes(q));
+ $('count').textContent=`${filtered.length} / ${items.length} mục từ`;
+ $('cards').innerHTML=filtered.map((x)=>{
+ const py=getPinyin(x);
+ return `<article class="word">
+ <div class="wordtop"><div class="hanzi">${escapeHtml(x['hán tự'])}</div><div class="wordinfo"><div class="pinyin">${escapeHtml(py)}</div><div class="meaning">${escapeHtml(x['nghĩa'])}</div></div><button class="sound" title="Nghe phát âm" aria-label="Nghe ${escapeHtml(x['hán tự'])}" data-say="${escapeHtml(x['hán tự'])}">♫</button></div>
+ <div class="details">
+ <button class="detailbtn" data-detail="radical">✿ Bộ thủ</button>
+ <button class="detailbtn" data-detail="memory">❀ Gợi ý cách nhớ</button>
+ <button class="detailbtn" data-detail="related">❀ Từ vựng liên quan</button>
+ </div><div class="detailhost"></div></article>`;
+ }).join('');
+ [...$('cards').querySelectorAll('.word')].forEach((card,i)=>{
+ const x=filtered[i], host=card.querySelector('.detailhost');
+ card.querySelector('.sound').addEventListener('click',()=>play(x['hán tự']));
+ card.querySelectorAll('.detailbtn').forEach(btn=>btn.addEventListener('click',()=>{
+ const key=btn.dataset.detail, was=btn.classList.contains('open');
+ card.querySelectorAll('.detailbtn').forEach(b=>b.classList.remove('open'));
+ if(was){host.innerHTML='';return;}btn.classList.add('open');
+ let body='';
+ if(key==='radical')body='<ul>'+((x['bộ thủ']||[]).map(v=>`<li>${escapeHtml(v)}</li>`).join('')||'<li>Chưa có thông tin</li>')+'</ul>';
+ if(key==='memory')body=`<p>${escapeHtml(x['gợi ý cách nhớ']||'Chưa có gợi ý.')}</p>`;
+ if(key==='related')body='<div class="vocab">'+((x['các từ vựng liên quan']||[]).map(v=>`<span class="vocabitem">${escapeHtml(v)}</span>`).join('')||'<span>Chưa có từ liên quan</span>')+'</div>';
+ host.innerHTML=`<div class="detailpanel">${body}</div>`;
+ }));
+ });
+}
+
+async function autoLoadLessonFiles(){
+ if(location.protocol==='file:')return;
+ let loadedAny=false;
+ for(let i=0;i<lessons.length;i++){
+  const fileName=`bai${i+1}.json`;
+  try{
+   const res=await fetch(fileName,{cache:'no-store'});
+   if(!res.ok)continue;
+   const parsed=await res.json();
+   if(Array.isArray(parsed)){
+    lessons[i].items=parsed;
+    lessons[i].name=i===0?`Từ vựng cơ bản · bai1`:`${lessons[i].baseName} · bai${i+1}`;
+    loadedAny=true;
+   }
+  }catch(_){}
+ }
+ if(loadedAny)selectLesson(current);
+}
+
+$('toggleLessons').addEventListener('click',e=>{
+ e.stopPropagation();
+ setDropdownOpen(!isDropdownOpen);
+});
+$('closeLessons').addEventListener('click',e=>{
+ e.stopPropagation();
+ setDropdownOpen(false);
+});
+document.addEventListener('click',e=>{
+ if(isDropdownOpen && !$('lessonCol').contains(e.target)){
+  setDropdownOpen(false);
+ }
+});
+$('search').addEventListener('input',renderCards);
+$('readAll').addEventListener('click',playSequence);
+$('stopBtn').addEventListener('click',()=>speechSynthesis.cancel());
+$('importBtn').addEventListener('click',()=>$('fileInput').click());
+$('fileInput').addEventListener('change',async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{const parsed=JSON.parse(await file.text());if(!Array.isArray(parsed))throw new Error('JSON cần có dạng một danh sách các mục từ.');
+ lessons[current].items=parsed;lessons[current].name=lessons[current].baseName+' · '+file.name.replace(/\.json$/i,'');
+ renderLessons();selectLesson(current);setDropdownOpen(false);
+ }catch(err){alert('Không đọc được file JSON: '+err.message);}e.target.value='';
+});
+
+renderLessons();
+selectLesson(0);
+autoLoadLessonFiles();
+</script>
+</body>
+</html>

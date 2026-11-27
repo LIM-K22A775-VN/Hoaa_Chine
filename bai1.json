@@ -1,0 +1,484 @@
+[
+  {
+    "hán tự": "你",
+    "pinyin": "nǐ",
+    "nghĩa": "bạn",
+    "bộ thủ": [
+      "亻 (nhân đứng)"
+    ],
+    "gợi ý cách nhớ": "Người đứng (亻) ở cạnh mình thì chính là bạn.",
+    "các từ vựng liên quan": [
+      "你们 (nǐmen - các bạn)",
+      "你好 (nǐhǎo - xin chào)",
+      "你的 (nǐ de - của bạn)",
+      "你呢 (nǐ ne - còn bạn thì sao)"
+    ]
+  },
+  {
+    "hán tự": "您",
+    "pinyin": "nín",
+    "nghĩa": "ngài",
+    "bộ thủ": [
+      "心 (tâm)",
+      "你 (bạn - thành phần trên)"
+    ],
+    "gợi ý cách nhớ": "Dùng cả tấm lòng (心) để kính trọng gọi người đối diện (你) là ngài.",
+    "các từ vựng liên quan": [
+      "您好 (nín hǎo - kính chào ngài)",
+      "您贵姓 (nín guìxìng - quý danh của ngài là gì)",
+      "请您 (qǐng nín - mời ngài)",
+      "您的 (nín de - của ngài)"
+    ]
+  },
+  {
+    "hán tự": "好",
+    "pinyin": "hǎo",
+    "nghĩa": "tốt, đẹp",
+    "bộ thủ": [
+      "女 (nữ)",
+      "子 (tử - con trai)"
+    ],
+    "gợi ý cách nhớ": "Có người phụ nữ (女) và con trai (子) bên nhau tạo nên gia đình trọn vẹn, tốt đẹp.",
+    "các từ vựng liên quan": [
+      "你好 (nǐhǎo - xin chào)",
+      "很好 (hěn hǎo - rất tốt)",
+      "好吃 (hǎochī - ngon)",
+      "好看 (hǎokàn - đẹp, hay)"
+    ]
+  },
+  {
+    "hán tự": "我",
+    "pinyin": "wǒ",
+    "nghĩa": "tôi",
+    "bộ thủ": [
+      "手 (thủ - tay)",
+      "戈 (qua - vũ khí)"
+    ],
+    "gợi ý cách nhớ": "Tay (手) cầm vũ khí (戈) để tự bảo vệ bản thân mình (tôi).",
+    "các từ vựng liên quan": [
+      "我们 (wǒmen - chúng tôi)",
+      "我的 (wǒ de - của tôi)",
+      "我也 (wǒ yě - tôi cũng)",
+      "我是 (wǒ shì - tôi là)"
+    ]
+  },
+  {
+    "hán tự": "爱",
+    "pinyin": "ài",
+    "nghĩa": "yêu",
+    "bộ thủ": [
+      "爫 / 爪 (trảo - móng)",
+      "冖 (mịch - trùm khăn lên)",
+      "友 (hữu - bạn)"
+    ],
+    "gợi ý cách nhớ": "Bàn tay đưa ra che chở (爪 + 冖) cho người bạn (友) thân thiết chính là yêu.",
+    "các từ vựng liên quan": [
+      "爱情 (àiqíng - tình yêu)",
+      "喜欢 (xǐhuan - thích)",
+      "可爱 (kě'ài - đáng yêu)",
+      "爱人 (àirén - người yêu, bạn đời)"
+    ]
+  },
+  {
+    "hán tự": "他",
+    "pinyin": "tā",
+    "nghĩa": "anh ấy, ông ấy",
+    "bộ thủ": [
+      "亻 (nhân đứng)",
+      "也 (dã - cũng)"
+    ],
+    "gợi ý cách nhớ": "Người đứng (亻) kia cũng (也) là một người nam giới -> anh ấy/ông ấy.",
+    "các từ vựng liên quan": [
+      "他们 (tāmen - họ, các anh ấy)",
+      "他的 (tā de - của anh ấy)",
+      "其他 (qítā - khác, những cái khác)",
+      "他人 (tārén - người khác)"
+    ]
+  },
+  {
+    "hán tự": "她",
+    "pinyin": "tā",
+    "nghĩa": "cô ấy",
+    "bộ thủ": [
+      "女 (nữ)",
+      "也 (dã - cũng)"
+    ],
+    "gợi ý cách nhớ": "Người phụ nữ (女) kia cũng (也) là một người -> cô ấy.",
+    "các từ vựng liên quan": [
+      "她们 (tāmen - họ, các cô ấy)",
+      "她的 (tā de - của cô ấy)",
+      "她呢 (tā ne - còn cô ấy thì sao)",
+      "她是 (tā shì - cô ấy là)"
+    ]
+  },
+  {
+    "hán tự": "们",
+    "pinyin": "men",
+    "nghĩa": "biểu thị số nhiều cho người và đại từ",
+    "bộ thủ": [
+      "亻 (nhân đứng)",
+      "门 (môn - cửa)"
+    ],
+    "gợi ý cách nhớ": "Nhiều người đứng (亻) sau cánh cửa (门) tạo thành một tập thể/nhóm người.",
+    "các từ vựng liên quan": [
+      "我们 (wǒmen - chúng tôi)",
+      "你们 (nǐmen - các bạn)",
+      "他们 (tāmen - họ)",
+      "同学们 (tóngxuémen - các bạn học)"
+    ]
+  },
+  {
+    "hán tự": "不",
+    "pinyin": "bù",
+    "nghĩa": "không",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "丨 (cổn - nét sổ)",
+      "丿 (phiệt - nét phẩy)",
+      "丶 (chủ - nét chấm)"
+    ],
+    "gợi ý cách nhớ": "Chim bay lên trời gặp trần ngang (一) cản lại, không bay lên được nữa.",
+    "các từ vựng liên quan": [
+      "不是 (bù shì - không phải)",
+      "不好 (bù hǎo - không tốt)",
+      "不用 (bù yòng - không cần)",
+      "不行 (bù xíng - không được)"
+    ]
+  },
+  {
+    "hán tự": "吗",
+    "pinyin": "ma",
+    "nghĩa": "...không? ...à? (trợ từ nghi vấn)",
+    "bộ thủ": [
+      "口 (khẩu - miệng)",
+      "马 (mã - con ngựa)"
+    ],
+    "gợi ý cách nhớ": "Mở miệng (口) ra hỏi xem có phải là con ngựa (马) không?",
+    "các từ vựng liên quan": [
+      "好吗 (hǎo ma - được không?)",
+      "是吗 (shì ma - vậy sao?)",
+      "对吗 (duì ma - đúng không?)",
+      "行吗 (xíng ma - được không?)"
+    ]
+  },
+  {
+    "hán tự": "大",
+    "pinyin": "dà",
+    "nghĩa": "to, lớn",
+    "bộ thủ": [
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Hình ảnh một người (人) dang rộng hai tay (一) để diễn tả thứ gì đó rất to lớn.",
+    "các từ vựng liên quan": [
+      "大学 (dàxué - đại học)",
+      "大家 (dàjiā - mọi người)",
+      "多大 (duō dà - bao nhiêu tuổi / lớn cỡ nào)",
+      "大人 (dàrén - người lớn)"
+    ]
+  },
+  {
+    "hán tự": "小",
+    "pinyin": "xiǎo",
+    "nghĩa": "nhỏ, bé",
+    "bộ thủ": [
+      "小 (tiểu - nhỏ)"
+    ],
+    "gợi ý cách nhớ": "Một vật bị chia nhỏ thành những mảnh vụn li ti hai bên.",
+    "các từ vựng liên quan": [
+      "小姐 (xiǎojiě - cô, tiểu thư)",
+      "小朋友 (xiǎo péngyǒu - bạn nhỏ)",
+      "大小 (dàxiǎo - lớn nhỏ, kích cỡ)",
+      "小猫 (xiǎo māo - mèo con)"
+    ]
+  },
+  {
+    "hán tự": "白",
+    "pinyin": "bái",
+    "nghĩa": "trắng",
+    "bộ thủ": [
+      "白 (bạch - trắng)"
+    ],
+    "gợi ý cách nhớ": "Mặt trời (日) vừa ló rạng tỏa ra một tia sáng (丿) trắng tinh khôi.",
+    "các từ vựng liên quan": [
+      "白色 (báisè - màu trắng)",
+      "明白 (míngbai - hiểu, rõ)",
+      "白天 (báitiān - ban ngày)",
+      "白开水 (báikāishuǐ - nước đun sôi để nguội)"
+    ]
+  },
+  {
+    "hán tự": "一",
+    "pinyin": "yī",
+    "nghĩa": "số 1",
+    "bộ thủ": [
+      "一 (nhất - một)"
+    ],
+    "gợi ý cách nhớ": "Một nét gạch ngang duy nhất tượng trưng cho số 1.",
+    "các từ vựng liên quan": [
+      "一个 (yí ge - một cái / một người)",
+      "一起 (yìqǐ - cùng nhau)",
+      "一点 (yìdiǎn - một chút)",
+      "第一 (dì-yī - thứ nhất)"
+    ]
+  },
+  {
+    "hán tự": "二",
+    "pinyin": "èr",
+    "nghĩa": "số 2",
+    "bộ thủ": [
+      "二 (nhị - hai)"
+    ],
+    "gợi ý cách nhớ": "Hai nét gạch ngang song song tượng trưng cho số 2.",
+    "các từ vựng liên quan": [
+      "二十 (èrshí - hai mươi)",
+      "二月 (èryuè - tháng hai)",
+      "第二 (dì-èr - thứ hai)",
+      "二百 (èrbǎi - hai trăm)"
+    ]
+  },
+  {
+    "hán tự": "三",
+    "pinyin": "sān",
+    "nghĩa": "số 3",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "二 (nhị - hai)"
+    ],
+    "gợi ý cách nhớ": "Ba nét gạch ngang xếp chồng lên nhau tượng trưng cho số 3.",
+    "các từ vựng liên quan": [
+      "三天 (sān tiān - ba ngày)",
+      "三月 (sānyuè - tháng ba)",
+      "三十 (sānshí - ba mươi)",
+      "第三 (dì-sān - thứ ba)"
+    ]
+  },
+  {
+    "hán tự": "四",
+    "pinyin": "sì",
+    "nghĩa": "số 4",
+    "bộ thủ": [
+      "囗 (vi - vây quanh)",
+      "儿 (nhi - trẻ nhỏ)"
+    ],
+    "gợi ý cách nhớ": "Không gian khép kín bốn bức tường (囗) bao bọc lấy đứa trẻ (儿) bên trong.",
+    "các từ vựng liên quan": [
+      "四月 (sìyuè - tháng tư)",
+      "四十 (sìshí - bốn mươi)",
+      "四季 (sìjì - bốn mùa)",
+      "四处 (sìchù - khắp nơi)"
+    ]
+  },
+  {
+    "hán tự": "五",
+    "pinyin": "wǔ",
+    "nghĩa": "số 5",
+    "bộ thủ": [
+      "二 (nhị - hai)",
+      "丨 (cổn - nét sổ)",
+      "𠃍 (nét ngang gập)"
+    ],
+    "gợi ý cách nhớ": "Chữ số 5 cách điệu nằm gọn giữa hai nét ngang trên và dưới (二).",
+    "các từ vựng liên quan": [
+      "五月 (wǔyuè - tháng năm)",
+      "五十 (wǔshí - năm mươi)",
+      "五颜六色 (wǔyán-liùsè - ngũ sắc, nhiều màu)",
+      "周五 (zhōuwǔ - thứ sáu)"
+    ]
+  },
+  {
+    "hán tự": "六",
+    "pinyin": "liù",
+    "nghĩa": "số 6",
+    "bộ thủ": [
+      "亠 (đầu - nét chấm ngang)",
+      "八 (bát - số tám)"
+    ],
+    "gợi ý cách nhớ": "Mái nhà che (亠) phía trên hai chân dang rộng (八) giống hình người đứng.",
+    "các từ vựng liên quan": [
+      "六月 (liùyuè - tháng sáu)",
+      "六十 (liùshí - sáu mươi)",
+      "周六 (zhōuliù - thứ bảy)",
+      "六点 (liù diǎn - 6 giờ)"
+    ]
+  },
+  {
+    "hán tự": "七",
+    "pinyin": "qī",
+    "nghĩa": "số 7",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "乚 (ẩn - nét sổ cong móc)"
+    ],
+    "gợi ý cách nhớ": "Giống số 7 viết ngược lộn đầu xuống dưới.",
+    "các từ vựng liên quan": [
+      "七月 (qīyuè - tháng bảy)",
+      "七十 (qīshí - bảy mươi)",
+      "七上八下 (qīshàng-bāxià - bồn chồn, lo lắng)",
+      "七点 (qī diǎn - 7 giờ)"
+    ]
+  },
+  {
+    "hán tự": "八",
+    "pinyin": "bā",
+    "nghĩa": "số 8",
+    "bộ thủ": [
+      "八 (bát - số tám)"
+    ],
+    "gợi ý cách nhớ": "Hai nét phẩy và mác tách đôi sang hai bên, chia đều thành 8.",
+    "các từ vựng liên quan": [
+      "八月 (bāyuè - tháng tám)",
+      "八十 (bāshí - tám mươi)",
+      "八点 (bā diǎn - 8 giờ)",
+      "八方 (bāfāng - tứ phía, tám phương)"
+    ]
+  },
+  {
+    "hán tự": "九",
+    "pinyin": "jiǔ",
+    "nghĩa": "số 9",
+    "bộ thủ": [
+      "丿 (phiệt - nét phẩy)",
+      "乙 (ất - can Ất)"
+    ],
+    "gợi ý cách nhớ": "Nét phẩy (丿) xuyên qua nét móc cong (乙) tạo thành hình số 9 cách điệu.",
+    "các từ vựng liên quan": [
+      "九月 (jiǔyuè - tháng chín)",
+      "九十 (jiǔshí - chín mươi)",
+      "九点 (jiǔ diǎn - 9 giờ)",
+      "长久 (chángjiǔ - lâu dài)"
+    ]
+  },
+  {
+    "hán tự": "十",
+    "pinyin": "shí",
+    "nghĩa": "số 10",
+    "bộ thủ": [
+      "十 (thập - mười)"
+    ],
+    "gợi ý cách nhớ": "Hình dấu cộng (+) biểu thị sự tổng hợp trọn vẹn đủ 10.",
+    "các từ vựng liên quan": [
+      "十月 (shíyuè - tháng mười)",
+      "十分 (shífēn - vô cùng, rất)",
+      "二十 (èrshí - hai mươi)",
+      "十点 (shí diǎn - 10 giờ)"
+    ]
+  },
+  {
+    "hán tự": "百",
+    "pinyin": "bǎi",
+    "nghĩa": "trăm",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "白 (bạch - trắng)"
+    ],
+    "gợi ý cách nhớ": "Một (一) tờ giấy trắng (白) viết kín được một trăm chữ.",
+    "các từ vựng liên quan": [
+      "一百 (yìbǎi - một trăm)",
+      "百分之百 (bǎifēn zhī bǎi - một trăm phần trăm)",
+      "百货 (bǎihuò - bách hóa)",
+      "百花 (bǎihuā - trăm hoa)"
+    ]
+  },
+  {
+    "hán tự": "千",
+    "pinyin": "qiān",
+    "nghĩa": "nghìn",
+    "bộ thủ": [
+      "丿 (phiệt - nét phẩy)",
+      "十 (thập - mười)"
+    ],
+    "gợi ý cách nhớ": "Thêm một nét phẩy (丿) lên đầu chữ mười (十) là tăng gấp trăm lần thành một nghìn.",
+    "các từ vựng liên quan": [
+      "一千 (yìqiān - một nghìn)",
+      "千万 (qiānwàn - nghìn vạn, nhất định)",
+      "千秋 (qiānqiū - thiên thu, muôn đời)",
+      "成千上万 (chéngqiān-shàngwàn - hàng nghìn hàng vạn)"
+    ]
+  },
+  {
+    "hán tự": "个",
+    "pinyin": "gè",
+    "nghĩa": "cái, con... (lượng từ)",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Một người (人) đứng thẳng (丨) dùng để đếm từng cá thể, cái, con.",
+    "các từ vựng liên quan": [
+      "一个 (yí ge - một cái / một người)",
+      "这个 (zhège - cái này)",
+      "那个 (nàge - cái kia)",
+      "几个 (jǐ ge - mấy cái / mấy người)"
+    ]
+  },
+  {
+    "hán tự": "人",
+    "pinyin": "rén",
+    "nghĩa": "người",
+    "bộ thủ": [
+      "人 (nhân - người)"
+    ],
+    "gợi ý cách nhớ": "Hình dáng một người đang đứng bước đi bằng hai chân.",
+    "các từ vựng liên quan": [
+      "中国人 (Zhōngguórén - người Trung Quốc)",
+      "家人 (jiārén - người nhà)",
+      "别人 (biérén - người khác)",
+      "人们 (rénmen - mọi người, loài người)"
+    ]
+  },
+  {
+    "hán tự": "老师",
+    "pinyin": "lǎoshī",
+    "nghĩa": "thầy giáo, cô giáo",
+    "bộ thủ": [
+      "老 (lão - già)",
+      "土 (thổ - đất)",
+      "丿 (phiệt - nét phẩy)",
+      "匕 (chủy - cái muỗng)",
+      "师 (sư - thầy, quân đội)",
+      "丨 (cổn - nét sổ)",
+      "巾 (cân - cái khăn)"
+    ],
+    "gợi ý cách nhớ": "Người lớn tuổi (老) có nhiều trải nghiệm gắn bó với đất đai (土) và dùng chiếc khăn (巾) cầm tay (丨) chỉ dạy học trò thành thầy/cô giáo (师).",
+    "các từ vựng liên quan": [
+      "王老师 (Wáng lǎoshī - thầy/cô Vương)",
+      "老师好 (lǎoshī hǎo - chào thầy/cô)",
+      "语文老师 (yǔwén lǎoshī - giáo viên ngữ văn)",
+      "请教老师 (qǐngjiào lǎoshī - thỉnh giáo thầy/cô)"
+    ]
+  },
+  {
+    "hán tự": "老",
+    "pinyin": "lǎo",
+    "nghĩa": "già, lớn tuổi",
+    "bộ thủ": [
+      "老 (lão - già)",
+      "土 (thổ - đất)",
+      "丿 (phiệt - nét phẩy)",
+      "匕 (chủy - cái muỗng)"
+    ],
+    "gợi ý cách nhớ": "Người lớn tuổi sống lâu năm trên mặt đất (土) với nét phẩy (丿) tóc bạc và chiếc muỗng (匕) ăn cơm.",
+    "các từ vựng liên quan": [
+      "老师 (lǎoshī - thầy/cô giáo)",
+      "老人 (lǎorén - người già, người lớn tuổi)",
+      "老家 (lǎojiā - quê nhà)",
+      "老板 (lǎobǎn - ông chủ)"
+    ]
+  },
+  {
+    "hán tự": "师",
+    "pinyin": "shī",
+    "nghĩa": "thầy, sư phụ, quân đội",
+    "bộ thủ": [
+      "丨 (cổn - nét sổ)",
+      "巾 (cân - cái khăn)"
+    ],
+    "gợi ý cách nhớ": "Một cây gậy/cây cờ dựng thẳng (丨) bên cạnh tấm khăn/vải (巾) — biểu tượng của người dẫn dắt và truyền dạy.",
+    "các từ vựng liên quan": [
+      "老师 (lǎoshī - thầy/cô giáo)",
+      "律师 (lǜshī - luật sư)",
+      "医师 (yīshī - bác sĩ)",
+      "师傅 (shīfu - sư phụ, bác thợ)"
+    ]
+  }
+]

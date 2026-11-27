@@ -1,0 +1,1199 @@
+[
+  {
+    "hán tự": "天",
+    "pynin": "tiān",
+    "nghĩa": "trời, ngày",
+    "bộ thủ": [
+      "一 (nhất - số một)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Bầu trời (天) chiếm vị trí cao nhất (一) về độ to lớn (大).",
+    "các từ vựng liên quan": [
+      "今天 (jīntiān - hôm nay)",
+      "明天 (míngtiān - ngày mai)",
+      "昨天 (zuótiān - hôm qua)",
+      "天气 (tiānqì - thời tiết)"
+    ]
+  },
+  {
+    "hán tự": "白天",
+    "pynin": "báitiān",
+    "nghĩa": "ban ngày",
+    "bộ thủ": [
+      "白 (bạch - trắng)",
+      "一 (nhất - số một)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Khoảng thời gian bầu trời (天) sáng trắng (白) ánh mặt trời chính là ban ngày.",
+    "các từ vựng liên quan": [
+      "晚上 (wǎnshang - buổi tối)",
+      "每天 (měitiān - mỗi ngày)",
+      "整天 (zhěngtiān - cả ngày)",
+      "白昼 (báizhòu - ban ngày)"
+    ]
+  },
+  {
+    "hán tự": "日",
+    "pynin": "rì",
+    "nghĩa": "ngày, hôm, mặt trời",
+    "bộ thủ": [
+      "日 (nhật - mặt trời, ngày)"
+    ],
+    "gợi ý cách nhớ": "Hình khung cửa sổ có tia nắng ở giữa tượng trưng cho mặt trời mọc lên báo hiệu một ngày mới.",
+    "các từ vựng liên quan": [
+      "生日 (shēngrì - sinh nhật)",
+      "日期 (rìqī - ngày tháng)",
+      "节日 (jiérì - ngày lễ)",
+      "日记 (rìjì - nhật ký)"
+    ]
+  },
+  {
+    "hán tự": "年",
+    "pynin": "nián",
+    "nghĩa": "năm",
+    "bộ thủ": [
+      "干 (can - thiên can)",
+      "丿 (phiệt - nét phẩy)",
+      "一 (nhất - số một)",
+      "十 (thập - mười)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Nằm (𠂉) khoảng mười (十) tiếng đi cuốc đất là hết một năm mùa vụ trôi qua.",
+    "các từ vựng liên quan": [
+      "今年 (jīnnián - năm nay)",
+      "明年 (míngnián - sang năm)",
+      "去年 (qùnián - năm ngoái)",
+      "年轻 (niánqīng - trẻ tuổi)"
+    ]
+  },
+  {
+    "hán tự": "今",
+    "pynin": "jīn",
+    "nghĩa": "hiện nay, thời nay, nay",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "丶 (chủ - chấm)",
+      "乛 / 𠃋 (nét ngang gập)"
+    ],
+    "gợi ý cách nhớ": "Người (人) phải làm chủ (丶) thì mới lớn (𠃋) được ở thời nay.",
+    "các từ vựng liên quan": [
+      "今天 (jīntiān - hôm nay)",
+      "今年 (jīnnián - năm nay)",
+      "如今 (rújīn - ngày nay, hiện nay)",
+      "今晚 (jīnwǎn - tối nay)"
+    ]
+  },
+  {
+    "hán tự": "今天",
+    "pynin": "jīntiān",
+    "nghĩa": "hôm nay",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "丶 (chủ - chấm)",
+      "乛 / 𠃋 (nét ngang gập)",
+      "一 (nhất - số một)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Thời nay (今) có ngày/trời (天) hiện tại chính là hôm nay.",
+    "các từ vựng liên quan": [
+      "明天 (míngtiān - ngày mai)",
+      "昨天 (zuótiān - hôm qua)",
+      "今天晚上 (jīntiān wǎnshang - tối hôm nay)",
+      "今天几号 (jīntiān jǐ hào - hôm nay mùng mấy)"
+    ]
+  },
+  {
+    "hán tự": "今年",
+    "pynin": "jīnnián",
+    "nghĩa": "năm nay",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "丶 (chủ - chấm)",
+      "乛 / 𠃋 (nét ngang gập)",
+      "干 (can - thiên can)",
+      "丿 (phiệt - nét phẩy)",
+      "一 (nhất - số một)",
+      "十 (thập - mười)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Thời nay (今) đang diễn ra trong năm (年) này chính là năm nay.",
+    "các từ vựng liên quan": [
+      "明年 (míngnián - sang năm, năm sau)",
+      "去年 (qùnián - năm ngoái)",
+      "今年多大 (jīnnián duō dà - năm nay bao nhiêu tuổi)",
+      "今年夏天 (jīnnián xiàtiān - mùa hè năm nay)"
+    ]
+  },
+  {
+    "hán tự": "明",
+    "pynin": "míng",
+    "nghĩa": "sáng, rõ, ngày mai",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "月 (nguyệt - mặt trăng)"
+    ],
+    "gợi ý cách nhớ": "Vừa có mặt trời (日) vừa có mặt trăng (月) thì rất sáng.",
+    "các từ vựng liên quan": [
+      "明天 (míngtiān - ngày mai)",
+      "明年 (míngnián - năm sau, sang năm)",
+      "明白 (míngbai - hiểu, rõ)",
+      "聪明 (cōngming - thông minh)"
+    ]
+  },
+  {
+    "hán tự": "明天",
+    "pynin": "míngtiān",
+    "nghĩa": "ngày mai",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "月 (nguyệt - mặt trăng)",
+      "一 (nhất - số một)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Ánh sáng (明) của ngày/trời (天) tiếp theo chính là ngày mai.",
+    "các từ vựng liên quan": [
+      "今天 (jīntiān - hôm nay)",
+      "昨天 (zuótiān - hôm qua)",
+      "明天见 (míngtiān jiàn - ngày mai gặp lại)",
+      "明天上午 (míngtiān shàngwǔ - sáng mai)"
+    ]
+  },
+  {
+    "hán tự": "明年",
+    "pynin": "míngnián",
+    "nghĩa": "năm sau, sang năm",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "月 (nguyệt - mặt trăng)",
+      "干 (can - thiên can)",
+      "丿 (phiệt - nét phẩy)",
+      "一 (nhất - số một)",
+      "十 (thập - mười)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Năm (年) kế tiếp sáng rạng (明) phía trước chính là năm sau.",
+    "các từ vựng liên quan": [
+      "今年 (jīnnián - năm nay)",
+      "去年 (qùnián - năm ngoái)",
+      "明年春天 (míngnián chūntiān - mùa xuân sang năm)",
+      "明年毕业 (míngnián bìyè - sang năm tốt nghiệp)"
+    ]
+  },
+  {
+    "hán tự": "零",
+    "pynin": "líng",
+    "nghĩa": "số 0, linh, lẻ",
+    "bộ thủ": [
+      "雨 (vũ - mưa)",
+      "令 (lệnh - mệnh lệnh)"
+    ],
+    "gợi ý cách nhớ": "Anh Vũ (雨) ra lệnh (令) mọi người làm từ con số 0.",
+    "các từ vựng liên quan": [
+      "零钱 (língqián - tiền lẻ)",
+      "零点 (língdiǎn - 0 giờ, nửa đêm)",
+      "零下 (língxià - dưới 0 độ)",
+      "零件 (língjiàn - linh kiện)"
+    ]
+  },
+  {
+    "hán tự": "月",
+    "pynin": "yuè",
+    "nghĩa": "tháng, mặt trăng",
+    "bộ thủ": [
+      "月 (nguyệt - mặt trăng, tháng)"
+    ],
+    "gợi ý cách nhớ": "Hình ảnh vầng trăng khuyết trên bầu trời tượng trưng cho sự tuần hoàn của các tháng trong năm.",
+    "các từ vựng liên quan": [
+      "一个月 (yí ge yuè - một tháng)",
+      "下个月 (xià ge yuè - tháng sau)",
+      "上个月 (shàng ge yuè - tháng trước)",
+      "几月 (jǐ yuè - tháng mấy)"
+    ]
+  },
+  {
+    "hán tự": "去",
+    "pynin": "qù",
+    "nghĩa": "đi, năm ngoái",
+    "bộ thủ": [
+      "土 (thổ - đất)",
+      "厶 (tư - riêng tư)",
+      "丨 (cổn - nét sổ)",
+      "一 (nhất - số một)"
+    ],
+    "gợi ý cách nhớ": "Muốn đi (去) trên đất (土) thì phải bước đi thật riêng tư (厶).",
+    "các từ vựng liên quan": [
+      "去年 (qùnián - năm ngoái)",
+      "去哪儿 (qù nǎr - đi đâu)",
+      "回去 (huíqù - quay về, đi về)",
+      "想去 (xiǎng qù - muốn đi)"
+    ]
+  },
+  {
+    "hán tự": "去年",
+    "pynin": "qùnián",
+    "nghĩa": "năm ngoái",
+    "bộ thủ": [
+      "土 (thổ - đất)",
+      "厶 (tư - riêng tư)",
+      "丨 (cổn - nét sổ)",
+      "一 (nhất - số một)",
+      "干 (can - thiên can)",
+      "丿 (phiệt - nét phẩy)",
+      "十 (thập - mười)"
+    ],
+    "gợi ý cách nhớ": "Năm (年) đã đi qua (去) rồi chính là năm ngoái.",
+    "các từ vựng liên quan": [
+      "今年 (jīnnián - năm nay)",
+      "明年 (míngnián - sang năm)",
+      "去年冬天 (qùnián dōngtiān - mùa đông năm ngoái)",
+      "去年的 (qùnián de - của năm ngoái)"
+    ]
+  },
+  {
+    "hán tự": "国",
+    "pynin": "guó",
+    "nghĩa": "quốc, quốc gia, nước",
+    "bộ thủ": [
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)",
+      "王 (vương - vua, ngọc)"
+    ],
+    "gợi ý cách nhớ": "Quốc gia (国) như viên ngọc (玉) quý được vây quanh (囗) bốn mặt để bảo vệ.",
+    "các từ vựng liên quan": [
+      "中国 (Zhōngguó - Trung Quốc)",
+      "国家 (guójiā - quốc gia, đất nước)",
+      "外国 (wàiguó - nước ngoài)",
+      "回国 (huíguó - về nước)"
+    ]
+  },
+  {
+    "hán tự": "中国",
+    "pynin": "Zhōngguó",
+    "nghĩa": "Trung Quốc",
+    "bộ thủ": [
+      "丨 (cổn - nét sổ)",
+      "口 (khẩu - miệng)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)",
+      "王 (vương - vua, ngọc)"
+    ],
+    "gợi ý cách nhớ": "Đất nước (国) nằm ở vị trí trung tâm (中) chính là Trung Quốc.",
+    "các từ vựng liên quan": [
+      "中国人 (Zhōngguórén - người Trung Quốc)",
+      "中国菜 (Zhōngguócài - món ăn Trung Quốc)",
+      "去中国 (qù Zhōngguó - đi Trung Quốc)",
+      "中国话 (Zhōngguóhuà - tiếng Trung)"
+    ]
+  },
+  {
+    "hán tự": "学",
+    "pynin": "xué",
+    "nghĩa": "học",
+    "bộ thủ": [
+      "⺌ / 小 (tiểu - nhỏ)",
+      "冖 (mịch - trùm khăn lên)",
+      "子 (tử - con trai, con cái)"
+    ],
+    "gợi ý cách nhớ": "Học (学) thì rơi 3 giọt (⺌) mồ hôi lên khăn (冖) của đứa con (子).",
+    "các từ vựng liên quan": [
+      "学习 (xuéxí - học tập)",
+      "学生 (xuésheng - học sinh, sinh viên)",
+      "学校 (xuéxiào - trường học)",
+      "大学 (dàxué - đại học)"
+    ]
+  },
+  {
+    "hán tự": "俄国",
+    "pynin": "Éguó",
+    "nghĩa": "nước Nga",
+    "bộ thủ": [
+      "亻 (nhân đứng)",
+      "手 (thủ - tay)",
+      "戈 (qua - vũ khí)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)"
+    ],
+    "gợi ý cách nhớ": "Người đứng (亻) trước tôi (我) là người Nga, sống tại quốc gia (国) Nga.",
+    "các từ vựng liên quan": [
+      "俄语 (Éyǔ - tiếng Nga)",
+      "俄罗斯 (Éluósī - Liên bang Nga)",
+      "俄国人 (Éguórén - người Nga)",
+      "出国 (chūguó - ra nước ngoài)"
+    ]
+  },
+  {
+    "hán tự": "韩国",
+    "pynin": "Hánguó",
+    "nghĩa": "Hàn Quốc",
+    "bộ thủ": [
+      "十 (thập - mười)",
+      "日 (nhật - mặt trời)",
+      "韦 (vi - da thuộc)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)"
+    ],
+    "gợi ý cách nhớ": "Đất nước (国) nổi tiếng với ngành đồ da thuộc (韦) tỏa sáng dưới mặt trời (日) chính là Hàn Quốc.",
+    "các từ vựng liên quan": [
+      "韩语 (Hányǔ - tiếng Hàn)",
+      "韩国人 (Hánguórén - người Hàn Quốc)",
+      "韩国菜 (Hánguócài - món ăn Hàn Quốc)",
+      "去韩国 (qù Hánguó - đi Hàn Quốc)"
+    ]
+  },
+  {
+    "hán tự": "日本",
+    "pynin": "Rìběn",
+    "nghĩa": "Nhật Bản",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "木 (mộc - cây)",
+      "一 (nhất - số một)"
+    ],
+    "gợi ý cách nhớ": "Nơi gốc rễ (本 - cây 木 có gạch ngang 一 ở gốc) của mặt trời (日) mọc lên chính là đất nước Mặt Trời Mọc (Nhật Bản).",
+    "các từ vựng liên quan": [
+      "日语 (Rìyǔ - tiếng Nhật)",
+      "日本人 (Rìběnrén - người Nhật Bản)",
+      "日本料理 (Rìběn liàolǐ - ẩm thực Nhật Bản)",
+      "本来 (běnlái - vốn dĩ, ban đầu)"
+    ]
+  },
+  {
+    "hán tự": "越南",
+    "pynin": "Yuènán",
+    "nghĩa": "Việt Nam",
+    "bộ thủ": [
+      "走 (tẩu - đi, chạy)",
+      "戉 (việt - cái rìu lớn)",
+      "十 (thập - mười)",
+      "冂 (quynh - biên giới)",
+      "干 (can - thiên can)"
+    ],
+    "gợi ý cách nhớ": "Vùng đất vượt qua (越 - chân bước đi 走) biên giới (冂) ở phía Nam (南) chính là Việt Nam.",
+    "các từ vựng liên quan": [
+      "越南语 (Yuènányǔ - tiếng Việt)",
+      "越南人 (Yuènánrén - người Việt Nam)",
+      "越南菜 (Yuènáncài - món ăn Việt Nam)",
+      "南方 (nánfāng - phương Nam, miền Nam)"
+    ]
+  },
+  {
+    "hán tự": "法",
+    "pynin": "Fǎ",
+    "nghĩa": "Pháp, nước Pháp, phép tắc",
+    "bộ thủ": [
+      "氵 (chấm thủy - nước)",
+      "去 (khứ - đi)",
+      "土 (thổ - đất)",
+      "厶 (tư - riêng tư)"
+    ],
+    "gợi ý cách nhớ": "Nước Pháp (法) có sông nước (氵) và mọi người đều thích đi (去) đến.",
+    "các từ vựng liên quan": [
+      "法国 (Fǎguó - nước Pháp)",
+      "法语 (Fǎyǔ - tiếng Pháp)",
+      "办法 (bànfǎ - biện pháp, cách làm)",
+      "方法 (fāngfǎ - phương pháp)"
+    ]
+  },
+  {
+    "hán tự": "法国",
+    "pynin": "Fǎguó",
+    "nghĩa": "nước Pháp",
+    "bộ thủ": [
+      "氵 (chấm thủy - nước)",
+      "去 (khứ - đi)",
+      "土 (thổ - đất)",
+      "厶 (tư - riêng tư)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)"
+    ],
+    "gợi ý cách nhớ": "Quốc gia (国) lãng mạn bên dòng sông nước (氵) mà ai cũng muốn đi (去) tới chính là nước Pháp.",
+    "các từ vựng liên quan": [
+      "法语 (Fǎyǔ - tiếng Pháp)",
+      "法国人 (Fǎguórén - người Pháp)",
+      "法国菜 (Fǎguócài - món ăn Pháp)",
+      "去法国 (qù Fǎguó - đi Pháp)"
+    ]
+  },
+  {
+    "hán tự": "英",
+    "pynin": "Yīng",
+    "nghĩa": "Anh, nước Anh, tinh anh",
+    "bộ thủ": [
+      "艹 (thảo - cỏ)",
+      "央 (ương - trung tâm)",
+      "冂 (quynh - biên giới)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Anh (英) là nước nhiều cỏ (艹) có vùng biên giới (冂) to lớn (大).",
+    "các từ vựng liên quan": [
+      "英国 (Yīngguó - nước Anh)",
+      "英语 (Yīngyǔ - tiếng Anh)",
+      "英文 (Yīngwén - tiếng Anh, chữ Anh)",
+      "英雄 (yīngxióng - anh hùng)"
+    ]
+  },
+  {
+    "hán tự": "英国",
+    "pynin": "Yīngguó",
+    "nghĩa": "nước Anh",
+    "bộ thủ": [
+      "艹 (thảo - cỏ)",
+      "央 (ương - trung tâm)",
+      "冂 (quynh - biên giới)",
+      "大 (đại - to, lớn)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)"
+    ],
+    "gợi ý cách nhớ": "Quốc gia (国) có những đồng cỏ (艹) xanh rộng lớn (大) chính là nước Anh.",
+    "các từ vựng liên quan": [
+      "英语 (Yīngyǔ - tiếng Anh)",
+      "英国人 (Yīngguórén - người Anh)",
+      "英文 (Yīngwén - tiếng Anh)",
+      "去英国 (qù Yīngguó - đi Anh)"
+    ]
+  },
+  {
+    "hán tự": "美",
+    "pynin": "měi",
+    "nghĩa": "đẹp, Mỹ, nước Mỹ",
+    "bộ thủ": [
+      "羊 / ⺷ (dương - con dê)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Nước Mỹ (美) có nhiều dê (羊) to lớn (大).",
+    "các từ vựng liên quan": [
+      "美国 (Měiguó - nước Mỹ)",
+      "美丽 (měilì - đẹp, xinh đẹp)",
+      "美好 (měihǎo - tốt đẹp)",
+      "美食 (měishí - món ngon, ẩm thực)"
+    ]
+  },
+  {
+    "hán tự": "美国",
+    "pynin": "Měiguó",
+    "nghĩa": "nước Mỹ",
+    "bộ thủ": [
+      "羊 / ⺷ (dương - con dê)",
+      "大 (đại - to, lớn)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)"
+    ],
+    "gợi ý cách nhớ": "Quốc gia (国) đẹp (美) gắn với hình ảnh những đàn dê lớn chính là nước Mỹ.",
+    "các từ vựng liên quan": [
+      "美国人 (Měiguórén - người Mỹ)",
+      "去美国 (qù Měiguó - đi Mỹ)",
+      "美国菜 (Měiguócài - món ăn Mỹ)",
+      "欧美 (Ōu-Měi - Âu Mỹ)"
+    ]
+  },
+  {
+    "hán tự": "俄",
+    "pynin": "É",
+    "nghĩa": "Nga, nước Nga",
+    "bộ thủ": [
+      "亻 (nhân đứng)",
+      "手 (thủ - tay)",
+      "戈 (qua - vũ khí)"
+    ],
+    "gợi ý cách nhớ": "Người đứng (亻) trước ta (我) là người Nga.",
+    "các từ vựng liên quan": [
+      "俄国 (Éguó - nước Nga)",
+      "俄语 (Éyǔ - tiếng Nga)",
+      "俄国人 (Éguórén - người Nga)",
+      "俄罗斯 (Éluósī - Liên bang Nga)"
+    ]
+  },
+  {
+    "hán tự": "德",
+    "pynin": "Dé",
+    "nghĩa": "Đức, nước Đức, đạo đức",
+    "bộ thủ": [
+      "彳 (sích - bước chân trái)",
+      "十 (thập - số 10)",
+      "四 / 罒 (võng - lưới)",
+      "一 (nhất - số 1)",
+      "心 (tâm - tấm lòng)"
+    ],
+    "gợi ý cách nhớ": "Bước chân trái (彳) đi 10 (十) bước nằm vòng (罒) với 1 (一) trái tim (心) yêu nước Đức.",
+    "các từ vựng liên quan": [
+      "德国 (Déguó - nước Đức)",
+      "德语 (Déyǔ - tiếng Đức)",
+      "德国人 (Déguórén - người Đức)",
+      "道德 (dàodé - đạo đức)"
+    ]
+  },
+  {
+    "hán tự": "韩",
+    "pynin": "Hán",
+    "nghĩa": "Hàn, nước Hàn",
+    "bộ thủ": [
+      "十 (thập - số 10)",
+      "早 (tảo - sáng sớm)",
+      "韦 (vi - da đã thuộc)"
+    ],
+    "gợi ý cách nhớ": "Người Hàn (韩) thường dành 10 (十) ngày dậy sớm (早) để thuộc da (韦).",
+    "các từ vựng liên quan": [
+      "韩国 (Hánguó - Hàn Quốc)",
+      "韩语 (Hányǔ - tiếng Hàn)",
+      "韩国人 (Hánguórén - người Hàn Quốc)",
+      "韩国菜 (Hánguócài - món ăn Hàn Quốc)"
+    ]
+  },
+  {
+    "hán tự": "韩国",
+    "pynin": "Hánguó",
+    "nghĩa": "Hàn Quốc",
+    "bộ thủ": [
+      "十 (thập - số 10)",
+      "日 (nhật - mặt trời)",
+      "韦 (vi - da thuộc)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)"
+    ],
+    "gợi ý cách nhớ": "Đất nước (国) nổi tiếng với nghề thuộc da (韦) tỏa sáng dưới mặt trời (日) chính là Hàn Quốc.",
+    "các từ vựng liên quan": [
+      "韩国语 (Hánguóyǔ - tiếng Hàn)",
+      "韩国人 (Hánguórén - người Hàn Quốc)",
+      "韩语 (Hányǔ - tiếng Hàn)",
+      "韩国菜 (Hánguócài - món ăn Hàn Quốc)"
+    ]
+  },
+  {
+    "hán tự": "韩国语",
+    "pynin": "Hánguóyǔ",
+    "nghĩa": "tiếng Hàn Quốc",
+    "bộ thủ": [
+      "十 (thập - số 10)",
+      "日 (nhật - mặt trời)",
+      "韦 (vi - da thuộc)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)",
+      "讠 (ngôn - nói)",
+      "五 (ngũ - số năm)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Ngôn ngữ (语) của đất nước Hàn Quốc (韩国) chính là tiếng Hàn.",
+    "các từ vựng liên quan": [
+      "学习韩国语 (xuéxí Hánguóyǔ - học tiếng Hàn)",
+      "说韩国语 (shuō Hánguóyǔ - nói tiếng Hàn)",
+      "英语 (Yīngyǔ - tiếng Anh)",
+      "汉语 (Hànyǔ - tiếng Hán)"
+    ]
+  },
+  {
+    "hán tự": "韩国人",
+    "pynin": "Hánguórén",
+    "nghĩa": "người Hàn Quốc",
+    "bộ thủ": [
+      "十 (thập - số 10)",
+      "日 (nhật - mặt trời)",
+      "韦 (vi - da thuộc)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)",
+      "人 (nhân - người)"
+    ],
+    "gợi ý cách nhớ": "Người (人) sinh sống tại đất nước Hàn Quốc (韩国).",
+    "các từ vựng liên quan": [
+      "中国人 (Zhōngguórén - người Trung Quốc)",
+      "日本人 (Rìběnrén - người Nhật Bản)",
+      "美国人 (Měiguórén - người Mỹ)",
+      "外国人 (wàiguórén - người nước ngoài)"
+    ]
+  },
+  {
+    "hán tự": "日本",
+    "pynin": "Rìběn",
+    "nghĩa": "Nhật Bản",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "木 (mộc - cây)",
+      "一 (nhất - số một)"
+    ],
+    "gợi ý cách nhớ": "Nơi gốc rễ (本 - cây 木 có gạch ngang 一 ở gốc) của mặt trời (日) mọc lên chính là Nhật Bản.",
+    "các từ vựng liên quan": [
+      "日语 (Rìyǔ - tiếng Nhật)",
+      "日本人 (Rìběnrén - người Nhật Bản)",
+      "日本菜 (Rìběncài - món ăn Nhật Bản)",
+      "本来 (běnlái - vốn dĩ, ban đầu)"
+    ]
+  },
+  {
+    "hán tự": "日语",
+    "pynin": "Rìyǔ",
+    "nghĩa": "tiếng Nhật",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "讠 (ngôn - nói)",
+      "五 (ngũ - số năm)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Ngôn ngữ (语) của đất nước mặt trời mọc (日) là tiếng Nhật.",
+    "các từ vựng liên quan": [
+      "学日语 (xué Rìyǔ - học tiếng Nhật)",
+      "说日语 (shuō Rìyǔ - nói tiếng Nhật)",
+      "日语课 (Rìyǔkè - tiết học tiếng Nhật)",
+      "外语 (wàiyǔ - ngoại ngữ)"
+    ]
+  },
+  {
+    "hán tự": "日本人",
+    "pynin": "Rìběnrén",
+    "nghĩa": "người Nhật Bản",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "木 (mộc - cây)",
+      "一 (nhất - số một)",
+      "人 (nhân - người)"
+    ],
+    "gợi ý cách nhớ": "Người (人) đến từ đất nước Nhật Bản (日本).",
+    "các từ vựng liên quan": [
+      "中国人 (Zhōngguórén - người Trung Quốc)",
+      "韩国人 (Hánguórén - người Hàn Quốc)",
+      "越南人 (Yuènánrén - người Việt Nam)",
+      "家人 (jiārén - người nhà)"
+    ]
+  },
+  {
+    "hán tự": "西班牙",
+    "pynin": "Xībānyá",
+    "nghĩa": "Tây Ban Nha",
+    "bộ thủ": [
+      "西 (tây - hướng tây)",
+      "王 (vương - vua, ngọc)",
+      "丨 (cổn - nét sổ)",
+      "丿 (phiệt - nét phẩy)",
+      "牙 (nha - răng)"
+    ],
+    "gợi ý cách nhớ": "Đất nước nằm ở phía Tây (西), có các lớp/nhóm (班) người nhe răng (牙) cười rạng rỡ chính là Tây Ban Nha.",
+    "các từ vựng liên quan": [
+      "西班牙语 (Xībānyáyǔ - tiếng Tây Ban Nha)",
+      "西班牙人 (Xībānyárén - người Tây Ban Nha)",
+      "刷牙 (shuāyá - đánh răng)",
+      "上班 (shàngbān - đi làm)"
+    ]
+  },
+  {
+    "hán tự": "阿拉伯",
+    "pynin": "Ālābó",
+    "nghĩa": "Ả Rập",
+    "bộ thủ": [
+      "阝 (ấp / phụ - gò đất)",
+      "可 (khả - có thể)",
+      "扌 (thủ - tay)",
+      "立 (lập - đứng)",
+      "亻 (nhân đứng)",
+      "白 (bạch - trắng)"
+    ],
+    "gợi ý cách nhớ": "Phiên âm trực tiếp từ 'Arab', ghép từ ba chữ 阿 (a), 拉 (lā - kéo tay 扌 đứng thẳng 立) và 伯 (bó - bác trai mặc áo trắng 白).",
+    "các từ vựng liên quan": [
+      "阿拉伯语 (Ālābóyǔ - tiếng Ả Rập)",
+      "阿拉伯人 (Ālābórén - người Ả Rập)",
+      "阿姨 (āyí - dì, cô)",
+      "伯父 (bófù - bác trai)"
+    ]
+  },
+  {
+    "hán tự": "北京",
+    "pynin": "Běijīng",
+    "nghĩa": "Bắc Kinh",
+    "bộ thủ": [
+      "丬 (tường - mảnh gỗ)",
+      "匕 (chủy - cái muỗng)",
+      "亠 (đầu - nét chấm đầu)",
+      "口 (khẩu - miệng)",
+      "小 (tiểu - nhỏ, bé)"
+    ],
+    "gợi ý cách nhớ": "Kinh đô (京) nằm ở phương Bắc (北) của Trung Quốc chính là Bắc Kinh.",
+    "các từ vựng liên quan": [
+      "北京大学 (Běijīng Dàxué - Đại học Bắc Kinh)",
+      "北京人 (Běijīngrén - người Bắc Kinh)",
+      "去北京 (qù Běijīng - đi Bắc Kinh)",
+      "南京 (Nánjīng - Nam Kinh)"
+    ]
+  },
+  {
+    "hán tự": "北",
+    "pynin": "běi",
+    "nghĩa": "Bắc, phương Bắc",
+    "bộ thủ": [
+      "丬 (tường - mảnh gỗ)",
+      "匕 (chủy - cái muỗng)"
+    ],
+    "gợi ý cách nhớ": "Người Bắc (北) đứng dựa tường (丬) và cầm theo chiếc muỗng (匕).",
+    "các từ vựng liên quan": [
+      "北京 (Běijīng - Bắc Kinh)",
+      "北方 (běifāng - phương Bắc, miền Bắc)",
+      "东北 (dōngběi - Đông Bắc)",
+      "西北 (xīběi - Tây Bắc)"
+    ]
+  },
+  {
+    "hán tự": "京",
+    "pynin": "jīng",
+    "nghĩa": "kinh, kinh đô, kinh thành",
+    "bộ thủ": [
+      "亠 (đầu - nét chấm đầu)",
+      "口 (khẩu - miệng)",
+      "小 (tiểu - nhỏ, bé)"
+    ],
+    "gợi ý cách nhớ": "Người kinh đô (京) có đầu (亠) và miệng (口) nhỏ nhắn (小).",
+    "các từ vựng liên quan": [
+      "北京 (Běijīng - Bắc Kinh)",
+      "东京 (Dōngjīng - Tokyo)",
+      "南京 (Nánjīng - Nam Kinh)",
+      "京剧 (jīngjù - Kinh kịch)"
+    ]
+  },
+  {
+    "hán tự": "北京人",
+    "pynin": "Běijīngrén",
+    "nghĩa": "người Bắc Kinh",
+    "bộ thủ": [
+      "丬 (tường - mảnh gỗ)",
+      "匕 (chủy - cái muỗng)",
+      "亠 (đầu - nét chấm đầu)",
+      "口 (khẩu - miệng)",
+      "小 (tiểu - nhỏ, bé)",
+      "人 (nhân - người)"
+    ],
+    "gợi ý cách nhớ": "Người (人) sinh sống ở thành phố Bắc Kinh (北京).",
+    "các từ vựng liên quan": [
+      "北京 (Běijīng - Bắc Kinh)",
+      "中国人 (Zhōngguórén - người Trung Quốc)",
+      "上海人 (Shànghǎirén - người Thượng Hải)",
+      "本地人 (běndìrén - người địa phương)"
+    ]
+  },
+  {
+    "hán tự": "北京大学",
+    "pynin": "Běijīng Dàxué",
+    "nghĩa": "Đại học Bắc Kinh",
+    "bộ thủ": [
+      "丬 (tường - mảnh gỗ)",
+      "匕 (chủy - cái muỗng)",
+      "亠 (đầu - nét chấm đầu)",
+      "口 (khẩu - miệng)",
+      "小 (tiểu - nhỏ, bé)",
+      "大 (đại - to, lớn)",
+      "⺌ / 小 (tiểu - nhỏ)",
+      "冖 (mịch - trùm khăn lên)",
+      "子 (tử - con trai)"
+    ],
+    "gợi ý cách nhớ": "Trường đại học (大学) danh tiếng nằm tại thủ đô Bắc Kinh (北京).",
+    "các từ vựng liên quan": [
+      "大学生 (dàxuéshēng - sinh viên đại học)",
+      "大学 (dàxué - đại học)",
+      "学校 (xuéxiào - trường học)",
+      "学生 (xuésheng - học sinh, sinh viên)"
+    ]
+  },
+  {
+    "hán tự": "邮局",
+    "pynin": "yóujú",
+    "nghĩa": "bưu điện",
+    "bộ thủ": [
+      "由 (do - nguyên do)",
+      "田 (điền - ruộng)",
+      "丨 (cổn - nét sổ)",
+      "阝 (ấp - vùng đất)",
+      "尸 (thi - thân thể, mái che)",
+      "勹 (bao - bao bọc)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Cơ quan/cục (局 - có mái che 尸 và khung bảo vệ 勹) phụ trách chuyển thư từ đi khắp các vùng đất (阝) từ nguồn gửi (由) chính là bưu điện.",
+    "các từ vựng liên quan": [
+      "去邮局 (qù yóujú - đi bưu điện)",
+      "邮票 (yóupiào - tem thư)",
+      "邮件 (yóujiàn - bưu kiện, thư điện tử)",
+      "寄信 (jì xìn - gửi thư)"
+    ]
+  },
+  {
+    "hán tự": "邮",
+    "pynin": "yóu",
+    "nghĩa": "bưu, bưu điện, bưu chính",
+    "bộ thủ": [
+      "由 (do - nguyên do, lý do)",
+      "田 (điền - ruộng)",
+      "丨 (cổn - nét sổ)",
+      "阝 (ấp - vùng đất phong quan)"
+    ],
+    "gợi ý cách nhớ": "Bưu điện (邮) tạo vì lý do (由) gần mảnh đất phong quan (阝).",
+    "các từ vựng liên quan": [
+      "邮局 (yóujú - bưu điện)",
+      "邮票 (yóupiào - tem thư)",
+      "邮件 (yóujiàn - bưu kiện, thư điện tử)",
+      "邮箱 (yóuxiāng - hòm thư)"
+    ]
+  },
+  {
+    "hán tự": "局",
+    "pynin": "jú",
+    "nghĩa": "cục, trạm, cơ quan",
+    "bộ thủ": [
+      "尸 (thi - thân thể, lá cờ)",
+      "勹 (bao - bao bọc)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Cục/trạm (局) là nơi lá cờ (尸) được bao bọc lại (勹) với một cái miệng (口) nở nụ cười.",
+    "các từ vựng liên quan": [
+      "邮局 (yóujú - bưu điện)",
+      "警察局 (jǐngchájú - đồn cảnh sát)",
+      "结局 (jiéjú - kết cục)",
+      "全局 (quánjú - toàn cục)"
+    ]
+  },
+  {
+    "hán tự": "邮局",
+    "pynin": "yóujú",
+    "nghĩa": "bưu điện",
+    "bộ thủ": [
+      "由 (do - nguyên do, lý do)",
+      "田 (điền - ruộng)",
+      "丨 (cổn - nét sổ)",
+      "阝 (ấp - vùng đất phong quan)",
+      "尸 (thi - thân thể, lá cờ)",
+      "勹 (bao - bao bọc)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Cơ quan/cục (局) phụ trách việc chuyển phát bưu chính (邮) đến các vùng đất (阝) chính là bưu điện.",
+    "các từ vựng liên quan": [
+      "去邮局 (qù yóujú - đi bưu điện)",
+      "邮票 (yóupiào - tem thư)",
+      "寄信 (jì xìn - gửi thư)",
+      "包裹 (bāoguǒ - bưu kiện, gói hàng)"
+    ]
+  },
+  {
+    "hán tự": "寄",
+    "pynin": "jì",
+    "nghĩa": "ký, gửi",
+    "bộ thủ": [
+      "宀 (miên - mái nhà)",
+      "大 (đại - to, lớn)",
+      "可 (khả - khả năng, có thể)",
+      "丁 (đinh - can Đinh)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Gửi (寄) đồ thì lên mái nhà (宀) lớn (大) và có khả năng (可) nhận gửi.",
+    "các từ vựng liên quan": [
+      "寄信 (jì xìn - gửi thư)",
+      "寄钱 (jì qián - gửi tiền)",
+      "寄包裹 (jì bāoguǒ - gửi bưu kiện)",
+      "寄给 (jì gěi - gửi cho)"
+    ]
+  },
+  {
+    "hán tự": "信",
+    "pynin": "xìn",
+    "nghĩa": "tín, thư từ, thư tín, chữ tín",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "言 (ngôn - lời nói)",
+      "亠 (đầu - nét chấm ngang)",
+      "二 (nhị - hai)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Thư từ (信) là dành cho người (亻) giao tiếp nói (言).",
+    "các từ vựng liên quan": [
+      "寄信 (jì xìn - gửi thư)",
+      "写信 (xiě xìn - viết thư)",
+      "相信 (xiāngxìn - tin tưởng)",
+      "信息 (xìnxī - thông tin, tin nhắn)"
+    ]
+  },
+  {
+    "hán tự": "寄信",
+    "pynin": "jì xìn",
+    "nghĩa": "gửi thư",
+    "bộ thủ": [
+      "宀 (miên - mái nhà)",
+      "大 (đại - to, lớn)",
+      "可 (khả - khả năng, có thể)",
+      "丁 (đinh - can Đinh)",
+      "口 (khẩu - miệng)",
+      "亻 (nhân đứng - người)",
+      "言 (ngôn - lời nói)"
+    ],
+    "gợi ý cách nhớ": "Đem bức thư (信) đến nơi có mái nhà lớn (寄) nhận chuyển phát để gửi thư.",
+    "các từ vựng liên quan": [
+      "写信 (xiě xìn - viết thư)",
+      "邮局 (yóujú - bưu điện)",
+      "寄包裹 (jì bāoguǒ - gửi bưu kiện)",
+      "相信 (xiāngxìn - tin tưởng)"
+    ]
+  },
+  {
+    "hán tự": "银行",
+    "pynin": "yínháng",
+    "nghĩa": "ngân hàng",
+    "bộ thủ": [
+      "钅 (kim - kim loại)",
+      "艮 (cấn - quẻ Cấn, bền cứng)",
+      "彳 (sích - bước chân trái)",
+      "亍 (xúc - bước chân phải)",
+      "行 (hành - đi, hàng, cơ sở)"
+    ],
+    "gợi ý cách nhớ": "Cơ sở/hàng quán (行) lưu giữ và giao dịch kim loại bạc bền cứng (银) chính là ngân hàng.",
+    "các từ vựng liên quan": [
+      "去银行 (qù yínháng - đi ngân hàng)",
+      "银行卡 (yínhángkǎ - thẻ ngân hàng)",
+      "取钱 (qǔ qián - rút tiền)",
+      "存钱 (cún qián - gửi tiền)"
+    ]
+  },
+  {
+    "hán tự": "取钱",
+    "pynin": "qǔ qián",
+    "nghĩa": "rút tiền",
+    "bộ thủ": [
+      "耳 (nhĩ - tai)",
+      "又 (hựu - lặp đi lặp lại)",
+      "钅 (kim - kim loại)",
+      "一 (nhất - số một)",
+      "戈 (qua - binh khí)",
+      "戋 (tiên - nhỏ, ít)"
+    ],
+    "gợi ý cách nhớ": "Thực hiện thao tác lấy (取) những đồng tiền kim loại (钱) ra khỏi tài khoản để rút tiền.",
+    "các từ vựng liên quan": [
+      "银行 (yínháng - ngân hàng)",
+      "花钱 (huā qián - tiêu tiền)",
+      "零钱 (língqián - tiền lẻ)",
+      "多少钱 (duōshao qián - bao nhiêu tiền)"
+    ]
+  },
+  {
+    "hán tự": "银",
+    "pynin": "yín",
+    "nghĩa": "ngân, bạc, tiền bạc",
+    "bộ thủ": [
+      "钅 (kim - kim loại)",
+      "艮 (cấn - quẻ Cấn, bền cứng)"
+    ],
+    "gợi ý cách nhớ": "Ngân bạc (银) là loại kim loại (钅) bền cứng (艮).",
+    "các từ vựng liên quan": [
+      "银行 (yínháng - ngân hàng)",
+      "银色 (yínsè - màu bạc)",
+      "银子 (yínzi - bạc nén, tiền bạc)",
+      "金银 (jīnyín - vàng bạc)"
+    ]
+  },
+  {
+    "hán tự": "钱",
+    "pynin": "qián",
+    "nghĩa": "tiền",
+    "bộ thủ": [
+      "钅 (kim - kim loại)",
+      "一 (nhất - số một)",
+      "戈 (qua - binh khí)",
+      "戋 (tiên - nhỏ, ít)"
+    ],
+    "gợi ý cách nhớ": "Tiền (钱) làm từ kim loại (钅), lấy từ một (一) loại binh khí tên Qua (戈).",
+    "các từ vựng liên quan": [
+      "取钱 (qǔ qián - rút tiền)",
+      "多少钱 (duōshao qián - bao nhiêu tiền)",
+      "钱包 (qiánbāo - ví tiền)",
+      "零钱 (língqián - tiền lẻ)"
+    ]
+  },
+  {
+    "hán tự": "取",
+    "pynin": "qǔ",
+    "nghĩa": "rút, lấy",
+    "bộ thủ": [
+      "耳 (nhĩ - tai)",
+      "又 (hựu - lặp đi lặp lại)"
+    ],
+    "gợi ý cách nhớ": "Muốn rút/lấy (取) thì dùng tai (耳) lắng nghe và tay làm lặp đi lặp lại (又).",
+    "các từ vựng liên quan": [
+      "取钱 (qǔ qián - rút tiền)",
+      "取得 (qǔdé - giành được, đạt được)",
+      "取消 (qǔxiāo - hủy bỏ)",
+      "录取 (lùqǔ - trúng tuyển, nhận vào)"
+    ]
+  },
+  {
+    "hán tự": "美国",
+    "pynin": "Měiguó",
+    "nghĩa": "nước Mỹ",
+    "bộ thủ": [
+      "羊 / ⺷ (dương - con dê)",
+      "大 (đại - to, lớn)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)"
+    ],
+    "gợi ý cách nhớ": "Quốc gia (国) đẹp (美) gắn với hình ảnh những đàn dê lớn chính là nước Mỹ.",
+    "các từ vựng liên quan": [
+      "美国人 (Měiguórén - người Mỹ)",
+      "去美国 (qù Měiguó - đi Mỹ)",
+      "美丽 (měilì - xinh đẹp)",
+      "美国菜 (Měiguócài - món ăn Mỹ)"
+    ]
+  },
+  {
+    "hán tự": "法国",
+    "pynin": "Fǎguó",
+    "nghĩa": "nước Pháp",
+    "bộ thủ": [
+      "氵 (chấm thủy - nước)",
+      "去 (khứ - đi)",
+      "土 (thổ - đất)",
+      "厶 (tư - riêng tư)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)"
+    ],
+    "gợi ý cách nhớ": "Quốc gia (国) lãng mạn bên dòng sông nước (氵) mà ai cũng muốn đi (去) tới chính là nước Pháp.",
+    "các từ vựng liên quan": [
+      "法语 (Fǎyǔ - tiếng Pháp)",
+      "法国人 (Fǎguórén - người Pháp)",
+      "办法 (bànfǎ - biện pháp)",
+      "去法国 (qù Fǎguó - đi Pháp)"
+    ]
+  },
+  {
+    "hán tự": "英国",
+    "pynin": "Yīngguó",
+    "nghĩa": "nước Anh",
+    "bộ thủ": [
+      "艹 (thảo - cỏ)",
+      "央 (ương - trung tâm)",
+      "冂 (quynh - biên giới)",
+      "大 (đại - to, lớn)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)"
+    ],
+    "gợi ý cách nhớ": "Quốc gia (国) có những đồng cỏ (艹) xanh rộng lớn (大) chính là nước Anh.",
+    "các từ vựng liên quan": [
+      "英语 (Yīngyǔ - tiếng Anh)",
+      "英国人 (Yīngguórén - người Anh)",
+      "英文 (Yīngwén - tiếng Anh)",
+      "去英国 (qù Yīngguó - đi Anh)"
+    ]
+  },
+  {
+    "hán tự": "西班牙",
+    "pynin": "Xībānyá",
+    "nghĩa": "Tây Ban Nha",
+    "bộ thủ": [
+      "西 (tây - hướng tây)",
+      "王 (vương - vua, ngọc)",
+      "丨 (cổn - nét sổ)",
+      "丿 (phiệt - nét phẩy)",
+      "牙 (nha - răng)"
+    ],
+    "gợi ý cách nhớ": "Đất nước nằm ở phía Tây (西), có các lớp/nhóm (班) người nhe răng (牙) cười rạng rỡ chính là Tây Ban Nha.",
+    "các từ vựng liên quan": [
+      "西班牙语 (Xībānyáyǔ - tiếng Tây Ban Nha)",
+      "西班牙人 (Xībānyárén - người Tây Ban Nha)",
+      "刷牙 (shuāyá - đánh răng)",
+      "上班 (shàngbān - đi làm)"
+    ]
+  },
+  {
+    "hán tự": "俄国",
+    "pynin": "Éguó",
+    "nghĩa": "nước Nga",
+    "bộ thủ": [
+      "亻 (nhân đứng)",
+      "手 (thủ - tay)",
+      "戈 (qua - vũ khí)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)"
+    ],
+    "gợi ý cách nhớ": "Người đứng (亻) trước tôi (我) là người Nga, sống tại quốc gia (国) Nga.",
+    "các từ vựng liên quan": [
+      "俄语 (Éyǔ - tiếng Nga)",
+      "俄国人 (Éguórén - người Nga)",
+      "俄罗斯 (Éluósī - Liên bang Nga)",
+      "出国 (chūguó - ra nước ngoài)"
+    ]
+  },
+  {
+    "hán tự": "韩国",
+    "pynin": "Hánguó",
+    "nghĩa": "Hàn Quốc",
+    "bộ thủ": [
+      "十 (thập - số 10)",
+      "日 (nhật - mặt trời)",
+      "韦 (vi - da thuộc)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - viên ngọc)"
+    ],
+    "gợi ý cách nhớ": "Đất nước (国) nổi tiếng với nghề thuộc da (韦) tỏa sáng dưới mặt trời (日) chính là Hàn Quốc.",
+    "các từ vựng liên quan": [
+      "韩语 (Hányǔ - tiếng Hàn)",
+      "韩国人 (Hánguórén - người Hàn Quốc)",
+      "韩国菜 (Hánguócài - món ăn Hàn Quốc)",
+      "去韩国 (qù Hánguó - đi Hàn Quốc)"
+    ]
+  },
+  {
+    "hán tự": "日本",
+    "pynin": "Rìběn",
+    "nghĩa": "Nhật Bản",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "木 (mộc - cây)",
+      "一 (nhất - số một)"
+    ],
+    "gợi ý cách nhớ": "Nơi gốc rễ (本 - cây 木 có gạch ngang 一 ở gốc) của mặt trời (日) mọc lên chính là Nhật Bản.",
+    "các từ vựng liên quan": [
+      "日语 (Rìyǔ - tiếng Nhật)",
+      "日本人 (Rìběnrén - người Nhật Bản)",
+      "日本菜 (Rìběncài - món ăn Nhật Bản)",
+      "本来 (běnlái - vốn dĩ, ban đầu)"
+    ]
+  },
+  {
+    "hán tự": "越南",
+    "pynin": "Yuènán",
+    "nghĩa": "Việt Nam",
+    "bộ thủ": [
+      "走 (tẩu - đi, chạy)",
+      "戉 (việt - cái rìu lớn)",
+      "十 (thập - mười)",
+      "冂 (quynh - biên giới)",
+      "干 (can - thiên can)"
+    ],
+    "gợi ý cách nhớ": "Vùng đất vượt qua (越 - chân bước đi 走) biên giới (冂) ở phía Nam (南) chính là Việt Nam.",
+    "các từ vựng liên quan": [
+      "越南语 (Yuènányǔ - tiếng Việt)",
+      "越南人 (Yuènánrén - người Việt Nam)",
+      "越南菜 (Yuènáncài - món ăn Việt Nam)",
+      "南方 (nánfāng - phương Nam, miền Nam)"
+    ]
+  },
+  {
+    "hán tự": "对",
+    "pynin": "duì",
+    "nghĩa": "đúng, phải, đối",
+    "bộ thủ": [
+      "又 (hựu - lặp đi lặp lại)",
+      "寸 (thốn - tấc)"
+    ],
+    "gợi ý cách nhớ": "Việc đo lặp đi lặp lại (又) từng tấc (寸) sẽ cho kết quả đúng (对).",
+    "các từ vựng liên quan": [
+      "不对 (bú duì - không đúng)",
+      "对吗 (duì ma - đúng không?)",
+      "对面 (duìmiàn - đối diện)",
+      "一对 (yí duì - một đôi, một cặp)"
+    ]
+  },
+  {
+    "hán tự": "见",
+    "pynin": "jiàn",
+    "nghĩa": "gặp gỡ, thấy, nhìn thấy",
+    "bộ thủ": [
+      "见 (kiến - nhìn thấy)",
+      "冂 (quynh - biên giới)",
+      "儿 (nhi - em bé, trẻ em)"
+    ],
+    "gợi ý cách nhớ": "Muốn gặp (见) ở biên giới (冂) có trẻ em (儿).",
+    "các từ vựng liên quan": [
+      "见面 (jiànmiàn - gặp mặt)",
+      "看见 (kànjiàn - nhìn thấy)",
+      "再见 (zàijiàn - tạm biệt)",
+      "意见 (yìjiàn - ý kiến)"
+    ]
+  }
+]
