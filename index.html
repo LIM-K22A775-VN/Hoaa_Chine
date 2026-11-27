@@ -27,14 +27,16 @@ body{
   var(--bg);
  color:var(--ink);
  font-family:Inter,"Segoe UI",Arial,sans-serif;
- min-height:100vh
+ min-height:100vh;
+ display:flex;
+ flex-direction:column
 }
 button,input,select{font:inherit}
 button{cursor:pointer}
 
 .top{
  height:68px;
- background:rgba(255,253,253,.92);
+ background:rgba(255,253,253,.94);
  backdrop-filter:blur(8px);
  border-bottom:1px solid var(--line);
  display:flex;
@@ -43,7 +45,8 @@ button{cursor:pointer}
  padding:0 max(20px,calc((100vw - 960px)/2));
  position:sticky;
  top:0;
- z-index:20
+ z-index:25;
+ flex:none
 }
 .brand{display:flex;align-items:center;gap:11px;font-weight:750;letter-spacing:.2px}
 .brandmark{
@@ -58,14 +61,34 @@ button{cursor:pointer}
 .rate{font-size:12px;color:var(--muted)}
 .rate input{width:82px;vertical-align:middle;accent-color:var(--accent)}
 
-.wrap{max-width:960px;margin:28px auto;padding:0 20px}
+.wrap{
+ width:100%;
+ max-width:960px;
+ margin:18px auto 0;
+ padding:0 20px;
+ flex:1;
+ display:flex;
+ flex-direction:column;
+ min-height:0
+}
+
+.sticky-head{
+ position:sticky;
+ top:68px;
+ z-index:20;
+ background:rgba(253,246,248,.95);
+ backdrop-filter:blur(8px);
+ padding-top:4px;
+ padding-bottom:10px;
+ flex:none
+}
 
 .hero{
  background:linear-gradient(135deg,#fcebf1 0%,#f7dce6 55%,#f9e5ec 100%);
  border:1px solid #f2d5e0;
  border-radius:20px;
- padding:24px 28px;
- margin-bottom:18px;
+ padding:18px 24px;
+ margin-bottom:12px;
  position:relative;
  overflow:hidden;
  box-shadow:0 8px 24px rgba(196,125,148,.08)
@@ -73,9 +96,9 @@ button{cursor:pointer}
 .hero:before{
  content:"✿";
  position:absolute;
- right:84px;
- top:12px;
- font-size:28px;
+ right:82px;
+ top:10px;
+ font-size:26px;
  color:rgba(214,122,150,.28);
  pointer-events:none
 }
@@ -83,17 +106,17 @@ button{cursor:pointer}
  content:"❀";
  position:absolute;
  right:22px;
- bottom:-16px;
- font-size:105px;
+ bottom:-18px;
+ font-size:96px;
  color:rgba(255,255,255,.55);
  transform:rotate(12deg);
  pointer-events:none
 }
 .eyebrow{font-size:10.5px;letter-spacing:2px;color:var(--accent-deep);font-weight:750;position:relative;z-index:1}
-.hero h1{font-family:Georgia,serif;font-weight:500;font-size:29px;margin:8px 0 6px;position:relative;z-index:1;color:#3b2b31}
-.hero p{font-size:13px;color:#735f67;margin:0;max-width:540px;line-height:1.6;position:relative;z-index:1}
+.hero h1{font-family:Georgia,serif;font-weight:500;font-size:26px;margin:5px 0 4px;position:relative;z-index:1;color:#3b2b31}
+.hero p{font-size:12.5px;color:#735f67;margin:0;max-width:560px;line-height:1.5;position:relative;z-index:1}
 
-.toolbar{display:flex;align-items:center;gap:10px;margin:0 0 15px;flex-wrap:wrap}
+.toolbar{display:flex;align-items:center;gap:10px;margin:0;flex-wrap:wrap}
 .lesson-col{position:relative;flex:none}
 .btn{
  border:1px solid var(--line);
@@ -137,7 +160,7 @@ button{cursor:pointer}
 .close-drop{border:1px solid var(--line);background:#fdf7f9;color:#756269;border-radius:7px;padding:3px 8px;font-size:11px}
 .close-drop:hover{border-color:#e8bfd0;color:var(--accent-deep)}
 
-.lessons{display:grid;gap:5px;max-height:55vh;overflow-y:auto;padding-right:2px}
+.lessons{display:grid;gap:5px;max-height:52vh;overflow-y:auto;padding-right:2px}
 .lesson{
  width:100%;
  border:1px solid transparent;
@@ -171,14 +194,26 @@ button{cursor:pointer}
  border:1px solid var(--line);
  background:var(--paper);
  border-radius:11px;
- padding:10px 13px 10px 36px;
+ padding:9px 13px 9px 36px;
  outline:none;
  font-size:13px;
  color:var(--ink)
 }
 .search input:focus{border-color:#e4b6c8;box-shadow:0 0 0 3px rgba(214,122,150,.12)}
-.search:before{content:"⌕";position:absolute;left:12px;top:4px;font-size:21px;color:#b297a1;pointer-events:none}
+.search:before{content:"⌕";position:absolute;left:12px;top:3px;font-size:21px;color:#b297a1;pointer-events:none}
 .count{font-size:12px;color:var(--muted);white-space:nowrap}
+
+.cards-scroll{
+ max-height:calc(100vh - 285px);
+ min-height:240px;
+ overflow-y:auto;
+ padding:2px 6px 12px 2px;
+ scroll-behavior:smooth
+}
+.cards-scroll::-webkit-scrollbar{width:7px}
+.cards-scroll::-webkit-scrollbar-track{background:#fceef3;border-radius:999px}
+.cards-scroll::-webkit-scrollbar-thumb{background:#e4b6c7;border-radius:999px}
+.cards-scroll::-webkit-scrollbar-thumb:hover{background:#cf96ab}
 
 .cards{display:grid;gap:12px}
 .word{
@@ -262,29 +297,31 @@ button{cursor:pointer}
  color:var(--muted)
 }
 .empty strong{display:block;color:#4a3940;margin-bottom:7px}
-.footer{text-align:center;color:#b29ca4;font-size:11.5px;padding:25px 0 40px}
+.footer{text-align:center;color:#b29ca4;font-size:11.5px;padding:12px 0 20px;flex:none}
 .fileinput{display:none}
 
 @media(max-width:760px){
- .top{height:60px;padding:0 14px}
+ .top{height:58px;padding:0 14px}
  .brandmark{width:32px;height:32px;font-size:19px;border-radius:10px}
  .brand small{font-size:10px;letter-spacing:1.1px}
  .rate{display:none}
- .wrap{margin:14px auto;padding:0 12px}
- .hero{padding:18px 18px;border-radius:16px;margin-bottom:14px}
- .hero:before{right:54px;top:10px;font-size:22px}
- .hero:after{font-size:88px;right:12px;bottom:-14px}
- .hero h1{font-size:23px}
- .hero p{font-size:12.5px}
- .toolbar{display:grid;grid-template-columns:1fr auto;gap:8px;margin-bottom:12px}
+ .wrap{margin:10px auto 0;padding:0 12px}
+ .sticky-head{top:58px;padding-bottom:8px}
+ .hero{padding:14px 16px;border-radius:16px;margin-bottom:10px}
+ .hero:before{right:48px;top:8px;font-size:20px}
+ .hero:after{font-size:78px;right:10px;bottom:-14px}
+ .hero h1{font-size:21px}
+ .hero p{font-size:12px}
+ .toolbar{display:grid;grid-template-columns:1fr auto;gap:8px}
  .lesson-col{grid-column:1 / -1}
- #toggleLessons{width:100%;justify-content:space-between;padding:10px 13px;font-size:12.5px}
+ #toggleLessons{width:100%;justify-content:space-between;padding:9px 12px;font-size:12.5px}
  .lesson-dropdown{width:100%;max-width:100%}
  .search{min-width:0}
- .search input{padding:9px 12px 9px 34px;font-size:13px}
- .search:before{top:3px;left:11px}
- #readAll{padding:9px 11px}
+ .search input{padding:8.5px 12px 8.5px 34px;font-size:13px}
+ .search:before{top:2.5px;left:11px}
+ #readAll{padding:8.5px 11px}
  .count{display:none}
+ .cards-scroll{max-height:calc(100vh - 275px);padding-right:3px}
  .word{padding:14px;border-radius:14px}
  .wordtop{grid-template-columns:58px minmax(0,1fr) auto;gap:11px}
  .hanzi{font-size:35px;border-radius:12px}
@@ -303,35 +340,39 @@ button{cursor:pointer}
  <div class="topright"><span class="rate">Tốc độ đọc <input id="speed" type="range" min=".65" max="1.15" step=".05" value=".85"></span><button class="btn" id="stopBtn">■ Dừng đọc</button></div>
 </header>
 <div class="wrap">
- <section class="hero">
-  <div class="eyebrow" id="eyebrow">✿ BÀI 01 · TÀI LIỆU ĐỌC</div>
-  <h1 id="lessonTitle">Từ vựng cơ bản</h1>
-  <p id="lessonDesc">Đọc Hán tự, quan sát pinyin và nghĩa tiếng Việt. Nhấn biểu tượng loa để nghe phát âm tiếng Trung.</p>
- </section>
- <div class="toolbar">
-  <div class="lesson-col" id="lessonCol">
-   <button class="btn" id="toggleLessons" aria-expanded="false" aria-controls="lessonDropdown">
-    <span>✿ Danh sách bài học</span>
-    <span id="currentBadge" style="color:var(--accent-deep);font-weight:700">01</span>
-   </button>
-   <div class="lesson-dropdown" id="lessonDropdown" role="region" aria-label="Danh sách bài học">
-    <div class="drop-head">
-     <span class="drop-title">❀ CHỌN BÀI HỌC</span>
-     <button class="close-drop" id="closeLessons" title="Đóng danh sách">✕ Đóng</button>
-    </div>
-    <nav class="lessons" id="lessons"></nav>
-    <div class="drop-actions">
-     <p>Tự động đọc <code>bai1.json</code> – <code>bai11.json</code> qua máy chủ cục bộ, hoặc chọn file JSON cho bài đang mở.</p>
-     <button class="btn primary" id="importBtn" style="width:100%">＋ Nhập dữ liệu bài này</button>
-     <input class="fileinput" type="file" id="fileInput" accept=".json,application/json">
+ <div class="sticky-head">
+  <section class="hero">
+   <div class="eyebrow" id="eyebrow">✿ BÀI 01 · TÀI LIỆU ĐỌC</div>
+   <h1 id="lessonTitle">Từ vựng cơ bản</h1>
+   <p id="lessonDesc">Đọc Hán tự, quan sát pinyin và nghĩa tiếng Việt. Nhấn biểu tượng loa để nghe phát âm tiếng Trung.</p>
+  </section>
+  <div class="toolbar">
+   <div class="lesson-col" id="lessonCol">
+    <button class="btn" id="toggleLessons" aria-expanded="false" aria-controls="lessonDropdown">
+     <span>✿ Danh sách bài học</span>
+     <span id="currentBadge" style="color:var(--accent-deep);font-weight:700">01</span>
+    </button>
+    <div class="lesson-dropdown" id="lessonDropdown" role="region" aria-label="Danh sách bài học">
+     <div class="drop-head">
+      <span class="drop-title">❀ CHỌN BÀI HỌC</span>
+      <button class="close-drop" id="closeLessons" title="Đóng danh sách">✕ Đóng</button>
+     </div>
+     <nav class="lessons" id="lessons"></nav>
+     <div class="drop-actions">
+      <p>Tự động đọc <code>bai1.json</code> – <code>bai11.json</code> qua máy chủ cục bộ, hoặc chọn file JSON cho bài đang mở.</p>
+      <button class="btn primary" id="importBtn" style="width:100%">＋ Nhập dữ liệu bài này</button>
+      <input class="fileinput" type="file" id="fileInput" accept=".json,application/json">
+     </div>
     </div>
    </div>
+   <div class="search"><input id="search" type="search" placeholder="Tìm Hán tự, pinyin hoặc nghĩa tiếng Việt..."></div>
+   <span class="count" id="count"></span>
+   <button class="btn" id="readAll">▶ Đọc bài</button>
   </div>
-  <div class="search"><input id="search" type="search" placeholder="Tìm Hán tự, pinyin hoặc nghĩa tiếng Việt..."></div>
-  <span class="count" id="count"></span>
-  <button class="btn" id="readAll">▶ Đọc bài</button>
  </div>
- <section class="cards" id="cards"></section>
+ <div class="cards-scroll" id="cardsScroll">
+  <section class="cards" id="cards"></section>
+ </div>
  <div class="footer">❀ 中文阅读室 · Học chậm, đọc kỹ, nhớ lâu ✿</div>
 </div>
 <script>
@@ -362,6 +403,7 @@ function renderLessons(){
 function selectLesson(i){
  current=i;
  $('search').value='';
+ $('cardsScroll').scrollTop=0;
  renderLessons();
  $('eyebrow').textContent=`✿ BÀI ${String(i+1).padStart(2,'0')} · TÀI LIỆU ĐỌC`;
  $('lessonTitle').textContent=lessons[i].name;
@@ -446,7 +488,10 @@ document.addEventListener('click',e=>{
   setDropdownOpen(false);
  }
 });
-$('search').addEventListener('input',renderCards);
+$('search').addEventListener('input',()=>{
+ $('cardsScroll').scrollTop=0;
+ renderCards();
+});
 $('readAll').addEventListener('click',playSequence);
 $('stopBtn').addEventListener('click',()=>speechSynthesis.cancel());
 $('importBtn').addEventListener('click',()=>$('fileInput').click());
