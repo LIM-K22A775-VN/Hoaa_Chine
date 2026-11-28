@@ -1,0 +1,1802 @@
+[
+  {
+    "hán tự": "坐出租车",
+    "pynin": "zuò chūzūchē",
+    "nghĩa": "đi taxi, đi xe taxi",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "从 (tòng - theo)",
+      "土 (thổ - đất)",
+      "凵 (khảm - há miệng)",
+      "丨 (cổn - nét sổ)",
+      "禾 (hòa - lúa)",
+      "且 (thả - hơn nữa)",
+      "车 (xa - xe)"
+    ],
+    "gợi ý cách nhớ": "Dùng động từ 坐 (ngồi, đi phương tiện) + 出租车 (xe taxi) chỉ hành động di chuyển bằng taxi.",
+    "các từ vựng liên quan": [
+      "坐 (zuò - ngồi, đi [xe/máy bay])",
+      "出租车 (chūzūchē - xe taxi)",
+      "坐火车 (zuò huǒchē - đi tàu hỏa)",
+      "去 (qù - đi)"
+    ],
+    "ngữ pháp": "坐 + Phương tiện giao thông (坐出租车)",
+    "mô tả ngữ pháp": "Động từ 坐 đứng trước 出租车 để biểu đạt cách thức đi lại bằng taxi.",
+    "cách nhớ ngữ pháp": "Đi phương tiện có ghế ngồi/khoang xe -> 坐 + [Phương tiện] (坐出租车 = đi taxi)."
+  },
+  {
+    "hán tự": "蓝色",
+    "pynin": "lánsè",
+    "nghĩa": "lam sắc - màu xanh lam, màu xanh dương, màu xanh da trời",
+    "bộ thủ": [
+      "艹 (thảo - cỏ)",
+      "监 (giám - soi xét, giám sát)",
+      "勹 (bao - bao bọc)",
+      "巴 (ba - mong chờ)"
+    ],
+    "gợi ý cách nhớ": "Ghép 蓝 (xanh lam) + 色 (màu, sắc màu) chỉ màu xanh lam/xanh dương.",
+    "các từ vựng liên quan": [
+      "颜色 (yánsè - màu sắc)",
+      "红色 (hóngsè - màu đỏ)",
+      "白色 (báisè - màu trắng)",
+      "黑色 (hēisè - màu đen)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "还",
+    "pynin": "hái",
+    "nghĩa": "hoàn - còn, vẫn còn, thêm nữa (phó từ chỉ sự tiếp diễn, gia tăng hoặc còn tồn tại)",
+    "bộ thủ": [
+      "辶 / ⻌ (sước - bước dài)",
+      "不 (bất - không)"
+    ],
+    "gợi ý cách nhớ": "Đọc hái khi mang nghĩa 'còn, vẫn còn, thêm nữa' (như 还有 = vẫn còn, 还要 = còn muốn/còn cần).",
+    "các từ vựng liên quan": [
+      "还好 (hái hǎo - vẫn tốt, cũng ổn)",
+      "还行 (hái xíng - vẫn được, cũng tạm)",
+      "再 (zài - lại, thêm nữa)",
+      "也 (yě - cũng)"
+    ],
+    "ngữ pháp": "还 + Động từ / Tính từ / Cụm danh từ (còn / vẫn / thêm)",
+    "mô tả ngữ pháp": "还 (hái) đứng trước động từ, tính từ hoặc cụm danh từ để biểu thị sự tiếp diễn của trạng thái/hành động ('vẫn còn') hoặc bổ sung thêm đối tượng/mức độ ('còn ... nữa').",
+    "cách nhớ ngữ pháp": "Vẫn còn / thêm nữa -> đọc hái (还有 = vẫn còn)."
+  },
+  {
+    "hán tự": "还",
+    "pynin": "huán",
+    "nghĩa": "hoàn - trả, trả lại, hoàn lại (động từ chỉ hành động đưa lại vật/tiền đã mượn, nhận)",
+    "bộ thủ": [
+      "辶 / ⻌ (sước - bước dài)",
+      "不 (bất - không)"
+    ],
+    "gợi ý cách nhớ": "Đọc huán khi là động từ chỉ hành động 'trả lại, hoàn lại' (như 还钱 = trả tiền, 还书 = trả sách).",
+    "các từ vựng liên quan": [
+      "给 (gěi - đưa cho, trả cho)",
+      "借 (jiè - mượn, cho mượn)",
+      "钱 (qián - tiền)",
+      "书 (shū - sách)"
+    ],
+    "ngữ pháp": "还 (huán) + Tân ngữ chỉ vật/tiền (trả lại cái gì)",
+    "mô tả ngữ pháp": "Khi mang nghĩa động từ 'trả lại', 还 đọc là huán và đứng trước tân ngữ chỉ đồ vật, tiền bạc hoặc sách vở được hoàn trả.",
+    "cách nhớ ngữ pháp": "Trả tiền / trả sách -> đọc huán (还钱 = trả tiền)."
+  },
+  {
+    "hán tự": "A还是B",
+    "pynin": "A háishì B",
+    "nghĩa": "A hay là B (câu hỏi lựa chọn giữa hai phương án A hoặc B)",
+    "bộ thủ": [
+      "辶 / ⻌ (sước - bước dài)",
+      "不 (bất - không)",
+      "日 (nhật - mặt trời)",
+      "一 (nhất - một)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Dùng 还是 (háishì - hay là) nối giữa hai lựa chọn A và B để tạo câu hỏi lựa chọn; không dùng 吗 ở cuối câu.",
+    "các từ vựng liên quan": [
+      "还 (hái - còn, vẫn)",
+      "是 (shì - là)",
+      "或 (huò - hoặc)",
+      "选择 (xuǎnzé - lựa chọn)"
+    ],
+    "ngữ pháp": "A + 还是 + B (câu hỏi lựa chọn A hay B)",
+    "mô tả ngữ pháp": "还是 nối hai danh từ, động từ, tính từ hoặc cụm từ để hỏi người nghe chọn phương án nào (A hay B); câu dùng 还是 thường không đi kèm 吗.",
+    "cách nhớ ngữ pháp": "Hỏi 'A hay B?' -> A 还是 B (không thêm 吗 ở cuối)."
+  },
+  {
+    "hán tự": "爷爷",
+    "pynin": "yéye",
+    "nghĩa": "gia gia - ông nội",
+    "bộ thủ": [
+      "父 (phụ - cha)",
+      "亠 (đầu - chấm đầu)",
+      "小 (tiểu - nhỏ)",
+      "亅 (quyết - nét sổ móc)",
+      "丿 (phiệt - nét phẩy)",
+      "丶 (chủ - nét chấm)"
+    ],
+    "gợi ý cách nhớ": "Lặp lại âm 爷 (cha già/ông) để gọi thân mật ông nội trong gia đình.",
+    "các từ vựng liên quan": [
+      "奶奶 (nǎinai - bà nội)",
+      "爸爸 (bàba - bố, cha)",
+      "家 (jiā - nhà, gia đình)",
+      "老人 (lǎorén - người cao tuổi)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "叔叔",
+    "pynin": "shūshu",
+    "nghĩa": "thúc thúc - chú (em trai của bố)",
+    "bộ thủ": [
+      "叔 (thúc - chú)",
+      "上 (thượng - trên)",
+      "小 (tiểu - nhỏ)",
+      "寸 (thốn - tấc)",
+      "又 (hựu - lại)"
+    ],
+    "gợi ý cách nhớ": "Lặp lại chữ 叔 (chú) để gọi thân mật người chú (em trai bố).",
+    "các từ vựng liên quan": [
+      "爸爸 (bàba - bố, cha)",
+      "姑姑 (gūgu - cô)",
+      "舅舅 (jiùjiu - cậu)",
+      "家人 (jiārén - người nhà)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "舅舅",
+    "pynin": "jiùjiu",
+    "nghĩa": "cữu cữu - cậu (anh/em trai của mẹ)",
+    "bộ thủ": [
+      "臼 (cữu - cái cối)",
+      "男 (nam - đàn ông)",
+      "田 (điền - ruộng)",
+      "力 (lực - sức mạnh)"
+    ],
+    "gợi ý cách nhớ": "Lặp lại chữ 舅 (cậu) để gọi người cậu bên ngoại (anh/em trai của mẹ).",
+    "các từ vựng liên quan": [
+      "妈妈 (māma - mẹ)",
+      "叔叔 (shūshu - chú)",
+      "姑姑 (gūgu - cô)",
+      "家人 (jiārén - người nhà)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "奶奶",
+    "pynin": "nǎinai",
+    "nghĩa": "nãi nãi - bà nội",
+    "bộ thủ": [
+      "女 (nữ - phụ nữ)",
+      "乃 (nãi - bèn, mới, là)"
+    ],
+    "gợi ý cách nhớ": "Lặp lại chữ 奶 (bà, sữa) để gọi thân mật bà nội.",
+    "các từ vựng liên quan": [
+      "爷爷 (yéye - ông nội)",
+      "妈妈 (māma - mẹ)",
+      "家 (jiā - nhà, gia đình)",
+      "老人 (lǎorén - người cao tuổi)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "姑姑",
+    "pynin": "gūgu",
+    "nghĩa": "cô cô - cô (chị/em gái của bố)",
+    "bộ thủ": [
+      "女 (nữ - phụ nữ)",
+      "古 (cổ - xưa, cổ kính)",
+      "十 (thập - mười)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Lặp lại chữ 姑 (cô) để gọi thân mật người cô bên nội (chị/em gái bố).",
+    "các từ vựng liên quan": [
+      "叔叔 (shūshu - chú)",
+      "舅舅 (jiùjiu - cậu)",
+      "姐姐 (jiějie - chị gái)",
+      "妹妹 (mèimei - em gái)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "舅妈",
+    "pynin": "jiùmā",
+    "nghĩa": "cữu mụ - mợ (vợ của cậu)",
+    "bộ thủ": [
+      "臼 (cữu - cái cối)",
+      "男 (nam - đàn ông)",
+      "田 (điền - ruộng)",
+      "力 (lực - sức mạnh)",
+      "女 (nữ - phụ nữ)",
+      "马 (mã - con ngựa)"
+    ],
+    "gợi ý cách nhớ": "Ghép 舅 (cậu) + 妈 (mẹ/mụ) chỉ người vợ của cậu (mợ).",
+    "các từ vựng liên quan": [
+      "舅舅 (jiùjiu - cậu)",
+      "妈妈 (māma - mẹ)",
+      "姑姑 (gūgu - cô)",
+      "家人 (jiārén - người nhà)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "孙子",
+    "pynin": "sūnzi",
+    "nghĩa": "tôn tử - cháu trai (cháu nội trai)",
+    "bộ thủ": [
+      "子 (tử - con trai)",
+      "小 (tiểu - nhỏ)"
+    ],
+    "gợi ý cách nhớ": "Ghép 孙 (cháu) + hậu tố 子 chỉ cháu trai.",
+    "các từ vựng liên quan": [
+      "孙女 (sūnnǚ - cháu gái)",
+      "儿子 (érzi - con trai)",
+      "孩子 (háizi - con, đứa trẻ)",
+      "爷爷 (yéye - ông nội)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "孙女",
+    "pynin": "sūnnǚ",
+    "nghĩa": "tôn nữ - cháu gái (cháu nội gái)",
+    "bộ thủ": [
+      "子 (tử - con trai)",
+      "小 (tiểu - nhỏ)",
+      "女 (nữ - phụ nữ)"
+    ],
+    "gợi ý cách nhớ": "Ghép 孙 (cháu) + 女 (nữ, con gái) chỉ cháu gái.",
+    "các từ vựng liên quan": [
+      "孙子 (sūnzi - cháu trai)",
+      "女儿 (nǚ'ér - con gái)",
+      "孩子 (háizi - con, đứa trẻ)",
+      "奶奶 (nǎinai - bà nội)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "兄弟姐妹",
+    "pynin": "xiōngdì jiěmèi",
+    "nghĩa": "huynh đệ tỷ muội - anh chị em",
+    "bộ thủ": [
+      "口 (khẩu - miệng)",
+      "儿 (nhi - trẻ con)",
+      "一 (nhất - một)",
+      "丨 (cổn - sổ)",
+      "冂 (quynh - biên giới)",
+      "女 (nữ - phụ nữ)",
+      "且 (thả - hơn nữa)",
+      "未 (vị - chưa)"
+    ],
+    "gợi ý cách nhớ": "Ghép 兄弟 (anh em trai) + 姐妹 (chị em gái) thành từ chung chỉ anh chị em trong nhà.",
+    "các từ vựng liên quan": [
+      "哥哥 (gēge - anh trai)",
+      "弟弟 (dìdi - em trai)",
+      "姐姐 (jiějie - chị gái)",
+      "妹妹 (mèimei - em gái)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "孩子",
+    "pynin": "háizi",
+    "nghĩa": "hài tử - con, đứa trẻ, trẻ con",
+    "bộ thủ": [
+      "亠 (đầu - chấm đầu)",
+      "口 (khẩu - miệng)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)",
+      "子 (tử - con trai)"
+    ],
+    "gợi ý cách nhớ": "Ghép 孩 (trẻ con, trẻ nhỏ) + hậu tố 子 chỉ con cái hoặc đứa trẻ.",
+    "các từ vựng liên quan": [
+      "儿子 (érzi - con trai)",
+      "女儿 (nǚ'ér - con gái)",
+      "男孩 (nánhái - bé trai/con trai)",
+      "女孩 (nǚhái - bé gái/con gái)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "儿子",
+    "pynin": "érzi",
+    "nghĩa": "nhi tử - con trai",
+    "bộ thủ": [
+      "儿 (nhi - trẻ con)",
+      "子 (tử - con trai)"
+    ],
+    "gợi ý cách nhớ": "Ghép 儿 (con/trẻ) + hậu tố 子 chỉ con trai của bố mẹ.",
+    "các từ vựng liên quan": [
+      "女儿 (nǚ'ér - con gái)",
+      "男孩 (nánhái - bé trai/con trai)",
+      "孩子 (háizi - con, đứa trẻ)",
+      "爸爸 (bàba - bố, cha)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "男孩",
+    "pynin": "nánhái",
+    "nghĩa": "nam hài - bé trai, con trai",
+    "bộ thủ": [
+      "田 (điền - ruộng)",
+      "力 (lực - sức mạnh)",
+      "亠 (đầu - chấm đầu)",
+      "口 (khẩu - miệng)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)",
+      "子 (tử - con trai)"
+    ],
+    "gợi ý cách nhớ": "Ghép 男 (nam, con trai) + 孩 (trẻ nhỏ) chỉ bé trai hoặc con trai.",
+    "các từ vựng liên quan": [
+      "女孩 (nǚhái - bé gái/con gái)",
+      "儿子 (érzi - con trai)",
+      "孩子 (háizi - con, đứa trẻ)",
+      "男 (nán - nam, đàn ông)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "女儿",
+    "pynin": "nǚ'ér",
+    "nghĩa": "nữ nhi - con gái",
+    "bộ thủ": [
+      "女 (nữ - phụ nữ)",
+      "儿 (nhi - trẻ con)"
+    ],
+    "gợi ý cách nhớ": "Ghép 女 (nữ, phái nữ) + 儿 (con) chỉ con gái của bố mẹ.",
+    "các từ vựng liên quan": [
+      "儿子 (érzi - con trai)",
+      "女孩 (nǚhái - bé gái/con gái)",
+      "孩子 (háizi - con, đứa trẻ)",
+      "妈妈 (māma - mẹ)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "女孩",
+    "pynin": "nǚhái",
+    "nghĩa": "nữ hài - bé gái, con gái",
+    "bộ thủ": [
+      "女 (nữ - phụ nữ)",
+      "亠 (đầu - chấm đầu)",
+      "口 (khẩu - miệng)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)",
+      "子 (tử - con trai)"
+    ],
+    "gợi ý cách nhớ": "Ghép 女 (nữ, con gái) + 孩 (trẻ nhỏ) chỉ bé gái hoặc con gái.",
+    "các từ vựng liên quan": [
+      "男孩 (nánhái - bé trai/con trai)",
+      "女儿 (nǚ'ér - con gái)",
+      "孩子 (háizi - con, đứa trẻ)",
+      "漂亮 (piàoliang - đẹp, xinh đẹp)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "老婆",
+    "pynin": "lǎopó",
+    "nghĩa": "lão bà - vợ (cách gọi khẩu ngữ thân mật; tương đương 太太)",
+    "bộ thủ": [
+      "耂 / 老 (lão - già)",
+      "匕 (chủy - thìa)",
+      "氵 (chấm thủy - nước)",
+      "皮 (bì - da, vỏ)",
+      "女 (nữ - phụ nữ)"
+    ],
+    "gợi ý cách nhớ": "Cách gọi khẩu ngữ thân mật chỉ người vợ (tương đương 太太 trong giao tiếp lịch sự/trang trọng hơn).",
+    "các từ vựng liên quan": [
+      "太太 (tàitai - bà, vợ)",
+      "老公 (lǎogōng - chồng)",
+      "先生 (xiānsheng - chồng, ông, ngài)",
+      "家 (jiā - nhà, gia đình)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "太太",
+    "pynin": "tàitai",
+    "nghĩa": "thái thái - vợ, bà xã, quý bà",
+    "bộ thủ": [
+      "大 (đại - to, lớn)",
+      "丶 (chủ - chấm)"
+    ],
+    "gợi ý cách nhớ": "Lặp lại 太 (rất, thái) dùng để gọi vợ hoặc tôn xưng phụ nữ đã lập gia đình.",
+    "các từ vựng liên quan": [
+      "老婆 (lǎopó - vợ)",
+      "先生 (xiānsheng - chồng, ông, ngài)",
+      "老公 (lǎogōng - chồng)",
+      "家 (jiā - nhà, gia đình)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "老公",
+    "pynin": "lǎogōng",
+    "nghĩa": "lão công - chồng (cách gọi khẩu ngữ thân mật; tương đương 先生 khi chỉ chồng)",
+    "bộ thủ": [
+      "耂 / 老 (lão - già)",
+      "匕 (chủy - thìa)",
+      "八 (bát - tám)",
+      "厶 (tư - riêng tư)"
+    ],
+    "gợi ý cách nhớ": "Cách gọi khẩu ngữ thân mật chỉ người chồng (tương đương 先生 khi giới thiệu/gọi chồng).",
+    "các từ vựng liên quan": [
+      "先生 (xiānsheng - chồng, ông, ngài)",
+      "老婆 (lǎopó - vợ)",
+      "太太 (tàitai - bà, vợ)",
+      "家 (jiā - nhà, gia đình)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "先生",
+    "pynin": "xiānsheng",
+    "nghĩa": "tiên sinh - chồng, ông, ngài, thầy giáo",
+    "bộ thủ": [
+      "丿 (phiệt - nét phẩy)",
+      "一 (nhất - một)",
+      "儿 (nhi - trẻ con)",
+      "生 (sinh - sinh ra, sống)"
+    ],
+    "gợi ý cách nhớ": "Ghép 先 (trước, đi trước) + 生 (sinh ra, lớn lên/học vấn) dùng làm cách gọi trang trọng cho nam giới (ông/ngài) hoặc chỉ người chồng.",
+    "các từ vựng liên quan": [
+      "老公 (lǎogōng - chồng)",
+      "太太 (tàitai - bà, vợ)",
+      "老婆 (lǎopó - vợ)",
+      "老师 (lǎoshī - thầy/cô giáo)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "照片",
+    "pynin": "zhàopiàn",
+    "nghĩa": "chiếu phiến - tấm ảnh, bức ảnh",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "刀 (đao - con dao)",
+      "口 (khẩu - miệng)",
+      "灬 (hỏa - lửa)",
+      "片 (phiến - mảnh, phiến mỏng)"
+    ],
+    "gợi ý cách nhớ": "Ghép 照 (chiếu sáng, ghi lại hình ảnh) + 片 (mảnh, tấm mỏng) chỉ tấm ảnh/bức ảnh.",
+    "các từ vựng liên quan": [
+      "照 (zhào - chiếu sáng, chụp ảnh)",
+      "张 (zhāng - lượng từ cho ảnh/giấy tờ)",
+      "看 (kàn - nhìn, xem)",
+      "拍 (pāi - chụp [ảnh])"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "照",
+    "pynin": "zhào",
+    "nghĩa": "chiếu - chiếu sáng, rọi sáng, chụp ảnh, chiếu theo",
+    "bộ thủ": [
+      "日 (nhật - mặt trời)",
+      "刀 (đao - con dao)",
+      "口 (khẩu - miệng)",
+      "灬 (hỏa - lửa)"
+    ],
+    "gợi ý cách nhớ": "Chụp tấm hình (照) khi có mặt trời (日) triệu tập (召: 刀 + 口) mọi người lại cho có nhiệt (灬).",
+    "các từ vựng liên quan": [
+      "照片 (zhàopiàn - tấm ảnh, bức ảnh)",
+      "日 (rì - mặt trời, ngày)",
+      "看 (kàn - nhìn, xem)",
+      "拍 (pāi - chụp [ảnh])"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "张",
+    "pynin": "zhāng",
+    "nghĩa": "trương - tờ, tấm, bức (lượng từ cho ảnh, giấy, bàn...); căng, mở",
+    "bộ thủ": [
+      "弓 (cung - cây cung)",
+      "丨 (cổn - nét sổ)",
+      "丶 (chủ - nét chấm)"
+    ],
+    "gợi ý cách nhớ": "Dùng làm lượng từ đếm các vật phẳng, tờ, tấm như ảnh (一张照片 = một tấm ảnh) hoặc giấy tờ.",
+    "các từ vựng liên quan": [
+      "照片 (zhàopiàn - tấm ảnh, bức ảnh)",
+      "桌子 (zhuōzi - cái bàn)",
+      "纸 (zhǐ - giấy)",
+      "一 (yī - một)"
+    ],
+    "ngữ pháp": "Số từ + 张 + Danh từ chỉ ảnh/giấy tờ/bề mặt phẳng",
+    "mô tả ngữ pháp": "张 đứng sau số từ để đếm ảnh (一张照片), giấy tờ hoặc vật có bề mặt phẳng.",
+    "cách nhớ ngữ pháp": "Đếm ảnh/giấy: [Số] + 张 + [照片/纸] (一张照片 = một tấm ảnh)."
+  },
+  {
+    "hán tự": "全",
+    "pynin": "quán",
+    "nghĩa": "toàn - toàn bộ, tất cả, trọn vẹn, hoàn thành",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "王 (vương - vua / ngọc)",
+      "一 (nhất - một)",
+      "丨 (cổn - nét sổ)",
+      "土 (thổ - đất)"
+    ],
+    "gợi ý cách nhớ": "Toàn bộ (全) cuộc sống, tính mạng của nhân dân (人) và vua (王).",
+    "các từ vựng liên quan": [
+      "全身 (quánshēn - toàn thân)",
+      "全家 (quánjiā - cả nhà)",
+      "全国 (quánguó - toàn quốc)",
+      "都 (dōu - đều, tất cả)"
+    ],
+    "ngữ pháp": "全 + Danh từ chỉ tập thể/phạm vi (toàn bộ ...)",
+    "mô tả ngữ pháp": "全 đứng trước danh từ chỉ phạm vi hoặc tập thể (如 全身, 全家, 全国, 全班, 全民) để biểu thị ý bao trùm toàn bộ.",
+    "cách nhớ ngữ pháp": "全 + [Tập thể/Phạm vi] = toàn bộ/cả [đó] (全家 = cả nhà, 全国 = toàn quốc)."
+  },
+  {
+    "hán tự": "全身",
+    "pynin": "quánshēn",
+    "nghĩa": "toàn thân - toàn thân, cả người",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "王 (vương - vua / ngọc)",
+      "一 (nhất - một)",
+      "丨 (cổn - nét sổ)",
+      "土 (thổ - đất)",
+      "身 (thân - thân thể, cơ thể)"
+    ],
+    "gợi ý cách nhớ": "Ghép 全 (toàn bộ) + 身 (thân thể, người) chỉ toàn thân/cả cơ thể.",
+    "các từ vựng liên quan": [
+      "全 (quán - toàn bộ)",
+      "身体 (shēntǐ - cơ thể, sức khỏe)",
+      "全家 (quánjiā - cả nhà)",
+      "都 (dōu - đều, tất cả)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "全班",
+    "pynin": "quánbān",
+    "nghĩa": "toàn ban - cả lớp",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "王 (vương - vua / ngọc)",
+      "一 (nhất - một)",
+      "丨 (cổn - nét sổ)",
+      "土 (thổ - đất)",
+      "班 (ban - lớp học, ca làm việc)"
+    ],
+    "gợi ý cách nhớ": "Ghép 全 (toàn bộ, cả) + 班 (lớp) chỉ cả lớp học.",
+    "các từ vựng liên quan": [
+      "全 (quán - toàn bộ)",
+      "同学 (tóngxué - bạn học)",
+      "老师 (lǎoshī - thầy/cô giáo)",
+      "全家 (quánjiā - cả nhà)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "全家",
+    "pynin": "quánjiā",
+    "nghĩa": "toàn gia - cả nhà, cả gia đình",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "王 (vương - vua / ngọc)",
+      "一 (nhất - một)",
+      "丨 (cổn - nét sổ)",
+      "土 (thổ - đất)",
+      "宀 (miên - mái nhà)",
+      "豕 (thỉ - con lợn)"
+    ],
+    "gợi ý cách nhớ": "Ghép 全 (toàn bộ, cả) + 家 (nhà, gia đình) chỉ cả gia đình.",
+    "các từ vựng liên quan": [
+      "全 (quán - toàn bộ)",
+      "家 (jiā - nhà, gia đình)",
+      "家人 (jiārén - người nhà)",
+      "全身 (quánshēn - toàn thân)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "全国",
+    "pynin": "quánguó",
+    "nghĩa": "toàn quốc - toàn quốc, cả nước",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "王 (vương - vua / ngọc)",
+      "一 (nhất - một)",
+      "丨 (cổn - nét sổ)",
+      "土 (thổ - đất)",
+      "囗 (vi - vây quanh)",
+      "玉 (ngọc - ngọc)"
+    ],
+    "gợi ý cách nhớ": "Ghép 全 (toàn bộ, cả) + 国 (nước, quốc gia) chỉ phạm vi cả nước.",
+    "các từ vựng liên quan": [
+      "全 (quán - toàn bộ)",
+      "国家 (guójiā - quốc gia, đất nước)",
+      "中国 (Zhōngguó - Trung Quốc)",
+      "全民 (quánmín - toàn dân)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "全民",
+    "pynin": "quánmín",
+    "nghĩa": "toàn dân - toàn dân, mọi người dân",
+    "bộ thủ": [
+      "人 (nhân - người)",
+      "王 (vương - vua / ngọc)",
+      "一 (nhất - một)",
+      "丨 (cổn - nét sổ)",
+      "土 (thổ - đất)",
+      "民 (dân - dân, nhân dân)"
+    ],
+    "gợi ý cách nhớ": "Ghép 全 (toàn bộ) + 民 (dân, nhân dân) chỉ toàn thể người dân.",
+    "các từ vựng liên quan": [
+      "全 (quán - toàn bộ)",
+      "人 (rén - người)",
+      "全国 (quánguó - toàn quốc)",
+      "大家 (dàjiā - mọi người)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "做",
+    "pynin": "zuò",
+    "nghĩa": "tố - làm, làm việc, chế tạo, đảm nhận",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "古 (cổ - cổ xưa)",
+      "攵 (phộc - đánh khẽ, tác động)"
+    ],
+    "gợi ý cách nhớ": "Khi làm việc (做), người (亻) từ xa xưa (古) thường tác động/khéo léo làm (攵) nên.",
+    "các từ vựng liên quan": [
+      "工作 (gōngzuò - công việc, làm việc)",
+      "做饭 (zuò fàn - nấu cơm)",
+      "什么 (shénme - cái gì)",
+      "想 (xiǎng - muốn)"
+    ],
+    "ngữ pháp": "做 + Tân ngữ (làm [việc gì / món gì])",
+    "mô tả ngữ pháp": "做 là động từ hành động phổ biến, kết hợp với danh từ tân ngữ để chỉ việc thực hiện hoặc tạo ra cái gì đó (如 做饭 = nấu cơm, 做什么 = làm gì).",
+    "cách nhớ ngữ pháp": "Hành động làm/chế tạo cái gì -> 做 + [Tân ngữ]."
+  },
+  {
+    "hán tự": "菜",
+    "pynin": "cài",
+    "nghĩa": "thái - món ăn, đồ ăn, rau xanh",
+    "bộ thủ": [
+      "艹 (thảo - cỏ, thực vật)",
+      "爪 / 爫 (trảo - móng vuốt / bàn tay)",
+      "木 (mộc - cây, gỗ)"
+    ],
+    "gợi ý cách nhớ": "Có cỏ/rau thực vật (艹) và cây (木) hái bằng tay (爫) -> rau xanh, món ăn/đồ ăn (菜).",
+    "các từ vựng liên quan": [
+      "做饭 (zuò fàn - nấu cơm)",
+      "吃 (chī - ăn)",
+      "米饭 (mǐfàn - cơm trắng)",
+      "买 (mǎi - mua)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "护士",
+    "pynin": "hùshi",
+    "nghĩa": "hộ sĩ - y tá",
+    "bộ thủ": [
+      "讠 (ngôn - lời nói)",
+      "艹 (thảo - cỏ)",
+      "亻 (nhân đứng - người)",
+      "十 (thập - mười)",
+      "一 (nhất - một)"
+    ],
+    "gợi ý cách nhớ": "Ghép 护 (bảo vệ, chăm sóc) + 士 (người làm nghề/chuyên môn) chỉ người chăm sóc, hỗ trợ bệnh nhân là y tá.",
+    "các từ vựng liên quan": [
+      "医生 (yīshēng - bác sĩ)",
+      "医院 (yīyuàn - bệnh viện)",
+      "工作 (gōngzuò - công việc)",
+      "生病 (shēngbìng - bị ốm)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "学校",
+    "pynin": "xuéxiào",
+    "nghĩa": "học hiệu - trường học",
+    "bộ thủ": [
+      "小 (tiểu - nhỏ)",
+      "冖 (mịch - trùm khăn)",
+      "子 (tử - con trai)",
+      "木 (mộc - cây, gỗ)",
+      "交 (giao - giao nhau, qua lại)"
+    ],
+    "gợi ý cách nhớ": "Ghép 学 (học, học tập) + 校 (trường học) chỉ nơi diễn ra việc học tập.",
+    "các từ vựng liên quan": [
+      "学习 (xuéxí - học tập)",
+      "学生 (xuésheng - học sinh, sinh viên)",
+      "老师 (lǎoshī - thầy/cô giáo)",
+      "去 (qù - đi)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "公司",
+    "pynin": "gōngsī",
+    "nghĩa": "công ty - công ty",
+    "bộ thủ": [
+      "八 (bát - tám)",
+      "厶 (tư - riêng tư)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)",
+      "一 (nhất - một)"
+    ],
+    "gợi ý cách nhớ": "Ghép 公 (công, chung) + 司 (điều hành, phụ trách) chỉ tổ chức kinh doanh, công ty.",
+    "các từ vựng liên quan": [
+      "工作 (gōngzuò - công việc, làm việc)",
+      "上班 (shàngbān - đi làm)",
+      "去 (qù - đi)",
+      "经理 (jīnglǐ - giám đốc, quản lý)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "司机",
+    "pynin": "sījī",
+    "nghĩa": "tư cơ - tài xế, người lái xe",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "冂 (quynh - biên giới)",
+      "八 (bát - tám)",
+      "木 (mộc - cây, gỗ)",
+      "乚 (ất - nét móc)"
+    ],
+    "gợi ý cách nhớ": "Ghép 司 (điều khiển, phụ trách) + 机 (máy móc, xe cộ) chỉ người điều khiển xe/máy móc là tài xế.",
+    "các từ vựng liên quan": [
+      "开车 (kāi chē - lái xe)",
+      "出租车 (chūzūchē - xe taxi)",
+      "汽车 (qìchē - xe hơi, ô tô)",
+      "工作 (gōngzuò - công việc)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "药店",
+    "pynin": "yàodiàn",
+    "nghĩa": "dược điếm - nhà thuốc, hiệu thuốc",
+    "bộ thủ": [
+      "艹 (thảo - cỏ)",
+      "纟 (mịch - sợi tơ nhỏ)",
+      "勺 (chước - muỗng, múc)",
+      "广 (nghiễm - mái nhà)",
+      "占 (chiếm - chiếm giữ)"
+    ],
+    "gợi ý cách nhớ": "Cửa hàng/tiệm (店) bán thuốc chữa bệnh (药) chính là nhà thuốc/hiệu thuốc.",
+    "các từ vựng liên quan": [
+      "药 (yào - thuốc)",
+      "吃药 (chī yào - uống thuốc)",
+      "买 (mǎi - mua)",
+      "商店 (shāngdiàn - cửa hàng)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "商店",
+    "pynin": "shāngdiàn",
+    "nghĩa": "thương điếm - cửa hàng, tiệm buôn bán",
+    "bộ thủ": [
+      "立 (lập - đứng, thành lập)",
+      "冂 (quynh - biên giới)",
+      "八 (bát - tám)",
+      "口 (khẩu - miệng)",
+      "广 (nghiễm - mái nhà)",
+      "占 (chiếm - chiếm giữ)"
+    ],
+    "gợi ý cách nhớ": "Ghép 商 (thương nghiệp, buôn bán) + 店 (cửa hàng, tiệm) chỉ cửa hàng buôn bán.",
+    "các từ vựng liên quan": [
+      "买 (mǎi - mua)",
+      "卖 (mài - bán)",
+      "东西 (dōngxi - đồ đạc)",
+      "去 (qù - đi)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "商",
+    "pynin": "shāng",
+    "nghĩa": "thương - thương nghiệp, thương nhân, bàn bạc/thương lượng",
+    "bộ thủ": [
+      "立 (lập - đứng, thành lập)",
+      "冂 (quynh - biên giới)",
+      "八 (bát - tám)",
+      "口 (khẩu - miệng)"
+    ],
+    "gợi ý cách nhớ": "Thương nhân (商) hay đứng (立) ở vùng biên giới (冂), tán chuyện (口) về tám (八) phương.",
+    "các từ vựng liên quan": [
+      "商店 (shāngdiàn - cửa hàng)",
+      "买 (mǎi - mua)",
+      "工作 (gōngzuò - công việc)",
+      "公司 (gōngsī - công ty)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "老板",
+    "pynin": "lǎobǎn",
+    "nghĩa": "lão bản - ông chủ, chủ tiệm, sếp",
+    "bộ thủ": [
+      "耂 / 老 (lão - già)",
+      "匕 (chủy - thìa)",
+      "木 (mộc - cây, gỗ)",
+      "丿 (phiệt - nét phẩy)"
+    ],
+    "gợi ý cách nhớ": "Ghép 老 (lớn tuổi/bậc) + 板 (tấm ván/bảng hiệu) chỉ người đứng đầu, ông chủ cửa hàng hoặc công ty.",
+    "các từ vựng liên quan": [
+      "老板娘 (lǎobǎnniáng - bà chủ)",
+      "商店 (shāngdiàn - cửa hàng)",
+      "公司 (gōngsī - công ty)",
+      "工作 (gōngzuò - công việc)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "老板娘",
+    "pynin": "lǎobǎnniáng",
+    "nghĩa": "lão bản nương - bà chủ",
+    "bộ thủ": [
+      "耂 / 老 (lão - già)",
+      "匕 (chủy - thìa)",
+      "木 (mộc - cây, gỗ)",
+      "丿 (phiệt - nét phẩy)",
+      "女 (nữ - phụ nữ)",
+      "良 (lương - tốt lành, hiền lành)"
+    ],
+    "gợi ý cách nhớ": "Ghép 老板 (ông chủ) + 娘 (mẹ/nương, phụ nữ) chỉ người vợ của ông chủ hoặc nữ chủ cửa hàng/quán ăn.",
+    "các từ vựng liên quan": [
+      "老板 (lǎobǎn - ông chủ)",
+      "商店 (shāngdiàn - cửa hàng)",
+      "老婆 (lǎopó - vợ)",
+      "服务员 (fúwùyuán - nhân viên phục vụ)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "服务员",
+    "pynin": "fúwùyuán",
+    "nghĩa": "phục vụ viên - nhân viên phục vụ",
+    "bộ thủ": [
+      "月 (nguyệt - trăng / thịt)",
+      "卩 (tiết - đốt tre)",
+      "又 (hựu - lại)",
+      "务 (vụ - nhiệm vụ, công việc)",
+      "囗 (vi - vây quanh)",
+      "儿 (nhi - trẻ con)"
+    ],
+    "gợi ý cách nhớ": "Ghép 服务 (phục vụ) + 员 (nhân viên) chỉ người làm công việc phục vụ ở nhà hàng, khách sạn, cửa hàng.",
+    "các từ vựng liên quan": [
+      "工作 (gōngzuò - công việc)",
+      "商店 (shāngdiàn - cửa hàng)",
+      "老板 (lǎobǎn - ông chủ)",
+      "职员 (zhíyuán - nhân viên, viên chức)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "都不是",
+    "pynin": "dōu bú shì",
+    "nghĩa": "đều không phải (phủ định toàn bộ - tất cả đều không phải)",
+    "bộ thủ": [
+      "者 (giả - người, kẻ)",
+      "阝 / 卩 (ấp - vùng đất/thành phố)",
+      "一 (nhất - một)",
+      "丿 (phiệt - nét phẩy)",
+      "日 (nhật - mặt trời)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Phó từ 都 (đều, tất cả) đứng trước 不 (không) phủ định toàn bộ vế sau -> tất cả đều không phải (不 biến điệu thành bú trước thanh 4 是).",
+    "các từ vựng liên quan": [
+      "都 (dōu - đều, tất cả)",
+      "不 (bù - không)",
+      "是 (shì - là, phải)",
+      "不都是 (bù dōu shì - không phải tất cả đều là)"
+    ],
+    "ngữ pháp": "都 + 不 + 是 + Tân ngữ/Tính từ (phủ định toàn bộ: tất cả đều không phải)",
+    "mô tả ngữ pháp": "Khi 都 đứng trước 不, câu mang nghĩa phủ định toàn bộ (tất cả mọi đối tượng đều không như vậy); 不 trước thanh 4 是 biến điệu đọc thành bú.",
+    "cách nhớ ngữ pháp": "都 + 不 + 是 = tất cả đều không phải (phủ định 100%)."
+  },
+  {
+    "hán tự": "不都是",
+    "pynin": "bù dōu shì",
+    "nghĩa": "không phải tất cả đều là (phủ định một phần)",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "丿 (phiệt - nét phẩy)",
+      "者 (giả - người, kẻ)",
+      "阝 / 卩 (ấp - vùng đất/thành phố)",
+      "日 (nhật - mặt trời)",
+      "丨 (cổn - nét sổ)"
+    ],
+    "gợi ý cách nhớ": "Phó từ 不 (không) đứng trước 都 (đều) tạo thành phủ định một phần ('không hẳn tất cả đều là', có cái là, có cái không).",
+    "các từ vựng liên quan": [
+      "不 (bù - không)",
+      "都 (dōu - đều, tất cả)",
+      "是 (shì - là, phải)",
+      "都不是 (dōu bú shì - đều không phải)"
+    ],
+    "ngữ pháp": "不 + 都 + 是 + Tân ngữ/Tính từ (phủ định một phần: không phải tất cả đều là)",
+    "mô tả ngữ pháp": "Khi 不 đứng trước 都, phép phủ định chỉ áp dụng cho tính 'toàn bộ' (phủ định một phần), thừa nhận vẫn có trường hợp đúng/thuộc nhóm đó.",
+    "cách nhớ ngữ pháp": "不 + 都 + 是 = không hẳn tất cả đều là (phủ định 1 phần)."
+  },
+  {
+    "hán tự": "职员",
+    "pynin": "zhíyuán",
+    "nghĩa": "chức viên - nhân viên, viên chức (nhân viên công ty, cơ quan)",
+    "bộ thủ": [
+      "耳 (nhĩ - tai)",
+      "只 (chỉ - chỉ, chiếc)",
+      "囗 (vi - vây quanh)",
+      "儿 (nhi - trẻ con)"
+    ],
+    "gợi ý cách nhớ": "Ghép 职 (chức vụ, chức trách) + 员 (nhân viên) chỉ nhân viên làm việc trong công ty hoặc cơ quan.",
+    "các từ vựng liên quan": [
+      "公司 (gōngsī - công ty)",
+      "工作 (gōngzuò - công việc)",
+      "服务员 (fúwùyuán - nhân viên phục vụ)",
+      "都 (dōu - đều, tất cả)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "职",
+    "pynin": "zhí",
+    "nghĩa": "chức - chức, chức vụ, chức quyền, nhiệm vụ",
+    "bộ thủ": [
+      "耳 (nhĩ - tai)",
+      "只 (chỉ - chỉ, chiếc)"
+    ],
+    "gợi ý cách nhớ": "Ghép 耳 (tai, lắng nghe/tiếp nhận mệnh lệnh) + 只 (chỉ, phần việc đảm nhiệm) chỉ chức trách, chức vụ.",
+    "các từ vựng liên quan": [
+      "职员 (zhíyuán - nhân viên, viên chức)",
+      "工作 (gōngzuò - công việc)",
+      "公司 (gōngsī - công ty)",
+      "员 (yuán - nhân viên)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "员",
+    "pynin": "yuán",
+    "nghĩa": "viên - nhân viên, thành viên",
+    "bộ thủ": [
+      "囗 (vi - vây quanh)",
+      "儿 (nhi - trẻ con)"
+    ],
+    "gợi ý cách nhớ": "Người/thành viên (儿) nằm trong khuôn khổ, tập thể/tổ chức (囗) -> nhân viên, thành viên (员).",
+    "các từ vựng liên quan": [
+      "职员 (zhíyuán - nhân viên, viên chức)",
+      "服务员 (fúwùyuán - nhân viên phục vụ)",
+      "公司 (gōngsī - công ty)",
+      "工作 (gōngzuò - công việc)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "我们公司的职员都……",
+    "pynin": "wǒmen gōngsī de zhíyuán dōu...",
+    "nghĩa": "Nhân viên công ty chúng tôi đều...",
+    "bộ thủ": [
+      "亻 (nhân đứng - người)",
+      "戈 (qua - binh khí dài)",
+      "丶 (chủ - chấm)",
+      "门 (môn - cửa)",
+      "八 (bát - tám)",
+      "厶 (tư - riêng tư)",
+      "乛 / 𠃋 (ất - nét ngang gập móc)",
+      "一 (nhất - một)",
+      "白 (bạch - trắng)",
+      "勺 (chước - bao bọc)",
+      "耳 (nhĩ - tai)",
+      "只 (chỉ - chỉ, chiếc)",
+      "囗 (vi - vây quanh)",
+      "儿 (nhi - trẻ con)",
+      "者 (giả - người, kẻ)",
+      "阝 / 卩 (ấp - vùng đất/thành phố)"
+    ],
+    "gợi ý cách nhớ": "Cụm định ngữ sở hữu 我们公司的 (của công ty chúng tôi) + danh từ trung tâm 职员 (nhân viên) + phó từ bao quát 都 (đều) đứng trước vị ngữ.",
+    "các từ vựng liên quan": [
+      "公司 (gōngsī - công ty)",
+      "职员 (zhíyuán - nhân viên, viên chức)",
+      "都 (dōu - đều, tất cả)",
+      "工作 (gōngzuò - công việc)"
+    ],
+    "ngữ pháp": "Chủ ngữ + 的 + Danh từ + 都 + Vị ngữ",
+    "mô tả ngữ pháp": "Cụm sở hữu 我们公司的 đứng trước 职员 làm chủ ngữ; phó từ 都 đặt ngay sau chủ ngữ (trước vị ngữ) để chỉ toàn bộ nhân viên trong danh sách đều có đặc điểm hoặc thực hiện hành động phía sau.",
+    "cách nhớ ngữ pháp": "[Tập thể/Chủ ngữ] + 都 + [Vị ngữ] = tất cả [chủ ngữ] đều [thế nào/làm gì]."
+  },
+  {
+    "hán tự": "多",
+    "pynin": "duō",
+    "nghĩa": "đa - hơn, ngoài, dư (dùng sau số từ/lượng từ để biểu thị số lượng ước chừng 'hơn ...')",
+    "bộ thủ": [
+      "夕 (tịch - chiều tối)"
+    ],
+    "gợi ý cách nhớ": "Khi đứng sau số/lượng từ chỉ số lượng ước chừng (như 二十多块 = hơn 20 tệ), 多 mang nghĩa 'hơn / ngoài / dư' (vượt qua mốc số đó nhưng chưa tới mốc chẵn tiếp theo).",
+    "các từ vựng liên quan": [
+      "块 (kuài - tệ, đồng, miếng)",
+      "个 (gè - cái, người [lượng từ])",
+      "岁 (suì - tuổi)",
+      "天 (tiān - ngày)"
+    ],
+    "ngữ pháp": "Số lượng chẵn (>10) + 多 + Lượng từ + Danh từ; hoặc Số lượng + Lượng từ lẻ + 多 + Danh từ",
+    "mô tả ngữ pháp": "Với số tròn chục lớn hơn 10 (如 20, 90), đặt 多 sau số lượng và trước lượng từ (二十多块钱). Với số lẻ hoặc số có lượng từ đi kèm như 天, 月, 年, 岁 (trường hợp không có lượng từ riêng đứng sau), đặt 多 sau lượng từ/đơn vị (十多天, 十多个月, 十多年, 50多岁).",
+    "cách nhớ ngữ pháp": "Số tròn >10 đặt 多 trước lượng từ (二十多块); số 10 + 天/月/年 đặt 多 sau 10 (十多天, 十多个月, 十多年)."
+  },
+  {
+    "hán tự": "二十多块钱",
+    "pynin": "èrshí duō kuài qián",
+    "nghĩa": "hơn 20 tệ (khoảng từ hơn 20 đến dưới 30 tệ)",
+    "bộ thủ": [
+      "二 (nhị - hai)",
+      "十 (thập - mười)",
+      "夕 (tịch - chiều tối)",
+      "土 (thổ - đất)",
+      "丶 (chủ - chấm)",
+      "钅 (kim - kim loại)",
+      "丿 (phiệt - phẩy)",
+      "一 (nhất - một)",
+      "贝 (bối - tiền tài)"
+    ],
+    "gợi ý cách nhớ": "Số tròn 20 (二十) + 多 (hơn) + lượng từ 块 (tệ/đồng) + 钱 (tiền) chỉ số tiền hơn 20 tệ (20 < X < 30).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "钱 (qián - tiền)",
+      "块 (kuài - tệ, đồng)",
+      "多少钱 (duōshao qián - bao nhiêu tiền)"
+    ],
+    "ngữ pháp": "Số tròn chục (>10) + 多 + 块(钱)",
+    "mô tả ngữ pháp": "多 đứng sau 二十 và trước lượng từ 块 để biểu thị mức giá/số tiền hơn 20 tệ và chưa đạt 30 tệ.",
+    "cách nhớ ngữ pháp": "Hơn 20 tệ -> 二十多块(钱) (nằm trong khoảng 20–30)."
+  },
+  {
+    "hán tự": "九十多个人",
+    "pynin": "jiǔshí duō gè rén",
+    "nghĩa": "hơn 90 người (khoảng từ hơn 90 đến dưới 100 người)",
+    "bộ thủ": [
+      "丿 (phiệt - phẩy)",
+      "乙 (ất - nét gập)",
+      "十 (thập - mười)",
+      "夕 (tịch - chiều tối)",
+      "人 (nhân - người)",
+      "丨 (cổn - sổ)"
+    ],
+    "gợi ý cách nhớ": "Số tròn 90 (九十) + 多 (hơn) + lượng từ 个 + 人 (người) chỉ số lượng hơn 90 người (90 < X < 100).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "个 (gè - lượng từ chung)",
+      "人 (rén - người)",
+      "多少 (duōshao - bao nhiêu)"
+    ],
+    "ngữ pháp": "Số tròn chục (>10) + 多 + 个 + Danh từ",
+    "mô tả ngữ pháp": "多 đứng giữa số chẵn 九十 và lượng từ 个 để chỉ số lượng người vượt quá 90 nhưng dưới 100.",
+    "cách nhớ ngữ pháp": "Hơn 90 người -> 九十多个人 (nằm trong khoảng 90–100)."
+  },
+  {
+    "hán tự": "五十多岁",
+    "pynin": "wǔshí duō suì",
+    "nghĩa": "hơn 50 tuổi (khoảng từ hơn 50 đến dưới 60 tuổi)",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "丨 (cổn - sổ)",
+      "十 (thập - mười)",
+      "夕 (tịch - chiều tối)",
+      "山 (sơn - núi)",
+      "丿 (phiệt - phẩy)",
+      "夕 (tịch - chiều tối)"
+    ],
+    "gợi ý cách nhớ": "Số tròn 50 (五十) + 多 (hơn) + 岁 (tuổi) chỉ độ tuổi hơn 50 tuổi (50 < X < 60).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "岁 (suì - tuổi)",
+      "多大 (duō dà - bao nhiêu tuổi)",
+      "年 (nián - năm)"
+    ],
+    "ngữ pháp": "Số tròn chục + 多 + 岁",
+    "mô tả ngữ pháp": "Khi đếm tuổi theo mốc tròn chục, 多 đặt ngay sau số tuổi tròn và trước 岁 để diễn tả 'hơn ... tuổi'.",
+    "cách nhớ ngữ pháp": "Hơn 50 tuổi -> 五十多岁 (nằm trong khoảng 50–60)."
+  },
+  {
+    "hán tự": "十多天",
+    "pynin": "shí duō tiān",
+    "nghĩa": "hơn 10 ngày (khoảng từ hơn 10 đến dưới 20 ngày)",
+    "bộ thủ": [
+      "十 (thập - mười)",
+      "夕 (tịch - chiều tối)",
+      "一 (nhất - một)",
+      "大 (đại - to, lớn)"
+    ],
+    "gợi ý cách nhớ": "Với mốc 10 ngày (十天), đặt 多 sau 十 và trước 天 để chỉ khoảng thời gian hơn 10 ngày (10 < X < 20).",
+    "các từ vựng liên quan": [
+      "天 (tiān - ngày)",
+      "多 (duō - hơn, nhiều)",
+      "今天 (jīntiān - hôm nay)",
+      "时间 (shíjiān - thời gian)"
+    ],
+    "ngữ pháp": "十 + 多 + 天",
+    "mô tả ngữ pháp": "多 đứng sau 十 và trước danh từ chỉ đơn vị thời gian 天 để biểu thị số ngày ước chừng hơn 10 ngày (dưới 20 ngày).",
+    "cách nhớ ngữ pháp": "Hơn 10 ngày -> 十多天 (10 < X < 20)."
+  },
+  {
+    "hán tự": "十多个月",
+    "pynin": "shí duō gè yuè",
+    "nghĩa": "hơn 10 tháng (khoảng từ hơn 10 đến dưới 20 tháng)",
+    "bộ thủ": [
+      "十 (thập - mười)",
+      "夕 (tịch - chiều tối)",
+      "人 (nhân - người)",
+      "丨 (cổn - sổ)",
+      "月 (nguyệt - mặt trăng, tháng)"
+    ],
+    "gợi ý cách nhớ": "Với mốc 10 tháng (十个月), đặt 多 sau 十 và trước 个月 để chỉ khoảng hơn 10 tháng (10 < X < 20).",
+    "các từ vựng liên quan": [
+      "月 (yuè - tháng)",
+      "多 (duō - hơn, nhiều)",
+      "个 (gè - lượng từ chung)",
+      "年 (nián - năm)"
+    ],
+    "ngữ pháp": "十 + 多 + 个 + 月",
+    "mô tả ngữ pháp": "多 đứng ngay sau 十 và trước cụm lượng - danh 个月 để chỉ số tháng lớn hơn 10 và nhỏ hơn 20.",
+    "cách nhớ ngữ pháp": "Hơn 10 tháng -> 十多个月 (10 < X < 20)."
+  },
+  {
+    "hán tự": "十多年",
+    "pynin": "shí duō nián",
+    "nghĩa": "hơn 10 năm (khoảng từ hơn 10 đến dưới 20 năm)",
+    "bộ thủ": [
+      "十 (thập - mười)",
+      "夕 (tịch - chiều tối)",
+      "丿 (phiệt - phẩy)",
+      "一 (nhất - một)",
+      "干 (can - can thiệp / thân)"
+    ],
+    "gợi ý cách nhớ": "Với mốc 10 năm (十年), đặt 多 sau 十 và trước 年 để chỉ khoảng thời gian hơn 10 năm (10 < X < 20).",
+    "các từ vựng liên quan": [
+      "年 (nián - năm)",
+      "多 (duō - hơn, nhiều)",
+      "今年 (jīnnián - năm nay)",
+      "时间 (shíjiān - thời gian)"
+    ],
+    "ngữ pháp": "十 + 多 + 年",
+    "mô tả ngữ pháp": "多 đặt giữa 十 và 年 để diễn tả khoảng thời gian ước chừng hơn 10 năm (nhỏ hơn 20 năm).",
+    "cách nhớ ngữ pháp": "Hơn 10 năm -> 十多年 (10 < X < 20)."
+  },
+  {
+    "hán tự": "五个星期",
+    "pynin": "wǔ gè xīngqī",
+    "nghĩa": "5 tuần",
+    "bộ thủ": [
+      "五 (ngũ - năm)",
+      "一 (nhất - một)",
+      "丨 (cổn - sổ)",
+      "人 (nhân - người)",
+      "日 (nhật - mặt trời)",
+      "生 (sinh - sinh ra)"
+    ],
+    "gợi ý cách nhớ": "Số 5 (五) + lượng từ chung 个 + danh từ 星期 (tuần) chỉ khoảng 5 tuần.",
+    "các từ vựng liên quan": [
+      "星期 (xīngqī - tuần, thứ)",
+      "个 (gè - lượng từ chung)",
+      "天 (tiān - ngày)",
+      "月 (yuè - tháng)"
+    ],
+    "ngữ pháp": "Số từ + 个 + 星期",
+    "mô tả ngữ pháp": "星期 dùng với lượng từ 个 khi đếm số tuần (如 五个星期 = 5 tuần).",
+    "cách nhớ ngữ pháp": "Đếm tuần -> [Số] + 个 + 星期."
+  },
+  {
+    "hán tự": "八个月",
+    "pynin": "bā gè yuè",
+    "nghĩa": "8 tháng",
+    "bộ thủ": [
+      "八 (bát - tám)",
+      "人 (nhân - người)",
+      "丨 (cổn - sổ)",
+      "月 (nguyệt - mặt trăng, tháng)"
+    ],
+    "gợi ý cách nhớ": "Số 8 (八) + lượng từ 个 + 月 (tháng) chỉ khoảng thời gian 8 tháng.",
+    "các từ vựng liên quan": [
+      "月 (yuè - tháng)",
+      "个 (gè - lượng từ chung)",
+      "年 (nián - năm)",
+      "天 (tiān - ngày)"
+    ],
+    "ngữ pháp": "Số từ + 个 + 月",
+    "mô tả ngữ pháp": "Khi đếm số tháng (thời lượng), đặt số từ + 个 + 月 (如 八个月 = 8 tháng).",
+    "cách nhớ ngữ pháp": "Đếm khoảng tháng -> [Số] + 个 + 月."
+  },
+  {
+    "hán tự": "一块钱",
+    "pynin": "yí kuài qián",
+    "nghĩa": "1 tệ, 1 đồng tiền",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "土 (thổ - đất)",
+      "丶 (chủ - chấm)",
+      "钅 (kim - kim loại)",
+      "丿 (phiệt - phẩy)",
+      "贝 (bối - tiền tài)"
+    ],
+    "gợi ý cách nhớ": "Số 1 (一, biến điệu thành yí trước thanh 4 块) + 块 (tệ/đồng) + 钱 (tiền) chỉ 1 tệ.",
+    "các từ vựng liên quan": [
+      "块 (kuài - tệ, đồng)",
+      "钱 (qián - tiền)",
+      "一 (yī - một)",
+      "多少钱 (duōshao qián - bao nhiêu tiền)"
+    ],
+    "ngữ pháp": "Số từ + 块(钱) (biến điệu 一 thành yí trước thanh 4)",
+    "mô tả ngữ pháp": "块 là đơn vị tiền tệ khẩu ngữ; 一 đứng trước 块 (thanh 4) đọc biến điệu là yí.",
+    "cách nhớ ngữ pháp": "1 tệ -> 一块钱 (đọc yí kuài qián)."
+  },
+  {
+    "hán tự": "五个多星期",
+    "pynin": "wǔ gè duō xīngqī",
+    "nghĩa": "hơn 5 tuần (khoảng từ hơn 5 đến dưới 6 tuần)",
+    "bộ thủ": [
+      "五 (ngũ - năm)",
+      "一 (nhất - một)",
+      "丨 (cổn - sổ)",
+      "人 (nhân - người)",
+      "夕 (tịch - chiều tối)",
+      "日 (nhật - mặt trời)",
+      "生 (sinh - sinh ra)"
+    ],
+    "gợi ý cách nhớ": "Với số lẻ (<10) có lượng từ 个 đi kèm như 五个星期, đặt 多 ngay sau lượng từ 个 (5 < X < 6).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "星期 (xīngqī - tuần, thứ)",
+      "个 (gè - lượng từ chung)",
+      "天 (tiān - ngày)"
+    ],
+    "ngữ pháp": "Số lẻ (<10) + Lượng từ + 多 + Danh từ",
+    "mô tả ngữ pháp": "Khi số lượng là số lẻ nhỏ hơn 10 và có lượng từ riêng như 个 đi kèm, 多 đứng ngay sau lượng từ và trước danh từ để chỉ số lượng ước chừng lớn hơn số đó nhưng nhỏ hơn số liền kề (5 < X < 6).",
+    "cách nhớ ngữ pháp": "Số lẻ (<10) có lượng từ -> đặt 多 sau lượng từ (五个多星期 = hơn 5 tuần, dưới 6 tuần)."
+  },
+  {
+    "hán tự": "八个多月",
+    "pynin": "bā gè duō yuè",
+    "nghĩa": "hơn 8 tháng (khoảng từ hơn 8 đến dưới 9 tháng)",
+    "bộ thủ": [
+      "八 (bát - tám)",
+      "人 (nhân - người)",
+      "丨 (cổn - sổ)",
+      "夕 (tịch - chiều tối)",
+      "月 (nguyệt - mặt trăng, tháng)"
+    ],
+    "gợi ý cách nhớ": "Với số lẻ 8个月, đặt 多 sau lượng từ 个 để chỉ khoảng thời gian hơn 8 tháng và dưới 9 tháng (8 < X < 9).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "月 (yuè - tháng)",
+      "个 (gè - lượng từ chung)",
+      "年 (nián - năm)"
+    ],
+    "ngữ pháp": "Số lẻ (<10) + Lượng từ + 多 + Danh từ",
+    "mô tả ngữ pháp": "多 đứng sau lượng từ 个 và trước 月 để biểu thị khoảng thời gian ước chừng nằm giữa 8 và 9 tháng (8 < X < 9).",
+    "cách nhớ ngữ pháp": "Hơn 8 tháng (dưới 9 tháng) -> 八个多月."
+  },
+  {
+    "hán tự": "一块多钱",
+    "pynin": "yí kuài duō qián",
+    "nghĩa": "hơn 1 tệ (khoảng từ hơn 1 đến dưới 2 tệ)",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "土 (thổ - đất)",
+      "丶 (chủ - chấm)",
+      "夕 (tịch - chiều tối)",
+      "钅 (kim - kim loại)",
+      "丿 (phiệt - phẩy)",
+      "贝 (bối - tiền tài)"
+    ],
+    "gợi ý cách nhớ": "Với số lẻ 1块(钱), đặt 多 sau lượng từ/đơn vị 块 để chỉ số tiền hơn 1 tệ và dưới 2 tệ (1 < X < 2).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "块 (kuài - tệ, đồng)",
+      "钱 (qián - tiền)",
+      "多少钱 (duōshao qián - bao nhiêu tiền)"
+    ],
+    "ngữ pháp": "Số lẻ (<10) + 块 + 多 + (钱)",
+    "mô tả ngữ pháp": "多 đứng sau 块 và trước 钱 để biểu thị số tiền ước chừng lớn hơn 1 tệ nhưng chưa tới 2 tệ (1 < X < 2).",
+    "cách nhớ ngữ pháp": "Hơn 1 tệ (dưới 2 tệ) -> 一块多(钱)."
+  },
+  {
+    "hán tự": "十块",
+    "pynin": "shí kuài",
+    "nghĩa": "10 tệ, 10 đồng",
+    "bộ thủ": [
+      "十 (thập - mười)",
+      "土 (thổ - đất)",
+      "丶 (chủ - chấm)"
+    ],
+    "gợi ý cách nhớ": "Số 10 (十) + đơn vị tiền tệ 块 chỉ 10 tệ.",
+    "các từ vựng liên quan": [
+      "块 (kuài - tệ, đồng)",
+      "钱 (qián - tiền)",
+      "十 (shí - mười)",
+      "多少钱 (duōshao qián - bao nhiêu tiền)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "十块多",
+    "pynin": "shí kuài duō",
+    "nghĩa": "hơn 10 tệ (khoảng từ hơn 10 đến dưới 11 tệ)",
+    "bộ thủ": [
+      "十 (thập - mười)",
+      "土 (thổ - đất)",
+      "丶 (chủ - chấm)",
+      "夕 (tịch - chiều tối)"
+    ],
+    "gợi ý cách nhớ": "Với mốc lẻ/đơn vị 10块, đặt 多 sau 块 để chỉ khoảng hơn 10 tệ và dưới 11 tệ (10 < X < 11).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "块 (kuài - tệ, đồng)",
+      "钱 (qián - tiền)",
+      "十 (shí - mười)"
+    ],
+    "ngữ pháp": "Số lẻ/đơn vị (=10) + Lượng từ + 多",
+    "mô tả ngữ pháp": "Khi số lượng là 10 kèm đơn vị/lượng từ lẻ như 块, 个月, 年, đặt 多 ở cuối sau lượng từ/đơn vị để chỉ mức xấp xỉ lớn hơn 10 và nhỏ hơn 11 (10 < X < 11).",
+    "cách nhớ ngữ pháp": "Mốc 10 + lượng từ/đơn vị lẻ + 多 = hơn 10 một chút (dưới 11)."
+  },
+  {
+    "hán tự": "十个月",
+    "pynin": "shí gè yuè",
+    "nghĩa": "10 tháng",
+    "bộ thủ": [
+      "十 (thập - mười)",
+      "人 (nhân - người)",
+      "丨 (cổn - sổ)",
+      "月 (nguyệt - mặt trăng, tháng)"
+    ],
+    "gợi ý cách nhớ": "Số 10 (十) + lượng từ 个 + 月 (tháng) chỉ khoảng thời gian 10 tháng.",
+    "các từ vựng liên quan": [
+      "月 (yuè - tháng)",
+      "个 (gè - lượng từ chung)",
+      "十 (shí - mười)",
+      "年 (nián - năm)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "十个多月",
+    "pynin": "shí gè duō yuè",
+    "nghĩa": "hơn 10 tháng (khoảng từ hơn 10 đến dưới 11 tháng)",
+    "bộ thủ": [
+      "十 (thập - mười)",
+      "人 (nhân - người)",
+      "丨 (cổn - sổ)",
+      "夕 (tịch - chiều tối)",
+      "月 (nguyệt - mặt trăng, tháng)"
+    ],
+    "gợi ý cách nhớ": "Với mốc 10个月, đặt 多 sau lượng từ 个 để chỉ khoảng hơn 10 tháng và dưới 11 tháng (10 < X < 11).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "月 (yuè - tháng)",
+      "个 (gè - lượng từ chung)",
+      "十 (shí - mười)"
+    ],
+    "ngữ pháp": "十 + 个 + 多 + 月",
+    "mô tả ngữ pháp": "多 đứng sau lượng từ 个 và trước 月 để chỉ khoảng thời gian xấp xỉ hơn 10 tháng và nhỏ hơn 11 tháng (10 < X < 11).",
+    "cách nhớ ngữ pháp": "Hơn 10 tháng (dưới 11 tháng) -> 十个多月."
+  },
+  {
+    "hán tự": "十年",
+    "pynin": "shí nián",
+    "nghĩa": "10 năm",
+    "bộ thủ": [
+      "十 (thập - mười)",
+      "丿 (phiệt - phẩy)",
+      "一 (nhất - một)",
+      "干 (can - can thiệp / thân)"
+    ],
+    "gợi ý cách nhớ": "Số 10 (十) + 年 (năm) chỉ khoảng thời gian 10 năm.",
+    "các từ vựng liên quan": [
+      "年 (nián - năm)",
+      "十 (shí - mười)",
+      "月 (yuè - tháng)",
+      "天 (tiān - ngày)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "十年多",
+    "pynin": "shí nián duō",
+    "nghĩa": "hơn 10 năm (khoảng từ hơn 10 đến dưới 11 năm)",
+    "bộ thủ": [
+      "十 (thập - mười)",
+      "丿 (phiệt - phẩy)",
+      "一 (nhất - một)",
+      "干 (can - can thiệp / thân)",
+      "夕 (tịch - chiều tối)"
+    ],
+    "gợi ý cách nhớ": "Với mốc 十年, đặt 多 sau 年 để chỉ khoảng thời gian hơn 10 năm và dưới 11 năm (10 < X < 11).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "年 (nián - năm)",
+      "十 (shí - mười)",
+      "时间 (shíjiān - thời gian)"
+    ],
+    "ngữ pháp": "十 + 年 + 多",
+    "mô tả ngữ pháp": "多 đứng sau 年 để biểu thị khoảng thời gian ước chừng lớn hơn 10 năm nhưng chưa tới 11 năm (10 < X < 11).",
+    "cách nhớ ngữ pháp": "Hơn 10 năm (dưới 11 năm) -> 十年多."
+  },
+  {
+    "hán tự": "两百块钱",
+    "pynin": "liǎngbǎi kuài qián",
+    "nghĩa": "200 tệ, 200 đồng tiền",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "冂 (quynh - biên giới)",
+      "人 (nhân - người)",
+      "百 (bách - trăm)",
+      "白 (bạch - trắng)",
+      "土 (thổ - đất)",
+      "丶 (chủ - chấm)",
+      "钅 (kim - kim loại)",
+      "丿 (phiệt - phẩy)",
+      "贝 (bối - tiền tài)"
+    ],
+    "gợi ý cách nhớ": "Khi chỉ số 200 dùng 两百 (không dùng 二百), ghép với 块 (tệ) + 钱 (tiền).",
+    "các từ vựng liên quan": [
+      "两 (liǎng - hai)",
+      "百 (bǎi - trăm)",
+      "块 (kuài - tệ, đồng)",
+      "钱 (qián - tiền)"
+    ],
+    "ngữ pháp": "两百 + 块(钱) (số 200 dùng 两百)",
+    "mô tả ngữ pháp": "Trước hàng trăm (百), số 2 thường dùng 两 (两百) thay vì 二 trong khẩu ngữ và cách đếm tự nhiên.",
+    "cách nhớ ngữ pháp": "200 -> 两百 (两百块钱 = 200 tệ)."
+  },
+  {
+    "hán tự": "两百多块钱",
+    "pynin": "liǎngbǎi duō kuài qián",
+    "nghĩa": "hơn 200 tệ (khoảng từ hơn 200 đến dưới 300 tệ)",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "冂 (quynh - biên giới)",
+      "人 (nhân - người)",
+      "百 (bách - trăm)",
+      "白 (bạch - trắng)",
+      "夕 (tịch - chiều tối)",
+      "土 (thổ - đất)",
+      "丶 (chủ - chấm)",
+      "钅 (kim - kim loại)",
+      "丿 (phiệt - phẩy)",
+      "贝 (bối - tiền tài)"
+    ],
+    "gợi ý cách nhớ": "Với số tròn hàng trăm 两百, đặt 多 sau 百 và trước 块 để chỉ khoảng tiền hơn 200 tệ và dưới 300 tệ (200 < X < 300).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "两 (liǎng - hai)",
+      "百 (bǎi - trăm)",
+      "块 (kuài - tệ, đồng)"
+    ],
+    "ngữ pháp": "Số tròn trăm + 多 + Lượng từ + Danh từ",
+    "mô tả ngữ pháp": "Khi số lượng tròn theo hàng trăm (如 200, 300), đặt 多 ngay sau 百 và trước lượng từ (两百多块钱) để biểu thị khoảng số lớn hơn 200 và nhỏ hơn 300 (200 < X < 300).",
+    "cách nhớ ngữ pháp": "Số tròn trăm -> đặt 多 sau 百 và trước lượng từ (两百多块钱 = hơn 200 tệ, dưới 300 tệ)."
+  },
+  {
+    "hán tự": "三百个职员",
+    "pynin": "sānbǎi gè zhíyuán",
+    "nghĩa": "300 nhân viên",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "百 (bách - trăm)",
+      "白 (bạch - trắng)",
+      "人 (nhân - người)",
+      "丨 (cổn - sổ)",
+      "耳 (nhĩ - tai)",
+      "只 (chỉ - chỉ, chiếc)",
+      "囗 (vi - vây quanh)",
+      "儿 (nhi - trẻ con)"
+    ],
+    "gợi ý cách nhớ": "Số 300 (三百) + lượng từ 个 + 职员 (nhân viên) chỉ số lượng 300 nhân viên.",
+    "các từ vựng liên quan": [
+      "百 (bǎi - trăm)",
+      "个 (gè - lượng từ chung)",
+      "职员 (zhíyuán - nhân viên, viên chức)",
+      "人 (rén - người)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "三百多个职员",
+    "pynin": "sānbǎi duō gè zhíyuán",
+    "nghĩa": "hơn 300 nhân viên (khoảng từ hơn 300 đến dưới 400 nhân viên)",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "百 (bách - trăm)",
+      "白 (bạch - trắng)",
+      "夕 (tịch - chiều tối)",
+      "人 (nhân - người)",
+      "丨 (cổn - sổ)",
+      "耳 (nhĩ - tai)",
+      "只 (chỉ - chỉ, chiếc)",
+      "囗 (vi - vây quanh)",
+      "儿 (nhi - trẻ con)"
+    ],
+    "gợi ý cách nhớ": "Với số tròn trăm 三百, đặt 多 sau 百 và trước 个 để chỉ số lượng hơn 300 nhân viên và dưới 400 nhân viên (300 < X < 400).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "百 (bǎi - trăm)",
+      "个 (gè - lượng từ chung)",
+      "职员 (zhíyuán - nhân viên, viên chức)"
+    ],
+    "ngữ pháp": "Số tròn trăm + 多 + 个 + Danh từ",
+    "mô tả ngữ pháp": "多 đặt giữa 百 và 个 để diễn tả số lượng ước chừng nằm trong khoảng từ hơn 300 đến dưới 400 (300 < X < 400).",
+    "cách nhớ ngữ pháp": "Hơn 300 nhân viên (dưới 400) -> 三百多个职员."
+  },
+  {
+    "hán tự": "一百张照片",
+    "pynin": "yìbǎi zhāng zhàopiàn",
+    "nghĩa": "100 tấm ảnh, 100 bức ảnh",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "百 (bách - trăm)",
+      "白 (bạch - trắng)",
+      "弓 (cung - cây cung)",
+      "丨 (cổn - sổ)",
+      "丶 (chủ - chấm)",
+      "日 (nhật - mặt trời)",
+      "刀 (đao - dao)",
+      "口 (khẩu - miệng)",
+      "灬 (hỏa - lửa)",
+      "片 (phiến - mảnh)"
+    ],
+    "gợi ý cách nhớ": "Số 100 (一百) + lượng từ 张 (tấm/bức) + 照片 (ảnh) chỉ 100 tấm ảnh.",
+    "các từ vựng liên quan": [
+      "百 (bǎi - trăm)",
+      "张 (zhāng - lượng từ cho ảnh/giấy)",
+      "照片 (zhàopiàn - tấm ảnh, bức ảnh)",
+      "一 (yī - một)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "一百多张照片",
+    "pynin": "yìbǎi duō zhāng zhàopiàn",
+    "nghĩa": "hơn 100 tấm ảnh (khoảng từ hơn 100 đến dưới 200 tấm ảnh)",
+    "bộ thủ": [
+      "一 (nhất - một)",
+      "百 (bách - trăm)",
+      "白 (bạch - trắng)",
+      "夕 (tịch - chiều tối)",
+      "弓 (cung - cây cung)",
+      "丨 (cổn - sổ)",
+      "丶 (chủ - chấm)",
+      "日 (nhật - mặt trời)",
+      "刀 (đao - dao)",
+      "口 (khẩu - miệng)",
+      "灬 (hỏa - lửa)",
+      "片 (phiến - mảnh)"
+    ],
+    "gợi ý cách nhớ": "Với số tròn trăm 一百, đặt 多 sau 百 và trước 张 để chỉ số lượng hơn 100 tấm ảnh và dưới 200 tấm ảnh (100 < X < 200).",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "百 (bǎi - trăm)",
+      "张 (zhāng - lượng từ cho ảnh/giấy)",
+      "照片 (zhàopiàn - tấm ảnh, bức ảnh)"
+    ],
+    "ngữ pháp": "Số tròn trăm + 多 + 张 + Danh từ",
+    "mô tả ngữ pháp": "多 đứng sau 百 và trước lượng từ 张 để biểu thị số lượng ước chừng lớn hơn 100 và nhỏ hơn 200 (100 < X < 200).",
+    "cách nhớ ngữ pháp": "Hơn 100 tấm ảnh (dưới 200) -> 一百多张照片."
+  },
+  {
+    "hán tự": "大概",
+    "pynin": "dàgài",
+    "nghĩa": "đại khái - khoảng, đại khái, đại thể (dùng làm phó từ, danh từ hoặc tính từ)",
+    "bộ thủ": [
+      "大 (đại - to, lớn)",
+      "木 (mộc - cây, gỗ)",
+      "艮 (cấn - dừng lại, cứng rắn)",
+      "旡 (ký - ợ, không có / hết)"
+    ],
+    "gợi ý cách nhớ": "Ghép 大 (lớn, bao quát) + 概 (khái quát, đại khái) diễn tả mức ước lượng chung chung, không quá chi tiết ('khoảng, đại khái').",
+    "các từ vựng liên quan": [
+      "多 (duō - hơn, nhiều)",
+      "多少 (duōshao - bao nhiêu)",
+      "知道 (zhīdào - biết)",
+      "时间 (shíjiān - thời gian)"
+    ],
+    "ngữ pháp": "大概 + Số lượng/Động từ/Tính từ hoặc làm danh từ ('khoảng, đại khái')",
+    "mô tả ngữ pháp": "大概 có thể làm phó từ chỉ sự ước lượng ('khoảng'), làm tính từ ('đại khái, sơ lược') hoặc làm danh từ ('nội dung đại khái').",
+    "cách nhớ ngữ pháp": "Ước lượng chung chung / sơ lược -> 大概 (大概 + [Số/Động/Tính từ])."
+  },
+  {
+    "hán tự": "概",
+    "pynin": "gài",
+    "nghĩa": "khái - đại khái, khái quát, khí khái",
+    "bộ thủ": [
+      "木 (mộc - cây, gỗ)",
+      "艮 (cấn - dừng lại, cứng rắn)",
+      "旡 (ký - ợ, không có / hết)"
+    ],
+    "gợi ý cách nhớ": "Có cây gỗ (木) kết hợp phần 既 (gồm 艮 và 旡) tạo thành nghĩa khái quát, đại khái.",
+    "các từ vựng liên quan": [
+      "大概 (dàgài - khoảng, đại khái)",
+      "意思 (yìsi - ý nghĩa)",
+      "知道 (zhīdào - biết)",
+      "说 (shuō - nói)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "大概有",
+    "pynin": "dàgài yǒu",
+    "nghĩa": "khoảng có, ước chừng có",
+    "bộ thủ": [
+      "大 (đại - to, lớn)",
+      "木 (mộc - cây, gỗ)",
+      "艮 (cấn - dừng lại, cứng rắn)",
+      "旡 (ký - ợ, không có / hết)",
+      "月 (nguyệt - trăng / thịt)",
+      "又 (hựu - lại)"
+    ],
+    "gợi ý cách nhớ": "Phó từ 大概 (khoảng, ước chừng) đứng trước động từ 有 (có) để chỉ số lượng hoặc sự tồn tại ước tính.",
+    "các từ vựng liên quan": [
+      "大概 (dàgài - khoảng, đại khái)",
+      "有 (yǒu - có)",
+      "多少 (duōshao - bao nhiêu)",
+      "人 (rén - người)"
+    ],
+    "ngữ pháp": "大概 + 有 + Tân ngữ (ước chừng có...)",
+    "mô tả ngữ pháp": "大概 đặt trước 有 để làm giảm tính chính xác tuyệt đối, biểu thị 'khoảng có bao nhiêu...'.",
+    "cách nhớ ngữ pháp": "Khoảng có -> 大概有 + [Số lượng/Sự vật]."
+  },
+  {
+    "hán tự": "外贸",
+    "pynin": "wàimào",
+    "nghĩa": "ngoại mậu - thương mại quốc tế, mậu dịch đối ngoại",
+    "bộ thủ": [
+      "夕 (tịch - chiều tối)",
+      "卜 (bốc - bói toán)",
+      "留 (lưu - lưu lại)",
+      "卯 (mão - canh Mão)",
+      "田 (điền - ruộng)",
+      "刀 (đao - con dao)",
+      "贝 (bối - vỏ sò / tiền tài)"
+    ],
+    "gợi ý cách nhớ": "Hoạt động mậu dịch, buôn bán (贸) với bên ngoài/nước ngoài (外) chính là thương mại quốc tế (外贸).",
+    "các từ vựng liên quan": [
+      "外 (wài - ngoài, nước ngoài)",
+      "公司 (gōngsī - công ty)",
+      "工作 (gōngzuò - công việc)",
+      "钱 (qián - tiền)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "外",
+    "pynin": "wài",
+    "nghĩa": "ngoại - ngoài, ở ngoài, bên ngoài, nước ngoài",
+    "bộ thủ": [
+      "夕 (tịch - chiều tối)",
+      "卜 (bốc - bói toán)"
+    ],
+    "gợi ý cách nhớ": "Ghép 夕 (chiều tối/bên ngoài) + 卜 (xem bói/hướng ra ngoài) chỉ phía ngoài, bên ngoài.",
+    "các từ vựng liên quan": [
+      "外面 (wàimiàn - bên ngoài)",
+      "外贸 (wàimào - thương mại quốc tế)",
+      "里 (lǐ - trong, bên trong)",
+      "地方 (dìfang - nơi chốn)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  },
+  {
+    "hán tự": "贸",
+    "pynin": "mào",
+    "nghĩa": "mậu - mậu dịch, buôn bán, giao thương",
+    "bộ thủ": [
+      "留 (lưu - lưu lại)",
+      "卯 (mão - canh Mão)",
+      "田 (điền - ruộng)",
+      "刀 (đao - con dao)",
+      "贝 (bối - vỏ sò / tiền tài)"
+    ],
+    "gợi ý cách nhớ": "Phần trên (留, gồm 卯/田/刀) kết hợp phần tiền tài của cải (贝) bên dưới tạo thành nghĩa buôn bán, giao thương (贸).",
+    "các từ vựng liên quan": [
+      "外贸 (wàimào - thương mại quốc tế)",
+      "买 (mǎi - mua)",
+      "卖 (mài - bán)",
+      "钱 (qián - tiền)"
+    ],
+    "ngữ pháp": null,
+    "mô tả ngữ pháp": null,
+    "cách nhớ ngữ pháp": null
+  }
+]
