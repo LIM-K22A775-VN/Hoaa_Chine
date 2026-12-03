@@ -540,25 +540,6 @@
     ]
   },
   {
-    "hán tự": "韩国",
-    "pynin": "Hánguó",
-    "nghĩa": "Hàn Quốc",
-    "bộ thủ": [
-      "十 (thập - số 10)",
-      "日 (nhật - mặt trời)",
-      "韦 (vi - da thuộc)",
-      "囗 (vi - vây quanh)",
-      "玉 (ngọc - viên ngọc)"
-    ],
-    "gợi ý cách nhớ": "Đất nước (国) nổi tiếng với nghề thuộc da (韦) tỏa sáng dưới mặt trời (日) chính là Hàn Quốc.",
-    "các từ vựng liên quan": [
-      "韩国语 (Hánguóyǔ - tiếng Hàn)",
-      "韩国人 (Hánguórén - người Hàn Quốc)",
-      "韩语 (Hányǔ - tiếng Hàn)",
-      "韩国菜 (Hánguócài - món ăn Hàn Quốc)"
-    ]
-  },
-  {
     "hán tự": "韩国语",
     "pynin": "Hánguóyǔ",
     "nghĩa": "tiếng Hàn Quốc",
@@ -598,23 +579,6 @@
       "日本人 (Rìběnrén - người Nhật Bản)",
       "美国人 (Měiguórén - người Mỹ)",
       "外国人 (wàiguórén - người nước ngoài)"
-    ]
-  },
-  {
-    "hán tự": "日本",
-    "pynin": "Rìběn",
-    "nghĩa": "Nhật Bản",
-    "bộ thủ": [
-      "日 (nhật - mặt trời)",
-      "木 (mộc - cây)",
-      "一 (nhất - số một)"
-    ],
-    "gợi ý cách nhớ": "Nơi gốc rễ (本 - cây 木 có gạch ngang 一 ở gốc) của mặt trời (日) mọc lên chính là Nhật Bản.",
-    "các từ vựng liên quan": [
-      "日语 (Rìyǔ - tiếng Nhật)",
-      "日本人 (Rìběnrén - người Nhật Bản)",
-      "日本菜 (Rìběncài - món ăn Nhật Bản)",
-      "本来 (běnlái - vốn dĩ, ban đầu)"
     ]
   },
   {
@@ -844,27 +808,6 @@
     ]
   },
   {
-    "hán tự": "邮局",
-    "pynin": "yóujú",
-    "nghĩa": "bưu điện",
-    "bộ thủ": [
-      "由 (do - nguyên do, lý do)",
-      "田 (điền - ruộng)",
-      "丨 (cổn - nét sổ)",
-      "阝 (ấp - vùng đất phong quan)",
-      "尸 (thi - thân thể, lá cờ)",
-      "勹 (bao - bao bọc)",
-      "口 (khẩu - miệng)"
-    ],
-    "gợi ý cách nhớ": "Cơ quan/cục (局) phụ trách việc chuyển phát bưu chính (邮) đến các vùng đất (阝) chính là bưu điện.",
-    "các từ vựng liên quan": [
-      "去邮局 (qù yóujú - đi bưu điện)",
-      "邮票 (yóupiào - tem thư)",
-      "寄信 (jì xìn - gửi thư)",
-      "包裹 (bāoguǒ - bưu kiện, gói hàng)"
-    ]
-  },
-  {
     "hán tự": "寄",
     "pynin": "jì",
     "nghĩa": "ký, gửi",
@@ -1010,157 +953,6 @@
       "取得 (qǔdé - giành được, đạt được)",
       "取消 (qǔxiāo - hủy bỏ)",
       "录取 (lùqǔ - trúng tuyển, nhận vào)"
-    ]
-  },
-  {
-    "hán tự": "美国",
-    "pynin": "Měiguó",
-    "nghĩa": "nước Mỹ",
-    "bộ thủ": [
-      "羊 / ⺷ (dương - con dê)",
-      "大 (đại - to, lớn)",
-      "囗 (vi - vây quanh)",
-      "玉 (ngọc - viên ngọc)"
-    ],
-    "gợi ý cách nhớ": "Quốc gia (国) đẹp (美) gắn với hình ảnh những đàn dê lớn chính là nước Mỹ.",
-    "các từ vựng liên quan": [
-      "美国人 (Měiguórén - người Mỹ)",
-      "去美国 (qù Měiguó - đi Mỹ)",
-      "美丽 (měilì - xinh đẹp)",
-      "美国菜 (Měiguócài - món ăn Mỹ)"
-    ]
-  },
-  {
-    "hán tự": "法国",
-    "pynin": "Fǎguó",
-    "nghĩa": "nước Pháp",
-    "bộ thủ": [
-      "氵 (chấm thủy - nước)",
-      "去 (khứ - đi)",
-      "土 (thổ - đất)",
-      "厶 (tư - riêng tư)",
-      "囗 (vi - vây quanh)",
-      "玉 (ngọc - viên ngọc)"
-    ],
-    "gợi ý cách nhớ": "Quốc gia (国) lãng mạn bên dòng sông nước (氵) mà ai cũng muốn đi (去) tới chính là nước Pháp.",
-    "các từ vựng liên quan": [
-      "法语 (Fǎyǔ - tiếng Pháp)",
-      "法国人 (Fǎguórén - người Pháp)",
-      "办法 (bànfǎ - biện pháp)",
-      "去法国 (qù Fǎguó - đi Pháp)"
-    ]
-  },
-  {
-    "hán tự": "英国",
-    "pynin": "Yīngguó",
-    "nghĩa": "nước Anh",
-    "bộ thủ": [
-      "艹 (thảo - cỏ)",
-      "央 (ương - trung tâm)",
-      "冂 (quynh - biên giới)",
-      "大 (đại - to, lớn)",
-      "囗 (vi - vây quanh)",
-      "玉 (ngọc - viên ngọc)"
-    ],
-    "gợi ý cách nhớ": "Quốc gia (国) có những đồng cỏ (艹) xanh rộng lớn (大) chính là nước Anh.",
-    "các từ vựng liên quan": [
-      "英语 (Yīngyǔ - tiếng Anh)",
-      "英国人 (Yīngguórén - người Anh)",
-      "英文 (Yīngwén - tiếng Anh)",
-      "去英国 (qù Yīngguó - đi Anh)"
-    ]
-  },
-  {
-    "hán tự": "西班牙",
-    "pynin": "Xībānyá",
-    "nghĩa": "Tây Ban Nha",
-    "bộ thủ": [
-      "西 (tây - hướng tây)",
-      "王 (vương - vua, ngọc)",
-      "丨 (cổn - nét sổ)",
-      "丿 (phiệt - nét phẩy)",
-      "牙 (nha - răng)"
-    ],
-    "gợi ý cách nhớ": "Đất nước nằm ở phía Tây (西), có các lớp/nhóm (班) người nhe răng (牙) cười rạng rỡ chính là Tây Ban Nha.",
-    "các từ vựng liên quan": [
-      "西班牙语 (Xībānyáyǔ - tiếng Tây Ban Nha)",
-      "西班牙人 (Xībānyárén - người Tây Ban Nha)",
-      "刷牙 (shuāyá - đánh răng)",
-      "上班 (shàngbān - đi làm)"
-    ]
-  },
-  {
-    "hán tự": "俄国",
-    "pynin": "Éguó",
-    "nghĩa": "nước Nga",
-    "bộ thủ": [
-      "亻 (nhân đứng)",
-      "手 (thủ - tay)",
-      "戈 (qua - vũ khí)",
-      "囗 (vi - vây quanh)",
-      "玉 (ngọc - viên ngọc)"
-    ],
-    "gợi ý cách nhớ": "Người đứng (亻) trước tôi (我) là người Nga, sống tại quốc gia (国) Nga.",
-    "các từ vựng liên quan": [
-      "俄语 (Éyǔ - tiếng Nga)",
-      "俄国人 (Éguórén - người Nga)",
-      "俄罗斯 (Éluósī - Liên bang Nga)",
-      "出国 (chūguó - ra nước ngoài)"
-    ]
-  },
-  {
-    "hán tự": "韩国",
-    "pynin": "Hánguó",
-    "nghĩa": "Hàn Quốc",
-    "bộ thủ": [
-      "十 (thập - số 10)",
-      "日 (nhật - mặt trời)",
-      "韦 (vi - da thuộc)",
-      "囗 (vi - vây quanh)",
-      "玉 (ngọc - viên ngọc)"
-    ],
-    "gợi ý cách nhớ": "Đất nước (国) nổi tiếng với nghề thuộc da (韦) tỏa sáng dưới mặt trời (日) chính là Hàn Quốc.",
-    "các từ vựng liên quan": [
-      "韩语 (Hányǔ - tiếng Hàn)",
-      "韩国人 (Hánguórén - người Hàn Quốc)",
-      "韩国菜 (Hánguócài - món ăn Hàn Quốc)",
-      "去韩国 (qù Hánguó - đi Hàn Quốc)"
-    ]
-  },
-  {
-    "hán tự": "日本",
-    "pynin": "Rìběn",
-    "nghĩa": "Nhật Bản",
-    "bộ thủ": [
-      "日 (nhật - mặt trời)",
-      "木 (mộc - cây)",
-      "一 (nhất - số một)"
-    ],
-    "gợi ý cách nhớ": "Nơi gốc rễ (本 - cây 木 có gạch ngang 一 ở gốc) của mặt trời (日) mọc lên chính là Nhật Bản.",
-    "các từ vựng liên quan": [
-      "日语 (Rìyǔ - tiếng Nhật)",
-      "日本人 (Rìběnrén - người Nhật Bản)",
-      "日本菜 (Rìběncài - món ăn Nhật Bản)",
-      "本来 (běnlái - vốn dĩ, ban đầu)"
-    ]
-  },
-  {
-    "hán tự": "越南",
-    "pynin": "Yuènán",
-    "nghĩa": "Việt Nam",
-    "bộ thủ": [
-      "走 (tẩu - đi, chạy)",
-      "戉 (việt - cái rìu lớn)",
-      "十 (thập - mười)",
-      "冂 (quynh - biên giới)",
-      "干 (can - thiên can)"
-    ],
-    "gợi ý cách nhớ": "Vùng đất vượt qua (越 - chân bước đi 走) biên giới (冂) ở phía Nam (南) chính là Việt Nam.",
-    "các từ vựng liên quan": [
-      "越南语 (Yuènányǔ - tiếng Việt)",
-      "越南人 (Yuènánrén - người Việt Nam)",
-      "越南菜 (Yuènáncài - món ăn Việt Nam)",
-      "南方 (nánfāng - phương Nam, miền Nam)"
     ]
   },
   {
