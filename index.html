@@ -438,12 +438,15 @@ body.sound-muted .sound:hover{
  border-radius:11px;
  font-size:12px;line-height:1.8;
  color:#615057;
- position:relative;z-index:1
+ position:relative;z-index:1;
+ text-align:left
 }
 .detailpanel ul{padding-left:18px;margin:3px 0}
 .detailpanel p{margin:0}
 .detailpanel .vocab{display:flex;flex-wrap:wrap;gap:7px}
 .vocabitem{background:#fffdfd;border:1px solid #f1dce4;padding:6px 9px;border-radius:8px}
+.all-details-stack{display:grid;gap:10px}
+.all-details-block strong{display:block;color:var(--accent-deep);font-size:11.5px;margin-bottom:3px}
 
 /* Chế độ Đọc từng từ */
 .step-reader{
@@ -587,14 +590,16 @@ body.sound-muted .sound:hover{
  display:none;
  flex-direction:column;
  align-items:center;
- gap:5px;
+ gap:8px;
+ width:100%;
+ max-width:620px;
  background:#fdf6f8;
  border:1px solid #f2d6e1;
- padding:9px 18px;
- border-radius:12px;
+ padding:12px 16px;
+ border-radius:14px;
  animation:fadeIn .16s ease
 }
-.solo-hint-box.show{display:inline-flex}
+.solo-hint-box.show{display:flex}
 .solo-hint-pinyin{
  font-size:16.5px;
  font-weight:750;
@@ -604,6 +609,15 @@ body.sound-muted .sound:hover{
 .solo-hint-meaning{
  font-size:13.5px;
  color:#58474e
+}
+.solo-hint-extra{
+ width:100%;
+ text-align:left;
+ border-top:1px solid #f3dfe7;
+ padding-top:9px;
+ font-size:12px;
+ line-height:1.7;
+ color:#615057
 }
 .solo-input-wrap{
  width:100%;
@@ -643,18 +657,12 @@ body.sound-muted .sound:hover{
 .solo-quiz.matched .solo-status{
  color:var(--ok)
 }
-.solo-hint-toggles{
- display:flex;
- justify-content:center;
- gap:8px;
- flex-wrap:wrap
-}
 .solo-bottom-actions{
  display:flex;
  justify-content:center;
  gap:8px;
  flex-wrap:wrap;
- margin-top:2px
+ margin-top:4px
 }
 .solo-done{
  text-align:center;
@@ -792,7 +800,7 @@ body.sound-muted .sound:hover{
      <button class="mode-btn" id="modeQuiz" role="tab" aria-selected="false">✎ Luyện gõ Pinyin</button>
     </div>
    </div>
-   <p id="lessonDesc">Bấm vào Hán tự hoặc nhấn [W] để hiện/ẩn pinyin &amp; nghĩa. Nhấn [↑] [↓] / [←] [→] để chuyển từ.</p>
+   <p id="lessonDesc">Nhấn [↑] hiện tất cả thông tin từ · [↓] ẩn thông tin · [←] [→] chuyển từ.</p>
   </section>
   <div class="toolbar">
    <div class="lesson-col" id="lessonCol">
@@ -822,7 +830,7 @@ body.sound-muted .sound:hover{
  <div class="cards-scroll" id="cardsScroll">
   <section class="cards" id="cards"></section>
  </div>
- <div class="footer">❀ 中文阅读室 · Phím tắt: [W] Hiện/đóng từ · [↑][↓] Chuyển từ / Bật tắt gợi ý · [M] Tiếng ✿</div>
+ <div class="footer">❀ 中文阅读室 · Phím tắt: [↑] Hiện tất cả thông tin · [↓] Ẩn thông tin · [←][→] Chuyển từ · [M] Tiếng ✿</div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
@@ -848,14 +856,45 @@ let stepRevealed=false;
 // Trạng thái luyện gõ từng từ
 let quizOrder=[];
 let quizCursor=0;
-let quizShowPinyin=false;
-let quizShowMeaning=false;
+let quizShowHint=false;
 let quizTransitioning=false;
 let quizAdvanceTimer=null;
 
 const $=id=>document.getElementById(id);
 function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function getPinyin(item){return item?.pinyin ?? item?.pynin ?? "";}
+
+function buildDetailHtml(x, key){
+ if(key==='radical'){
+  return '<ul>'+((x['bộ thủ']||[]).map(v=>`<li>${escapeHtml(v)}</li>`).join('')||'<li>Chưa có thông tin</li>')+'</ul>';
+ }
+ if(key==='memory'){
+  return `<p>${escapeHtml(x['gợi ý cách nhớ']||'Chưa có gợi ý.')}</p>`;
+ }
+ if(key==='related'){
+  return '<div class="vocab">'+((x['các từ vựng liên quan']||[]).map(v=>`<span class="vocabitem">${escapeHtml(v)}</span>`).join('')||'<span>Chưa có từ liên quan</span>')+'</div>';
+ }
+ return '';
+}
+
+function buildAllDetailsHtml(x){
+ return `
+  <div class="all-details-stack">
+   <div class="all-details-block">
+    <strong>✿ Bộ thủ</strong>
+    ${buildDetailHtml(x,'radical')}
+   </div>
+   <div class="all-details-block">
+    <strong>❀ Gợi ý cách nhớ</strong>
+    ${buildDetailHtml(x,'memory')}
+   </div>
+   <div class="all-details-block">
+    <strong>❀ Từ vựng liên quan</strong>
+    ${buildDetailHtml(x,'related')}
+   </div>
+  </div>
+ `;
+}
 
 function updateMuteUI(){
  const btn=$('globalMuteBtn');
@@ -1048,11 +1087,11 @@ function updateHeaderTexts(){
  if(!hasItems){
   $('lessonDesc').textContent='Bài học này chưa có dữ liệu. Hãy nhập file JSON của bài tương ứng để bắt đầu.';
  }else if(mode==='scroll'){
-  $('lessonDesc').textContent='Bấm Hán tự hoặc [W] hiện/ẩn pinyin & nghĩa · [↑][↓][←][→] chuyển từ.';
+  $('lessonDesc').textContent='[↑] hiện tất cả thông tin từ · [↓] ẩn thông tin · [←][→] chuyển từ · [W] hiện/ẩn pinyin & nghĩa.';
  }else if(mode==='step'){
-  $('lessonDesc').textContent='[↑][↓][←][→] chuyển từ · [W] hiện/ẩn pinyin & nghĩa.';
+  $('lessonDesc').textContent='[↑] hiện tất cả thông tin từ · [↓] ẩn thông tin · [←][→] chuyển từ · [W] hiện/ẩn pinyin & nghĩa.';
  }else{
-  $('lessonDesc').textContent='Gõ Pinyin (có dấu, số thanh ni3 hao3 hoặc không dấu). Bấm nút hoặc nhấn [↑][↓] để hiện/ẩn Pinyin & nghĩa.';
+  $('lessonDesc').textContent='Gõ Pinyin (có dấu, số thanh ni3 hao3 hoặc không dấu). Nhấn [↑] hiện tất cả thông tin từ · [↓] ẩn thông tin.';
  }
 
  const isReadingMode=(mode==='scroll' || mode==='step');
@@ -1066,8 +1105,7 @@ function resetQuizSession(shuffle=false){
  clearTimeout(quizAdvanceTimer);
  quizTransitioning=false;
  quizCursor=0;
- quizShowPinyin=false;
- quizShowMeaning=false;
+ quizShowHint=false;
  const items=lessons[current].items||[];
  quizOrder=items.map((_,idx)=>idx);
  if(shuffle){
@@ -1076,36 +1114,6 @@ function resetQuizSession(shuffle=false){
    [quizOrder[i],quizOrder[j]]=[quizOrder[j],quizOrder[i]];
   }
  }
-}
-
-function syncQuizHintUI(){
- const hintBox=$('soloHintBox');
- const pyEl=$('soloHintPinyin');
- const meanEl=$('soloHintMeaning');
- const pyBtn=$('soloTogglePinyinBtn');
- const meanBtn=$('soloToggleMeaningBtn');
- const input=$('soloInput');
-
- if(pyEl)pyEl.style.display=quizShowPinyin?'block':'none';
- if(meanEl)meanEl.style.display=quizShowMeaning?'block':'none';
- if(hintBox)hintBox.classList.toggle('show',quizShowPinyin || quizShowMeaning);
-
- if(pyBtn){
-  pyBtn.classList.toggle('active-toggle',quizShowPinyin);
-  pyBtn.textContent=quizShowPinyin?'🙈 Ẩn Pinyin':'👁 Hiện Pinyin';
- }
- if(meanBtn){
-  meanBtn.classList.toggle('active-toggle',quizShowMeaning);
-  meanBtn.textContent=quizShowMeaning?'🙈 Ẩn Nghĩa':'👁 Hiện Nghĩa';
- }
- if(input)input.focus();
-}
-
-function toggleQuizHint(){
- const anyShown=quizShowPinyin || quizShowMeaning;
- quizShowPinyin=!anyShown;
- quizShowMeaning=!anyShown;
- syncQuizHintUI();
 }
 
 function setMode(newMode){
@@ -1207,6 +1215,52 @@ function focusScrollCard(idx, shouldScroll=true){
  }
 }
 
+function revealAllInfoForScrollCard(card, item){
+ if(!card || !item)return;
+ card.classList.add('revealed');
+ card.querySelectorAll('.detailbtn').forEach(b=>b.classList.add('open'));
+ const host=card.querySelector('.detailhost');
+ if(host)host.innerHTML=`<div class="detailpanel">${buildAllDetailsHtml(item)}</div>`;
+}
+
+function hideAllInfoForScrollCard(card){
+ if(!card)return;
+ card.classList.remove('revealed');
+ card.querySelectorAll('.detailbtn').forEach(b=>b.classList.remove('open'));
+ const host=card.querySelector('.detailhost');
+ if(host)host.innerHTML='';
+}
+
+function revealAllInfoForStepCard(item){
+ const card=$('stepCard');
+ if(!card || !item)return;
+ stepRevealed=true;
+ card.classList.add('revealed');
+ card.querySelectorAll('.detailbtn').forEach(b=>b.classList.add('open'));
+ const host=$('stepDetailHost');
+ if(host)host.innerHTML=`<div class="detailpanel">${buildAllDetailsHtml(item)}</div>`;
+}
+
+function hideAllInfoForStepCard(){
+ const card=$('stepCard');
+ if(!card)return;
+ stepRevealed=false;
+ card.classList.remove('revealed');
+ card.querySelectorAll('.detailbtn').forEach(b=>b.classList.remove('open'));
+ const host=$('stepDetailHost');
+ if(host)host.innerHTML='';
+}
+
+function setQuizHintState(show){
+ const hintBtn=$('soloHintBtn');
+ const hintBox=$('soloHintBox');
+ const input=$('soloInput');
+ quizShowHint=Boolean(show);
+ if(hintBox)hintBox.classList.toggle('show',quizShowHint);
+ if(hintBtn)hintBtn.textContent=`💡 ${quizShowHint?'Ẩn thông tin (↓)':'Hiện tất cả (↑)'}`;
+ if(input)input.focus();
+}
+
 function renderScrollCards(items){
  const filtered=getFilteredReadItems();
  $('count').textContent=`${filtered.length} / ${items.length} mục từ`;
@@ -1221,7 +1275,7 @@ function renderScrollCards(items){
   return `<article class="word ${allRevealed?'revealed':''} ${idx===scrollFocusedIdx?'focused':''}" data-idx="${idx}">
   <div class="wordtop">
    <div class="hanzi-row">
-    <div class="hanzi" role="button" tabindex="0" title="Bấm hoặc nhấn W để hiện/ẩn pinyin &amp; nghĩa">${escapeHtml(x['hán tự'])}</div>
+    <div class="hanzi" role="button" tabindex="0" title="Bấm hoặc nhấn [↑] để hiện tất cả thông tin, [↓] để ẩn">${escapeHtml(x['hán tự'])}</div>
     <button class="sound" title="Nghe phát âm" aria-label="Nghe ${escapeHtml(x['hán tự'])}" data-say="${escapeHtml(x['hán tự'])}">♫</button>
    </div>
    <div class="reveal-box">
@@ -1241,7 +1295,11 @@ function renderScrollCards(items){
   const toggleReveal=()=>{
    scrollFocusedIdx=i;
    focusScrollCard(i,false);
-   card.classList.toggle('revealed');
+   if(card.classList.contains('revealed')){
+    hideAllInfoForScrollCard(card);
+   }else{
+    revealAllInfoForScrollCard(card,x);
+   }
   };
   const hanziEl=card.querySelector('.hanzi');
   hanziEl.addEventListener('click',toggleReveal);
@@ -1261,14 +1319,13 @@ function renderScrollCards(items){
   });
   card.querySelectorAll('.detailbtn').forEach(btn=>btn.addEventListener('click',()=>{
    focusScrollCard(i,false);
-   const key=btn.dataset.detail, was=btn.classList.contains('open');
+   const key=btn.dataset.detail;
+   const allOpen=[...card.querySelectorAll('.detailbtn')].every(b=>b.classList.contains('open'));
+   const was=btn.classList.contains('open') && !allOpen;
    card.querySelectorAll('.detailbtn').forEach(b=>b.classList.remove('open'));
-   if(was){host.innerHTML='';return;}btn.classList.add('open');
-   let body='';
-   if(key==='radical')body='<ul>'+((x['bộ thủ']||[]).map(v=>`<li>${escapeHtml(v)}</li>`).join('')||'<li>Chưa có thông tin</li>')+'</ul>';
-   if(key==='memory')body=`<p>${escapeHtml(x['gợi ý cách nhớ']||'Chưa có gợi ý.')}</p>`;
-   if(key==='related')body='<div class="vocab">'+((x['các từ vựng liên quan']||[]).map(v=>`<span class="vocabitem">${escapeHtml(v)}</span>`).join('')||'<span>Chưa có từ liên quan</span>')+'</div>';
-   host.innerHTML=`<div class="detailpanel">${body}</div>`;
+   if(was){host.innerHTML='';return;}
+   btn.classList.add('open');
+   host.innerHTML=`<div class="detailpanel">${buildDetailHtml(x,key)}</div>`;
   }));
  });
 }
@@ -1291,13 +1348,15 @@ function renderStepCard(items){
    <div class="step-reader-head">
     <span class="step-badge">Từ ${stepIdx+1} / ${filtered.length}</span>
     <div class="step-nav-btns">
+     <button class="btn" id="stepShowAllBtn" type="button" title="Phím mũi tên Lên (↑)">↑ Hiện tất cả</button>
+     <button class="btn" id="stepHideAllBtn" type="button" title="Phím mũi tên Xuống (↓)">↓ Ẩn tất cả</button>
      <button class="btn" id="stepPrevBtn" ${stepIdx===0?'disabled':''}>← Trước</button>
      <button class="btn" id="stepNextBtn" ${stepIdx===filtered.length-1?'disabled':''}>Sau →</button>
     </div>
    </div>
    <div class="step-body">
     <div class="hanzi-row">
-     <div class="step-hanzi-large" id="stepHanzi" role="button" tabindex="0" title="Bấm hoặc nhấn W để hiện/ẩn pinyin &amp; nghĩa">${escapeHtml(x['hán tự'])}</div>
+     <div class="step-hanzi-large" id="stepHanzi" role="button" tabindex="0" title="Bấm hoặc nhấn [↑] để hiện tất cả thông tin, [↓] để ẩn">${escapeHtml(x['hán tự'])}</div>
      <button class="sound" id="stepSoundBtn" title="Nghe phát âm" aria-label="Nghe ${escapeHtml(x['hán tự'])}">♫</button>
     </div>
     <div class="step-reveal">
@@ -1314,18 +1373,19 @@ function renderStepCard(items){
   </article>
  `;
 
- const toggleStepReveal=()=>{
-  stepRevealed=!stepRevealed;
-  $('stepCard').classList.toggle('revealed',stepRevealed);
- };
-
- $('stepHanzi').addEventListener('click',toggleStepReveal);
+ $('stepHanzi').addEventListener('click',()=>{
+  if(stepRevealed)hideAllInfoForStepCard();
+  else revealAllInfoForStepCard(x);
+ });
  $('stepHanzi').addEventListener('keydown',e=>{
   if(e.key==='Enter' || e.key===' '){
    e.preventDefault();
-   toggleStepReveal();
+   if(stepRevealed)hideAllInfoForStepCard();
+   else revealAllInfoForStepCard(x);
   }
  });
+ $('stepShowAllBtn').addEventListener('click',()=>revealAllInfoForStepCard(x));
+ $('stepHideAllBtn').addEventListener('click',()=>hideAllInfoForStepCard());
  $('stepSoundBtn').addEventListener('click',()=>play(x['hán tự']));
 
  $('stepPrevBtn').addEventListener('click',()=>{
@@ -1345,15 +1405,13 @@ function renderStepCard(items){
 
  const host=$('stepDetailHost');
  $('cards').querySelectorAll('.detailbtn').forEach(btn=>btn.addEventListener('click',()=>{
-  const key=btn.dataset.detail, was=btn.classList.contains('open');
+  const key=btn.dataset.detail;
+  const allOpen=[...$('cards').querySelectorAll('.detailbtn')].every(b=>b.classList.contains('open'));
+  const was=btn.classList.contains('open') && !allOpen;
   $('cards').querySelectorAll('.detailbtn').forEach(b=>b.classList.remove('open'));
   if(was){host.innerHTML='';return;}
   btn.classList.add('open');
-  let body='';
-  if(key==='radical')body='<ul>'+((x['bộ thủ']||[]).map(v=>`<li>${escapeHtml(v)}</li>`).join('')||'<li>Chưa có thông tin</li>')+'</ul>';
-  if(key==='memory')body=`<p>${escapeHtml(x['gợi ý cách nhớ']||'Chưa có gợi ý.')}</p>`;
-  if(key==='related')body='<div class="vocab">'+((x['các từ vựng liên quan']||[]).map(v=>`<span class="vocabitem">${escapeHtml(v)}</span>`).join('')||'<span>Chưa có từ liên quan</span>')+'</div>';
-  host.innerHTML=`<div class="detailpanel">${body}</div>`;
+  host.innerHTML=`<div class="detailpanel">${buildDetailHtml(x,key)}</div>`;
  }));
 }
 
@@ -1400,7 +1458,6 @@ function renderSoloQuiz(items){
 
  const currentItem=items[quizOrder[quizCursor]];
  const targetPy=getPinyin(currentItem);
- const hasAnyHint=quizShowPinyin || quizShowMeaning;
 
  $('cards').innerHTML=`
   <div class="solo-quiz" id="soloQuizCard">
@@ -1417,21 +1474,18 @@ function renderSoloQuiz(items){
      <span class="solo-hanzi">${escapeHtml(currentItem['hán tự'])}</span>
      <button class="sound" id="soloSoundBtn" title="Nghe phát âm" aria-label="Nghe ${escapeHtml(currentItem['hán tự'])}">♫</button>
     </div>
-    <div class="solo-hint-box ${hasAnyHint?'show':''}" id="soloHintBox">
-     <div class="solo-hint-pinyin" id="soloHintPinyin" style="display:${quizShowPinyin?'block':'none'}">${escapeHtml(targetPy)}</div>
-     <div class="solo-hint-meaning" id="soloHintMeaning" style="display:${quizShowMeaning?'block':'none'}">${escapeHtml(currentItem['nghĩa'])}</div>
+    <div class="solo-hint-box ${quizShowHint?'show':''}" id="soloHintBox">
+     <div class="solo-hint-pinyin">${escapeHtml(targetPy)}</div>
+     <div class="solo-hint-meaning">${escapeHtml(currentItem['nghĩa'])}</div>
+     <div class="solo-hint-extra">${buildAllDetailsHtml(currentItem)}</div>
     </div>
     <div class="solo-input-wrap">
      <input class="solo-input" id="soloInput" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Gõ pinyin của từ này...">
     </div>
     <div class="solo-status" id="soloStatus"></div>
-    <div class="solo-hint-toggles">
-     <button class="btn ${quizShowPinyin?'active-toggle':''}" id="soloTogglePinyinBtn" type="button" title="Hiện hoặc ẩn gợi ý Pinyin">${quizShowPinyin?'🙈 Ẩn Pinyin':'👁 Hiện Pinyin'}</button>
-     <button class="btn ${quizShowMeaning?'active-toggle':''}" id="soloToggleMeaningBtn" type="button" title="Hiện hoặc ẩn gợi ý Nghĩa">${quizShowMeaning?'🙈 Ẩn Nghĩa':'👁 Hiện Nghĩa'}</button>
-    </div>
     <div class="solo-bottom-actions">
-     <button class="btn" id="soloPrevBtn" type="button" ${quizCursor===0?'disabled':''} title="Về từ trước">↑ Từ trước</button>
-     <button class="btn" id="soloNextBtn" type="button" title="Sang từ tiếp theo">↓ Từ sau</button>
+     <button class="btn" id="soloHintBtn" title="Nhấn phím Lên (↑) để hiện tất cả, phím Xuống (↓) để ẩn">💡 ${quizShowHint?'Ẩn thông tin (↓)':'Hiện tất cả (↑)'}</button>
+     <button class="btn" id="soloSkipBtn">Bỏ qua →</button>
     </div>
    </div>
   </div>
@@ -1448,32 +1502,12 @@ function renderSoloQuiz(items){
   input.focus();
  });
 
- $('soloTogglePinyinBtn').addEventListener('click',()=>{
-  quizShowPinyin=!quizShowPinyin;
-  syncQuizHintUI();
- });
+ $('soloHintBtn').addEventListener('click',()=>setQuizHintState(!quizShowHint));
 
- $('soloToggleMeaningBtn').addEventListener('click',()=>{
-  quizShowMeaning=!quizShowMeaning;
-  syncQuizHintUI();
- });
-
- $('soloPrevBtn').addEventListener('click',()=>{
-  if(quizCursor>0){
-   clearTimeout(quizAdvanceTimer);
-   quizTransitioning=false;
-   quizShowPinyin=false;
-   quizShowMeaning=false;
-   quizCursor--;
-   renderSoloQuiz(items);
-  }
- });
-
- $('soloNextBtn').addEventListener('click',()=>{
+ $('soloSkipBtn').addEventListener('click',()=>{
   clearTimeout(quizAdvanceTimer);
   quizTransitioning=false;
-  quizShowPinyin=false;
-  quizShowMeaning=false;
+  quizShowHint=false;
   quizCursor++;
   renderSoloQuiz(items);
  });
@@ -1500,8 +1534,7 @@ function renderSoloQuiz(items){
 
    quizAdvanceTimer=setTimeout(()=>{
     quizTransitioning=false;
-    quizShowPinyin=false;
-    quizShowMeaning=false;
+    quizShowHint=false;
     quizCursor++;
     renderSoloQuiz(items);
    },650);
@@ -1522,19 +1555,20 @@ function renderCards(){
 }
 
 /* Phím tắt toàn cục:
+   - [↑]: Hiển thị TẤT CẢ thông tin từ hiện tại (Pinyin, Nghĩa, Bộ thủ, Cách nhớ, Từ liên quan)
+   - [↓]: Ẩn / tắt thông tin từ hiện tại
+   - [←] [→]: Chuyển từ trước / sau (chế độ đọc)
    - [W]: Hiện/đóng pinyin & nghĩa (chế độ đọc)
-   - [↑] [↓]: Bật/tắt gợi ý đầy đủ (chế độ Luyện gõ Pinyin) hoặc chuyển từ (chế độ đọc)
-   - [←] [→]: Chuyển từ (chế độ đọc)
    - [M]: Bật/tắt tiếng */
 document.addEventListener('keydown',e=>{
  const activeEl=document.activeElement;
  const activeTag=activeEl?.tagName?.toLowerCase();
  const isTyping=(activeTag==='input' || activeTag==='textarea' || activeTag==='select' || activeEl?.isContentEditable);
 
- // Trong chế độ Luyện gõ Pinyin: phím Lên/Xuống bật/tắt gợi ý (kể cả khi đang focus ô nhập)
+ // Ở chế độ Luyện gõ Pinyin: phím Lên bật tất cả, phím Xuống tắt tất cả (kể cả khi đang focus ô nhập)
  if(mode==='quiz' && (e.key==='ArrowUp' || e.key==='ArrowDown')){
   e.preventDefault();
-  toggleQuizHint();
+  setQuizHintState(e.key==='ArrowUp');
   return;
  }
 
@@ -1547,6 +1581,28 @@ document.addEventListener('keydown',e=>{
   e.preventDefault();
   toggleGlobalMute(true);
   return;
+ }
+
+ if(e.key==='ArrowUp' || e.key==='ArrowDown'){
+  const showAll=(e.key==='ArrowUp');
+  if(mode==='step'){
+   const filtered=getFilteredReadItems();
+   if(!filtered.length)return;
+   e.preventDefault();
+   if(showAll)revealAllInfoForStepCard(filtered[stepIdx]);
+   else hideAllInfoForStepCard();
+   return;
+  }
+  if(mode==='scroll'){
+   const filtered=getFilteredReadItems();
+   const cards=[...$('cards').querySelectorAll('.word')];
+   if(!cards.length || !filtered.length)return;
+   e.preventDefault();
+   const idx=Math.max(0,Math.min(scrollFocusedIdx,cards.length-1));
+   if(showAll)revealAllInfoForScrollCard(cards[idx],filtered[idx]);
+   else hideAllInfoForScrollCard(cards[idx]);
+   return;
+  }
  }
 
  if(key==='w'){
@@ -1568,8 +1624,8 @@ document.addEventListener('keydown',e=>{
   return;
  }
 
- if(e.key==='ArrowRight' || e.key==='ArrowLeft' || e.key==='ArrowDown' || e.key==='ArrowUp'){
-  const delta=(e.key==='ArrowRight' || e.key==='ArrowDown')?1:-1;
+ if(e.key==='ArrowRight' || e.key==='ArrowLeft'){
+  const delta=(e.key==='ArrowRight')?1:-1;
   if(mode==='step'){
    const filtered=getFilteredReadItems();
    if(!filtered.length)return;
@@ -1619,8 +1675,10 @@ $('modeQuiz').addEventListener('click',()=>setMode('quiz'));
 $('toggleAllReveal').addEventListener('click',()=>{
  allRevealed=!allRevealed;
  $('toggleAllReveal').textContent=allRevealed?'🙈 Ẩn tất cả':'👁 Hiện tất cả';
- document.querySelectorAll('#cards .word').forEach(card=>{
-  card.classList.toggle('revealed',allRevealed);
+ const filtered=getFilteredReadItems();
+ document.querySelectorAll('#cards .word').forEach((card,idx)=>{
+  if(allRevealed)revealAllInfoForScrollCard(card,filtered[idx]);
+  else hideAllInfoForScrollCard(card);
  });
 });
 
