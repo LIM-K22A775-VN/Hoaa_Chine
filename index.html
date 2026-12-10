@@ -643,12 +643,18 @@ body.sound-muted .sound:hover{
 .solo-quiz.matched .solo-status{
  color:var(--ok)
 }
+.solo-hint-toggles{
+ display:flex;
+ justify-content:center;
+ gap:8px;
+ flex-wrap:wrap
+}
 .solo-bottom-actions{
  display:flex;
  justify-content:center;
  gap:8px;
  flex-wrap:wrap;
- margin-top:4px
+ margin-top:2px
 }
 .solo-done{
  text-align:center;
@@ -842,7 +848,8 @@ let stepRevealed=false;
 // Trạng thái luyện gõ từng từ
 let quizOrder=[];
 let quizCursor=0;
-let quizShowHint=false;
+let quizShowPinyin=false;
+let quizShowMeaning=false;
 let quizTransitioning=false;
 let quizAdvanceTimer=null;
 
@@ -1045,7 +1052,7 @@ function updateHeaderTexts(){
  }else if(mode==='step'){
   $('lessonDesc').textContent='[↑][↓][←][→] chuyển từ · [W] hiện/ẩn pinyin & nghĩa.';
  }else{
-  $('lessonDesc').textContent='Gõ Pinyin (có dấu, số thanh ni3 hao3 hoặc không dấu). Nhấn [↑] hoặc [↓] để bật/tắt gợi ý Pinyin & nghĩa.';
+  $('lessonDesc').textContent='Gõ Pinyin (có dấu, số thanh ni3 hao3 hoặc không dấu). Bấm nút hoặc nhấn [↑][↓] để hiện/ẩn Pinyin & nghĩa.';
  }
 
  const isReadingMode=(mode==='scroll' || mode==='step');
@@ -1059,7 +1066,8 @@ function resetQuizSession(shuffle=false){
  clearTimeout(quizAdvanceTimer);
  quizTransitioning=false;
  quizCursor=0;
- quizShowHint=false;
+ quizShowPinyin=false;
+ quizShowMeaning=false;
  const items=lessons[current].items||[];
  quizOrder=items.map((_,idx)=>idx);
  if(shuffle){
@@ -1068,6 +1076,36 @@ function resetQuizSession(shuffle=false){
    [quizOrder[i],quizOrder[j]]=[quizOrder[j],quizOrder[i]];
   }
  }
+}
+
+function syncQuizHintUI(){
+ const hintBox=$('soloHintBox');
+ const pyEl=$('soloHintPinyin');
+ const meanEl=$('soloHintMeaning');
+ const pyBtn=$('soloTogglePinyinBtn');
+ const meanBtn=$('soloToggleMeaningBtn');
+ const input=$('soloInput');
+
+ if(pyEl)pyEl.style.display=quizShowPinyin?'block':'none';
+ if(meanEl)meanEl.style.display=quizShowMeaning?'block':'none';
+ if(hintBox)hintBox.classList.toggle('show',quizShowPinyin || quizShowMeaning);
+
+ if(pyBtn){
+  pyBtn.classList.toggle('active-toggle',quizShowPinyin);
+  pyBtn.textContent=quizShowPinyin?'🙈 Ẩn Pinyin':'👁 Hiện Pinyin';
+ }
+ if(meanBtn){
+  meanBtn.classList.toggle('active-toggle',quizShowMeaning);
+  meanBtn.textContent=quizShowMeaning?'🙈 Ẩn Nghĩa':'👁 Hiện Nghĩa';
+ }
+ if(input)input.focus();
+}
+
+function toggleQuizHint(){
+ const anyShown=quizShowPinyin || quizShowMeaning;
+ quizShowPinyin=!anyShown;
+ quizShowMeaning=!anyShown;
+ syncQuizHintUI();
 }
 
 function setMode(newMode){
@@ -1319,17 +1357,6 @@ function renderStepCard(items){
  }));
 }
 
-function toggleQuizHint(){
- const hintBtn=$('soloHintBtn');
- const hintBox=$('soloHintBox');
- const input=$('soloInput');
- if(!hintBtn || !hintBox)return;
- quizShowHint=!quizShowHint;
- hintBox.classList.toggle('show',quizShowHint);
- hintBtn.textContent=`💡 ${quizShowHint?'Ẩn gợi ý':'Gợi ý'} (↑/↓)`;
- if(input)input.focus();
-}
-
 function renderSoloQuiz(items){
  if(!items.length){
   $('cards').innerHTML='<div class="empty"><strong>❀ Bài học chưa có từ vựng</strong></div>';
@@ -1373,6 +1400,7 @@ function renderSoloQuiz(items){
 
  const currentItem=items[quizOrder[quizCursor]];
  const targetPy=getPinyin(currentItem);
+ const hasAnyHint=quizShowPinyin || quizShowMeaning;
 
  $('cards').innerHTML=`
   <div class="solo-quiz" id="soloQuizCard">
@@ -1389,17 +1417,21 @@ function renderSoloQuiz(items){
      <span class="solo-hanzi">${escapeHtml(currentItem['hán tự'])}</span>
      <button class="sound" id="soloSoundBtn" title="Nghe phát âm" aria-label="Nghe ${escapeHtml(currentItem['hán tự'])}">♫</button>
     </div>
-    <div class="solo-hint-box ${quizShowHint?'show':''}" id="soloHintBox">
-     <div class="solo-hint-pinyin">${escapeHtml(targetPy)}</div>
-     <div class="solo-hint-meaning">${escapeHtml(currentItem['nghĩa'])}</div>
+    <div class="solo-hint-box ${hasAnyHint?'show':''}" id="soloHintBox">
+     <div class="solo-hint-pinyin" id="soloHintPinyin" style="display:${quizShowPinyin?'block':'none'}">${escapeHtml(targetPy)}</div>
+     <div class="solo-hint-meaning" id="soloHintMeaning" style="display:${quizShowMeaning?'block':'none'}">${escapeHtml(currentItem['nghĩa'])}</div>
     </div>
     <div class="solo-input-wrap">
      <input class="solo-input" id="soloInput" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Gõ pinyin của từ này...">
     </div>
     <div class="solo-status" id="soloStatus"></div>
+    <div class="solo-hint-toggles">
+     <button class="btn ${quizShowPinyin?'active-toggle':''}" id="soloTogglePinyinBtn" type="button" title="Hiện hoặc ẩn gợi ý Pinyin">${quizShowPinyin?'🙈 Ẩn Pinyin':'👁 Hiện Pinyin'}</button>
+     <button class="btn ${quizShowMeaning?'active-toggle':''}" id="soloToggleMeaningBtn" type="button" title="Hiện hoặc ẩn gợi ý Nghĩa">${quizShowMeaning?'🙈 Ẩn Nghĩa':'👁 Hiện Nghĩa'}</button>
+    </div>
     <div class="solo-bottom-actions">
-     <button class="btn" id="soloHintBtn" title="Nhấn phím mũi tên Lên (↑) hoặc Xuống (↓) để bật/tắt">💡 ${quizShowHint?'Ẩn gợi ý':'Gợi ý'} (↑/↓)</button>
-     <button class="btn" id="soloSkipBtn">Bỏ qua →</button>
+     <button class="btn" id="soloPrevBtn" type="button" ${quizCursor===0?'disabled':''} title="Về từ trước">↑ Từ trước</button>
+     <button class="btn" id="soloNextBtn" type="button" title="Sang từ tiếp theo">↓ Từ sau</button>
     </div>
    </div>
   </div>
@@ -1416,12 +1448,32 @@ function renderSoloQuiz(items){
   input.focus();
  });
 
- $('soloHintBtn').addEventListener('click',toggleQuizHint);
+ $('soloTogglePinyinBtn').addEventListener('click',()=>{
+  quizShowPinyin=!quizShowPinyin;
+  syncQuizHintUI();
+ });
 
- $('soloSkipBtn').addEventListener('click',()=>{
+ $('soloToggleMeaningBtn').addEventListener('click',()=>{
+  quizShowMeaning=!quizShowMeaning;
+  syncQuizHintUI();
+ });
+
+ $('soloPrevBtn').addEventListener('click',()=>{
+  if(quizCursor>0){
+   clearTimeout(quizAdvanceTimer);
+   quizTransitioning=false;
+   quizShowPinyin=false;
+   quizShowMeaning=false;
+   quizCursor--;
+   renderSoloQuiz(items);
+  }
+ });
+
+ $('soloNextBtn').addEventListener('click',()=>{
   clearTimeout(quizAdvanceTimer);
   quizTransitioning=false;
-  quizShowHint=false;
+  quizShowPinyin=false;
+  quizShowMeaning=false;
   quizCursor++;
   renderSoloQuiz(items);
  });
@@ -1448,7 +1500,8 @@ function renderSoloQuiz(items){
 
    quizAdvanceTimer=setTimeout(()=>{
     quizTransitioning=false;
-    quizShowHint=false;
+    quizShowPinyin=false;
+    quizShowMeaning=false;
     quizCursor++;
     renderSoloQuiz(items);
    },650);
@@ -1478,7 +1531,7 @@ document.addEventListener('keydown',e=>{
  const activeTag=activeEl?.tagName?.toLowerCase();
  const isTyping=(activeTag==='input' || activeTag==='textarea' || activeTag==='select' || activeEl?.isContentEditable);
 
- // Trong chế độ Luyện gõ Pinyin: phím Lên/Xuống luôn bật/tắt gợi ý (kể cả khi đang focus ô nhập)
+ // Trong chế độ Luyện gõ Pinyin: phím Lên/Xuống bật/tắt gợi ý (kể cả khi đang focus ô nhập)
  if(mode==='quiz' && (e.key==='ArrowUp' || e.key==='ArrowDown')){
   e.preventDefault();
   toggleQuizHint();
