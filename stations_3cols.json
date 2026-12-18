@@ -1,0 +1,1535 @@
+[
+  {
+    "stt": 1,
+    "name_station": "CUST 6M SEMIAUTO",
+    "hostname": "221.93",
+    "tem_tai_san": "97435",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 2,
+    "name_station": "CUST 6M SEMIAUTO",
+    "hostname": "239.106",
+    "tem_tai_san": "97414",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 3,
+    "name_station": "CUST 6M SEMIAUTO",
+    "hostname": "239.85",
+    "tem_tai_san": "97456",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 4,
+    "name_station": "CUST 6S SEMIAUTO",
+    "hostname": "20.106",
+    "tem_tai_san": "97455",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 5,
+    "name_station": "CUST 6S SEMIAUTO",
+    "hostname": "247.12",
+    "tem_tai_san": "97350",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 6,
+    "name_station": "CUST 6M SEMIAUTO",
+    "hostname": "247.17",
+    "tem_tai_san": "97462",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 7,
+    "name_station": "CUST 6M SEMI MANUAL",
+    "hostname": "20.200",
+    "tem_tai_san": "97458",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 8,
+    "name_station": "CUST 6M SEMI MANUAL",
+    "hostname": "240.143",
+    "tem_tai_san": "97459",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 9,
+    "name_station": "CUST 6S SEMI MANUAL",
+    "hostname": "205177",
+    "tem_tai_san": "97460",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 10,
+    "name_station": "CUST 6S SEMI MANUAL",
+    "hostname": "21.50",
+    "tem_tai_san": "97461",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 11,
+    "name_station": "CUST",
+    "hostname": "192.8",
+    "tem_tai_san": "NA",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 12,
+    "name_station": "CUST",
+    "hostname": "247.18",
+    "tem_tai_san": "97463",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 13,
+    "name_station": "CUST",
+    "hostname": "180.150",
+    "tem_tai_san": "NA",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 14,
+    "name_station": "CSM JTAG 2 AUTO",
+    "hostname": "NA",
+    "tem_tai_san": "97406",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 15,
+    "name_station": "CSM JTAG 2 AUTO",
+    "hostname": "NA",
+    "tem_tai_san": "97361",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 16,
+    "name_station": "CSM JTAG 2 AUTO",
+    "hostname": "NA",
+    "tem_tai_san": "97362",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 17,
+    "name_station": "CSM JTAG 2 AUTO",
+    "hostname": "NA",
+    "tem_tai_san": "97363",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 18,
+    "name_station": "CSM JTAG 1 AUTO",
+    "hostname": "NA",
+    "tem_tai_san": "97356",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 19,
+    "name_station": "CSM JTAG 1 AUTO",
+    "hostname": "NA",
+    "tem_tai_san": "97357",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 20,
+    "name_station": "CSM JTAG 1 AUTO",
+    "hostname": "NA",
+    "tem_tai_san": "97358",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 21,
+    "name_station": "CSM JTAG 1 AUTO",
+    "hostname": "NA",
+    "tem_tai_san": "97359",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 22,
+    "name_station": "FLEX PCB TEST",
+    "hostname": "NA",
+    "tem_tai_san": "D01305",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 23,
+    "name_station": "6O JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97400",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 24,
+    "name_station": "6O JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97451",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 25,
+    "name_station": "6O JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97351",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 26,
+    "name_station": "6O JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97431",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 27,
+    "name_station": "6O JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97399",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 28,
+    "name_station": "6O JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "C97439",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 29,
+    "name_station": "6O JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "C97453",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 30,
+    "name_station": "6O JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "C92135",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 31,
+    "name_station": "SSD",
+    "hostname": "NA",
+    "tem_tai_san": "D01307",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 32,
+    "name_station": "SSD",
+    "hostname": "NA",
+    "tem_tai_san": "D01308",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 33,
+    "name_station": "SSD",
+    "hostname": "NA",
+    "tem_tai_san": "D01309",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 34,
+    "name_station": "LED",
+    "hostname": "NA",
+    "tem_tai_san": "97445",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 35,
+    "name_station": "LED",
+    "hostname": "NA",
+    "tem_tai_san": "D01306",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 36,
+    "name_station": "MGMT JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97320",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 37,
+    "name_station": "MGMT JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97321",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 38,
+    "name_station": "MGMT JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97322",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 39,
+    "name_station": "MGMT JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97323",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 40,
+    "name_station": "MGMT JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97465",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 41,
+    "name_station": "MGMT JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97466",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 42,
+    "name_station": "MGMT JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97467",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 43,
+    "name_station": "MGMT JTAG",
+    "hostname": "NA",
+    "tem_tai_san": "97468",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 44,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 45,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 46,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 47,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 48,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 49,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "99644",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 50,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "99645",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 51,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "99613",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 52,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "99615",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 53,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 54,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "99652",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 55,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "99653",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 56,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "99646",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 57,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "99647",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 58,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 59,
+    "name_station": "LED 6M",
+    "hostname": "NA",
+    "tem_tai_san": "D04561",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 60,
+    "name_station": "LED 6M",
+    "hostname": "NA",
+    "tem_tai_san": "D04562",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 61,
+    "name_station": "LED 6S",
+    "hostname": "NA",
+    "tem_tai_san": "D04563",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 62,
+    "name_station": "LED 6S",
+    "hostname": "NA",
+    "tem_tai_san": "D04564",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 63,
+    "name_station": "NA",
+    "hostname": "NA",
+    "tem_tai_san": "D04565",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 64,
+    "name_station": "NA",
+    "hostname": "NA",
+    "tem_tai_san": "D04566",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 65,
+    "name_station": "NA",
+    "hostname": "NA",
+    "tem_tai_san": "D04567",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 66,
+    "name_station": "NA",
+    "hostname": "NA",
+    "tem_tai_san": "D04568",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 67,
+    "name_station": "NA",
+    "hostname": "NA",
+    "tem_tai_san": "D04569",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 68,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "D00287",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 69,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "D00288",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 70,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "D00289",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 71,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "D00297",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 72,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "D00291",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 73,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "D00290",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 74,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "D00293",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 75,
+    "name_station": "MGMT FT",
+    "hostname": "NA",
+    "tem_tai_san": "D00298",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 76,
+    "name_station": "CUST-6S-AUTO-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97364",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 77,
+    "name_station": "CUST-6S-AUTO-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97365",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 78,
+    "name_station": "CUST-6S-AUTO-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97366",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 79,
+    "name_station": "CUST-6S-AUTO-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97367",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 80,
+    "name_station": "CUST-6S-AUTO-3",
+    "hostname": "NA",
+    "tem_tai_san": "C97368",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 81,
+    "name_station": "CUST-6S-AUTO-3",
+    "hostname": "NA",
+    "tem_tai_san": "C97369",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 82,
+    "name_station": "CUST-6S-AUTO-3",
+    "hostname": "NA",
+    "tem_tai_san": "C97370",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 83,
+    "name_station": "CUST-6S-AUTO-3",
+    "hostname": "NA",
+    "tem_tai_san": "C97371",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 84,
+    "name_station": "CUST-6M-AUTO-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97372",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 85,
+    "name_station": "CUST-6M-AUTO-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97373",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 86,
+    "name_station": "CUST-6M-AUTO-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97374",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 87,
+    "name_station": "CUST-6M-AUTO-2",
+    "hostname": "NA",
+    "tem_tai_san": "C97375",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 88,
+    "name_station": "CUST-6M-AUTO-2",
+    "hostname": "NA",
+    "tem_tai_san": "C97376",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 89,
+    "name_station": "CUST-6M-AUTO-2",
+    "hostname": "NA",
+    "tem_tai_san": "C97377",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 90,
+    "name_station": "CUST-6M-AUTO-3",
+    "hostname": "NA",
+    "tem_tai_san": "C97378",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 91,
+    "name_station": "CUST-6M-AUTO-3",
+    "hostname": "NA",
+    "tem_tai_san": "C97379",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 92,
+    "name_station": "CUST-6M-AUTO-3",
+    "hostname": "NA",
+    "tem_tai_san": "C97380",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 93,
+    "name_station": "CUST-6S-AUTO-2",
+    "hostname": "NA",
+    "tem_tai_san": "C97381",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 94,
+    "name_station": "CUST-6S-AUTO-2",
+    "hostname": "NA",
+    "tem_tai_san": "C97382",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 95,
+    "name_station": "CUST-6S-AUTO-2",
+    "hostname": "NA",
+    "tem_tai_san": "C97383",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 96,
+    "name_station": "CUST-6S-AUTO-2",
+    "hostname": "NA",
+    "tem_tai_san": "C97384",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 97,
+    "name_station": "CUST-6S-AUTO-4",
+    "hostname": "NA",
+    "tem_tai_san": "C97385",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 98,
+    "name_station": "CUST-6S-AUTO-4",
+    "hostname": "NA",
+    "tem_tai_san": "C97386",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 99,
+    "name_station": "CUST-6S-AUTO-4",
+    "hostname": "NA",
+    "tem_tai_san": "C97387",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 100,
+    "name_station": "CUST-6S-AUTO-4",
+    "hostname": "NA",
+    "tem_tai_san": "C97388",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 101,
+    "name_station": "CUST-6S-AUTO-5",
+    "hostname": "NA",
+    "tem_tai_san": "C97389",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 102,
+    "name_station": "CUST-6S-AUTO-5",
+    "hostname": "NA",
+    "tem_tai_san": "C97390",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 103,
+    "name_station": "CUST-6S-AUTO-5",
+    "hostname": "NA",
+    "tem_tai_san": "C97391",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 104,
+    "name_station": "CUST-6S-AUTO-5",
+    "hostname": "NA",
+    "tem_tai_san": "C97392",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 105,
+    "name_station": "CUST-6S-AUTO-6",
+    "hostname": "NA",
+    "tem_tai_san": "C97393",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 106,
+    "name_station": "CUST-6S-AUTO-6",
+    "hostname": "NA",
+    "tem_tai_san": "C97394",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 107,
+    "name_station": "CUST-6S-AUTO-6",
+    "hostname": "NA",
+    "tem_tai_san": "C97395",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 108,
+    "name_station": "CUST-6S-AUTO-6",
+    "hostname": "NA",
+    "tem_tai_san": "C97396",
+    "sheet": "OUT_SIDE_CLEAN_ROOM"
+  },
+  {
+    "stt": 109,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04577",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 110,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04578",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 111,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04579",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 112,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04580",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 113,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04581",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 114,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04582",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 115,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04583",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 116,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04584",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 117,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04585",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 118,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04586",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 119,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04587",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 120,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04588",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 121,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04593",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 122,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04594",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 123,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04595",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 124,
+    "name_station": "6M CSM FT",
+    "hostname": "NA",
+    "tem_tai_san": "D04596",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 125,
+    "name_station": "6M 6S CSM AOT",
+    "hostname": "NA",
+    "tem_tai_san": "D04597",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 126,
+    "name_station": "6M 6S CSM AOT",
+    "hostname": "NA",
+    "tem_tai_san": "D04598",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 127,
+    "name_station": "6M 6S CSM AOT",
+    "hostname": "NA",
+    "tem_tai_san": "D04599",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 128,
+    "name_station": "6M 6S CSM AOT",
+    "hostname": "NA",
+    "tem_tai_san": "C97430",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 129,
+    "name_station": "6M 6S CSM AOT",
+    "hostname": "NA",
+    "tem_tai_san": "D04589",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 130,
+    "name_station": "6M 6S CSM AOT",
+    "hostname": "NA",
+    "tem_tai_san": "D04590",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 131,
+    "name_station": "6M 6S CSM AOT",
+    "hostname": "NA",
+    "tem_tai_san": "D04591",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 132,
+    "name_station": "6M 6S CSM AOT",
+    "hostname": "NA",
+    "tem_tai_san": "D04592",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 133,
+    "name_station": "6O AOT",
+    "hostname": "NA",
+    "tem_tai_san": "C99621",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 134,
+    "name_station": "6O AOT",
+    "hostname": "NA",
+    "tem_tai_san": "C99622",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 135,
+    "name_station": "6O AOT",
+    "hostname": "NA",
+    "tem_tai_san": "C99614",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 136,
+    "name_station": "6O FT",
+    "hostname": "NA",
+    "tem_tai_san": "C99615",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 137,
+    "name_station": "6O FT",
+    "hostname": "NA",
+    "tem_tai_san": "C97443",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 138,
+    "name_station": "6O FT",
+    "hostname": "NA",
+    "tem_tai_san": "C99649",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 139,
+    "name_station": "6O FT",
+    "hostname": "NA",
+    "tem_tai_san": "C97423",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 140,
+    "name_station": "6O FT",
+    "hostname": "NA",
+    "tem_tai_san": "C97444",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 141,
+    "name_station": "6O FT",
+    "hostname": "NA",
+    "tem_tai_san": "C97440",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 142,
+    "name_station": "6O FT",
+    "hostname": "NA",
+    "tem_tai_san": "C97438",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 143,
+    "name_station": "6O FT",
+    "hostname": "NA",
+    "tem_tai_san": "C97425",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 144,
+    "name_station": "6O CUST",
+    "hostname": "NA",
+    "tem_tai_san": "C99616",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 145,
+    "name_station": "6O CUST",
+    "hostname": "NA",
+    "tem_tai_san": "C99617",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 146,
+    "name_station": "6O CUST",
+    "hostname": "NA",
+    "tem_tai_san": "C99618",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 147,
+    "name_station": "6O CUST",
+    "hostname": "NA",
+    "tem_tai_san": "C99619",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 148,
+    "name_station": "6O CUST",
+    "hostname": "NA",
+    "tem_tai_san": "C99620",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 149,
+    "name_station": "6O CUST",
+    "hostname": "NA",
+    "tem_tai_san": "C97403",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 150,
+    "name_station": "6O CUST",
+    "hostname": "NA",
+    "tem_tai_san": "C97422",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 151,
+    "name_station": "NA",
+    "hostname": "239.52",
+    "tem_tai_san": "C97417",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 152,
+    "name_station": "NA",
+    "hostname": "238.22",
+    "tem_tai_san": "D04571",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 153,
+    "name_station": "NA",
+    "hostname": "240.152",
+    "tem_tai_san": "C97452",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 154,
+    "name_station": "NA",
+    "hostname": "6558 37-0289",
+    "tem_tai_san": "C97405",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 155,
+    "name_station": "NA",
+    "hostname": "20.205",
+    "tem_tai_san": "C97404",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 156,
+    "name_station": "NA",
+    "hostname": "242.53",
+    "tem_tai_san": "D04512",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 157,
+    "name_station": "NA",
+    "hostname": "242.52",
+    "tem_tai_san": "D04573",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 158,
+    "name_station": "NA",
+    "hostname": "242.55",
+    "tem_tai_san": "C97402",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 159,
+    "name_station": "NA",
+    "hostname": "0401 37-0004",
+    "tem_tai_san": "D04574",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 160,
+    "name_station": "NA",
+    "hostname": "221.92",
+    "tem_tai_san": "C97434",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 161,
+    "name_station": "NA",
+    "hostname": "221.89",
+    "tem_tai_san": "C97436",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 162,
+    "name_station": "NA",
+    "hostname": "240.155",
+    "tem_tai_san": "D04575",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 163,
+    "name_station": "NA",
+    "hostname": "221.74",
+    "tem_tai_san": "C97426",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 164,
+    "name_station": "NA",
+    "hostname": "229.226",
+    "tem_tai_san": "C97398",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 165,
+    "name_station": "NA",
+    "hostname": "180.152",
+    "tem_tai_san": "C99608",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 166,
+    "name_station": "NA",
+    "hostname": "180.154",
+    "tem_tai_san": "C99611",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 167,
+    "name_station": "NA",
+    "hostname": "229.219",
+    "tem_tai_san": "C97419",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 168,
+    "name_station": "NA",
+    "hostname": "180.145",
+    "tem_tai_san": "C99610",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 169,
+    "name_station": "NA",
+    "hostname": "180.157",
+    "tem_tai_san": "C99605",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 170,
+    "name_station": "NA",
+    "hostname": "221.87",
+    "tem_tai_san": "C97_42 (1 OR 4)",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 171,
+    "name_station": "NA",
+    "hostname": "205.213",
+    "tem_tai_san": "D04576",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 172,
+    "name_station": "CSM JTAG CH6",
+    "hostname": "NA",
+    "tem_tai_san": "C97408",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 173,
+    "name_station": "CSM JTAG CH6",
+    "hostname": "NA",
+    "tem_tai_san": "C97409",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 174,
+    "name_station": "CSM JTAG CH6",
+    "hostname": "NA",
+    "tem_tai_san": "C97410",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 175,
+    "name_station": "CSM JTAG CH6",
+    "hostname": "NA",
+    "tem_tai_san": "C97411",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 176,
+    "name_station": "CSM JTAG CH6",
+    "hostname": "NA",
+    "tem_tai_san": "C99636",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 177,
+    "name_station": "CSM JTAG CH6",
+    "hostname": "NA",
+    "tem_tai_san": "C99637",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 178,
+    "name_station": "CSM JTAG CH6",
+    "hostname": "NA",
+    "tem_tai_san": "C99644",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 179,
+    "name_station": "CSM JTAG CH6",
+    "hostname": "NA",
+    "tem_tai_san": "C97451",
+    "sheet": "CR1"
+  },
+  {
+    "stt": 180,
+    "name_station": "SYSTEM FT 6S-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97324",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 181,
+    "name_station": "SYSTEM FT 6S-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97325",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 182,
+    "name_station": "SYSTEM FT 6S-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97326",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 183,
+    "name_station": "SYSTEM FT 6S-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97327",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 184,
+    "name_station": "SYSTEM FT 6S-2",
+    "hostname": "NA",
+    "tem_tai_san": "C97328",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 185,
+    "name_station": "SYSTEM FT 6S-2",
+    "hostname": "NA",
+    "tem_tai_san": "C97329",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 186,
+    "name_station": "SYSTEM FT 6S-2",
+    "hostname": "NA",
+    "tem_tai_san": "C97330",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 187,
+    "name_station": "SYSTEM FT 6S-2",
+    "hostname": "NA",
+    "tem_tai_san": "C97331",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 188,
+    "name_station": "SYSTEM FT 6M-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97332",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 189,
+    "name_station": "SYSTEM FT 6M-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97333",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 190,
+    "name_station": "SYSTEM FT 6M-1",
+    "hostname": "NA",
+    "tem_tai_san": "C97334",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 191,
+    "name_station": "TRẠM ĐEN",
+    "hostname": "NA",
+    "tem_tai_san": "C97407",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 192,
+    "name_station": "TRẠM ĐEN",
+    "hostname": "NA",
+    "tem_tai_san": "C97421",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 193,
+    "name_station": "CSM AOT 6M",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 194,
+    "name_station": "CSM AOT 6M",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 195,
+    "name_station": "CSM AOT 6M",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 196,
+    "name_station": "CSM AOT 6S",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 197,
+    "name_station": "CSM AOT 6S",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 198,
+    "name_station": "CSM AOT 6S",
+    "hostname": "NA",
+    "tem_tai_san": "NA",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 199,
+    "name_station": "FT SEMI AUTO",
+    "hostname": "180.142",
+    "tem_tai_san": "C99604",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 200,
+    "name_station": "FT MANUAL",
+    "hostname": "221.077",
+    "tem_tai_san": "C97433",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 201,
+    "name_station": "CSM FT - 1",
+    "hostname": "NA",
+    "tem_tai_san": "C97427",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 202,
+    "name_station": "CSM FT - 1",
+    "hostname": "NA",
+    "tem_tai_san": "C97338",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 203,
+    "name_station": "CSM FT - 1",
+    "hostname": "NA",
+    "tem_tai_san": "C97339",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 204,
+    "name_station": "CSM FT - 1",
+    "hostname": "NA",
+    "tem_tai_san": "C97340",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 205,
+    "name_station": "CSM FT - 1",
+    "hostname": "NA",
+    "tem_tai_san": "C97341",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 206,
+    "name_station": "CSM FT - 2",
+    "hostname": "NA",
+    "tem_tai_san": "C97428",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 207,
+    "name_station": "CSM FT - 2",
+    "hostname": "NA",
+    "tem_tai_san": "C97342",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 208,
+    "name_station": "CSM FT - 2",
+    "hostname": "NA",
+    "tem_tai_san": "C97343",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 209,
+    "name_station": "CSM FT - 2",
+    "hostname": "NA",
+    "tem_tai_san": "D00292",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 210,
+    "name_station": "CSM FT - 3",
+    "hostname": "NA",
+    "tem_tai_san": "C97429",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 211,
+    "name_station": "CSM FT - 3",
+    "hostname": "NA",
+    "tem_tai_san": "C97346",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 212,
+    "name_station": "CSM FT - 3",
+    "hostname": "NA",
+    "tem_tai_san": "C97347",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 213,
+    "name_station": "CSM FT - 3",
+    "hostname": "NA",
+    "tem_tai_san": "C97348",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 214,
+    "name_station": "CSM FT - 3",
+    "hostname": "NA",
+    "tem_tai_san": "C97349",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 215,
+    "name_station": "CSM FT - 4",
+    "hostname": "NA",
+    "tem_tai_san": "C97424",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 216,
+    "name_station": "CSM FT - 4",
+    "hostname": "NA",
+    "tem_tai_san": "C97353",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 217,
+    "name_station": "CSM FT - 4",
+    "hostname": "NA",
+    "tem_tai_san": "C97354",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 218,
+    "name_station": "CSM FT - 4",
+    "hostname": "NA",
+    "tem_tai_san": "C97355",
+    "sheet": "CR2"
+  },
+  {
+    "stt": 219,
+    "name_station": "CSM FT - 4",
+    "hostname": "NA",
+    "tem_tai_san": "C97356",
+    "sheet": "CR2"
+  }
+]

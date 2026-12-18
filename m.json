@@ -1,0 +1,6967 @@
+[
+  {
+    "id": 1,
+    "tu_vung": "爱",
+    "pinyin_tu_vung": "ài",
+    "nghia_tu_vung": "yêu",
+    "cau_di_kem": "我爱妈妈。",
+    "pinyin_cau_di_kem": "Wǒ ài māma.",
+    "nghia_cau_di_kem": "Tôi yêu mẹ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "爱",
+      "妈妈"
+    ]
+  },
+  {
+    "id": 2,
+    "tu_vung": "爱好",
+    "pinyin_tu_vung": "àihào",
+    "nghia_tu_vung": "sở thích",
+    "cau_di_kem": "他的爱好是看书。",
+    "pinyin_cau_di_kem": "Tā de àihào shì kànshū.",
+    "nghia_cau_di_kem": "Sở thích của anh ấy là đọc sách.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "的",
+      "爱好",
+      "是",
+      "看书"
+    ]
+  },
+  {
+    "id": 3,
+    "tu_vung": "八",
+    "pinyin_tu_vung": "bā",
+    "nghia_tu_vung": "số tám (8)",
+    "cau_di_kem": "他八岁了。",
+    "pinyin_cau_di_kem": "Tā bā suì le.",
+    "nghia_cau_di_kem": "Cậu bé tám tuổi rồi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "八",
+      "岁",
+      "了"
+    ]
+  },
+  {
+    "id": 4,
+    "tu_vung": "爸爸",
+    "pinyin_tu_vung": "bàba",
+    "nghia_tu_vung": "bố, ba",
+    "cau_di_kem": "我爸爸是医生。",
+    "pinyin_cau_di_kem": "Wǒ bàba shì yīshēng.",
+    "nghia_cau_di_kem": "Bố tôi là bác sĩ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "爸爸",
+      "是",
+      "医生"
+    ]
+  },
+  {
+    "id": 5,
+    "tu_vung": "吧",
+    "pinyin_tu_vung": "ba",
+    "nghia_tu_vung": "nhé, đi (trợ từ)",
+    "cau_di_kem": "我们明天去图书馆吧。",
+    "pinyin_cau_di_kem": "Wǒmen míngtiān qù túshūguǎn ba.",
+    "nghia_cau_di_kem": "Ngày mai chúng ta đi thư viện nhé.",
+    "danh_sach_tu_trong_cau": [
+      "我们",
+      "明天",
+      "去",
+      "图书馆",
+      "吧"
+    ]
+  },
+  {
+    "id": 6,
+    "tu_vung": "白",
+    "pinyin_tu_vung": "bái",
+    "nghia_tu_vung": "màu trắng",
+    "cau_di_kem": "我今天穿白裙子。",
+    "pinyin_cau_di_kem": "Wǒ jīntiān chuān bái qúnzi.",
+    "nghia_cau_di_kem": "Hôm nay tôi mặc váy trắng.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "今天",
+      "穿",
+      "白",
+      "裙子"
+    ]
+  },
+  {
+    "id": 7,
+    "tu_vung": "白天",
+    "pinyin_tu_vung": "báitiān",
+    "nghia_tu_vung": "ban ngày",
+    "cau_di_kem": "这里白天很热。",
+    "pinyin_cau_di_kem": "Zhèlǐ báitiān hěn rè.",
+    "nghia_cau_di_kem": "Ban ngày ở đây rất nóng.",
+    "danh_sach_tu_trong_cau": [
+      "这里",
+      "白天",
+      "很",
+      "热"
+    ]
+  },
+  {
+    "id": 8,
+    "tu_vung": "百",
+    "pinyin_tu_vung": "bǎi",
+    "nghia_tu_vung": "một trăm (100)",
+    "cau_di_kem": "我们班有一百个学生。",
+    "pinyin_cau_di_kem": "Wǒmen bān yǒu yībǎi gè xuésheng.",
+    "nghia_cau_di_kem": "Lớp chúng tôi có một trăm học sinh.",
+    "danh_sach_tu_trong_cau": [
+      "我们",
+      "班",
+      "有",
+      "一",
+      "百",
+      "个",
+      "学生"
+    ]
+  },
+  {
+    "id": 9,
+    "tu_vung": "半",
+    "pinyin_tu_vung": "bàn",
+    "nghia_tu_vung": "một nửa, rưỡi",
+    "cau_di_kem": "吃了半个苹果。",
+    "pinyin_cau_di_kem": "Chī le bàn gè píngguǒ.",
+    "nghia_cau_di_kem": "Đã ăn nửa quả táo.",
+    "danh_sach_tu_trong_cau": [
+      "吃",
+      "了",
+      "半",
+      "个",
+      "苹果"
+    ]
+  },
+  {
+    "id": 10,
+    "tu_vung": "半年",
+    "pinyin_tu_vung": "bànnián",
+    "nghia_tu_vung": "nửa năm",
+    "cau_di_kem": "我已经学中文半年了。",
+    "pinyin_cau_di_kem": "Wǒ yǐjīng xué Zhōngwén bànnián le.",
+    "nghia_cau_di_kem": "Tôi đã học tiếng Trung được nửa năm rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "已经",
+      "学",
+      "中文",
+      "半年",
+      "了"
+    ]
+  },
+  {
+    "id": 11,
+    "tu_vung": "半天",
+    "pinyin_tu_vung": "bàntiān",
+    "nghia_tu_vung": "nửa ngày, hồi lâu",
+    "cau_di_kem": "我想了半天还没想出来。",
+    "pinyin_cau_di_kem": "Wǒ xiǎng le bàntiān hái méi xiǎng chūlái.",
+    "nghia_cau_di_kem": "Tôi nghĩ mãi nửa ngày vẫn chưa nghĩ ra.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "想",
+      "了",
+      "半天",
+      "还",
+      "没",
+      "想出来"
+    ]
+  },
+  {
+    "id": 12,
+    "tu_vung": "帮",
+    "pinyin_tu_vung": "bāng",
+    "nghia_tu_vung": "giúp đỡ",
+    "cau_di_kem": "能不能帮我买点东西？",
+    "pinyin_cau_di_kem": "Néng bu néng bāng wǒ mǎi diǎn dōngxi?",
+    "nghia_cau_di_kem": "Có thể giúp tôi mua chút đồ được không?",
+    "danh_sach_tu_trong_cau": [
+      "能",
+      "不",
+      "能",
+      "帮",
+      "我",
+      "买",
+      "点",
+      "东西"
+    ]
+  },
+  {
+    "id": 13,
+    "tu_vung": "帮忙",
+    "pinyin_tu_vung": "bāngmáng",
+    "nghia_tu_vung": "giúp đỡ (ly hợp)",
+    "cau_di_kem": "你需要我帮忙吗？",
+    "pinyin_cau_di_kem": "Nǐ xūyào wǒ bāngmáng ma?",
+    "nghia_cau_di_kem": "Bạn có cần tôi giúp đỡ không?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "需要",
+      "我",
+      "帮忙",
+      "吗"
+    ]
+  },
+  {
+    "id": 14,
+    "tu_vung": "包",
+    "pinyin_tu_vung": "bāo",
+    "nghia_tu_vung": "cái túi, cặp",
+    "cau_di_kem": "这是我的包。",
+    "pinyin_cau_di_kem": "Zhè shì wǒ de bāo.",
+    "nghia_cau_di_kem": "Đây là túi của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "是",
+      "我",
+      "的",
+      "包"
+    ]
+  },
+  {
+    "id": 15,
+    "tu_vung": "包子",
+    "pinyin_tu_vung": "bāozi",
+    "nghia_tu_vung": "bánh bao",
+    "cau_di_kem": "我女儿很喜欢吃包子。",
+    "pinyin_cau_di_kem": "Wǒ nǚ'ér hěn xǐhuan chī bāozi.",
+    "nghia_cau_di_kem": "Con gái tôi rất thích ăn bánh bao.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "女儿",
+      "很",
+      "喜欢",
+      "吃",
+      "包子"
+    ]
+  },
+  {
+    "id": 16,
+    "tu_vung": "杯",
+    "pinyin_tu_vung": "bēi",
+    "nghia_tu_vung": "cốc, ly (lượng từ)",
+    "cau_di_kem": "请给我一杯咖啡。",
+    "pinyin_cau_di_kem": "Qǐng gěi wǒ yī bēi kāfēi.",
+    "nghia_cau_di_kem": "Làm ơn cho tôi một ly cà phê.",
+    "danh_sach_tu_trong_cau": [
+      "请",
+      "给",
+      "我",
+      "一",
+      "杯",
+      "咖啡"
+    ]
+  },
+  {
+    "id": 17,
+    "tu_vung": "杯子",
+    "pinyin_tu_vung": "bēizi",
+    "nghia_tu_vung": "cái cốc, cái ly",
+    "cau_di_kem": "这个杯子真好看。",
+    "pinyin_cau_di_kem": "Zhège bēizi zhēn hǎokàn.",
+    "nghia_cau_di_kem": "Cái cốc này đẹp thật đấy.",
+    "danh_sach_tu_trong_cau": [
+      "这个",
+      "杯子",
+      "真",
+      "好看"
+    ]
+  },
+  {
+    "id": 18,
+    "tu_vung": "北边",
+    "pinyin_tu_vung": "běibiān",
+    "nghia_tu_vung": "phía bắc",
+    "cau_di_kem": "超市在图书馆的北边。",
+    "pinyin_cau_di_kem": "Chāoshì zài túshūguǎn de běibiān.",
+    "nghia_cau_di_kem": "Siêu thị ở phía bắc của thư viện.",
+    "danh_sach_tu_trong_cau": [
+      "超市",
+      "在",
+      "图书馆",
+      "的",
+      "北边"
+    ]
+  },
+  {
+    "id": 19,
+    "tu_vung": "本",
+    "pinyin_tu_vung": "běn",
+    "nghia_tu_vung": "quyển, cuốn (lượng từ)",
+    "cau_di_kem": "这本书是我的。",
+    "pinyin_cau_di_kem": "Zhè běn shū shì wǒ de.",
+    "nghia_cau_di_kem": "Quyển sách này là của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "本",
+      "书",
+      "是",
+      "我",
+      "的"
+    ]
+  },
+  {
+    "id": 20,
+    "tu_vung": "本子",
+    "pinyin_tu_vung": "běnzi",
+    "nghia_tu_vung": "quyển vở",
+    "cau_di_kem": "我想买两个本子。",
+    "pinyin_cau_di_kem": "Wǒ xiǎng mǎi liǎng gè běnzi.",
+    "nghia_cau_di_kem": "Tôi muốn mua hai quyển vở.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "想",
+      "买",
+      "两",
+      "个",
+      "本子"
+    ]
+  },
+  {
+    "id": 21,
+    "tu_vung": "比",
+    "pinyin_tu_vung": "bǐ",
+    "nghia_tu_vung": "so với",
+    "cau_di_kem": "我比他大一岁。",
+    "pinyin_cau_di_kem": "Wǒ bǐ tā dà yī suì.",
+    "nghia_cau_di_kem": "Tôi lớn hơn anh ấy một tuổi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "比",
+      "他",
+      "大",
+      "一",
+      "岁"
+    ]
+  },
+  {
+    "id": 22,
+    "tu_vung": "别",
+    "pinyin_tu_vung": "bié",
+    "nghia_tu_vung": "đừng",
+    "cau_di_kem": "你别说了。",
+    "pinyin_cau_di_kem": "Nǐ bié shuō le.",
+    "nghia_cau_di_kem": "Bạn đừng nói nữa.",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "别",
+      "说",
+      "了"
+    ]
+  },
+  {
+    "id": 23,
+    "tu_vung": "别的",
+    "pinyin_tu_vung": "biéde",
+    "nghia_tu_vung": "khác, cái khác",
+    "cau_di_kem": "这件衣服还有别的颜色吗？",
+    "pinyin_cau_di_kem": "Zhè jiàn yīfu hái yǒu biéde yánsè ma?",
+    "nghia_cau_di_kem": "Bộ quần áo này còn màu khác không?",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "件",
+      "衣服",
+      "还",
+      "有",
+      "别的",
+      "颜色",
+      "吗"
+    ]
+  },
+  {
+    "id": 24,
+    "tu_vung": "病",
+    "pinyin_tu_vung": "bìng",
+    "nghia_tu_vung": "bệnh, ốm",
+    "cau_di_kem": "他说他病了，今天不能上课。",
+    "pinyin_cau_di_kem": "Tā shuō tā bìng le, jīntiān bù néng shàngkè.",
+    "nghia_cau_di_kem": "Anh ấy nói anh ấy ốm rồi, hôm nay không đi học được.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "说",
+      "他",
+      "病",
+      "了",
+      "今天",
+      "不能",
+      "上课"
+    ]
+  },
+  {
+    "id": 25,
+    "tu_vung": "病人",
+    "pinyin_tu_vung": "bìngrén",
+    "nghia_tu_vung": "bệnh nhân",
+    "cau_di_kem": "医院里有很多病人。",
+    "pinyin_cau_di_kem": "Yīyuàn lǐ yǒu hěn duō bìngrén.",
+    "nghia_cau_di_kem": "Trong bệnh viện có rất nhiều bệnh nhân.",
+    "danh_sach_tu_trong_cau": [
+      "医院",
+      "里",
+      "有",
+      "很",
+      "多",
+      "病人"
+    ]
+  },
+  {
+    "id": 26,
+    "tu_vung": "不对",
+    "pinyin_tu_vung": "bùduì",
+    "nghia_tu_vung": "không đúng",
+    "cau_di_kem": "这题你做得不对。",
+    "pinyin_cau_di_kem": "Zhè tí nǐ zuò de bùduì.",
+    "nghia_cau_di_kem": "Câu này bạn làm không đúng rồi.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "题",
+      "你",
+      "做",
+      "得",
+      "不对"
+    ]
+  },
+  {
+    "id": 27,
+    "tu_vung": "不客气",
+    "pinyin_tu_vung": "bù kèqi",
+    "nghia_tu_vung": "không có gì",
+    "cau_di_kem": "谢谢你，不客气。",
+    "pinyin_cau_di_kem": "Xièxie nǐ, bù kèqi.",
+    "nghia_cau_di_kem": "Cảm ơn bạn, không có gì.",
+    "danh_sach_tu_trong_cau": [
+      "谢谢",
+      "你",
+      "不客气"
+    ]
+  },
+  {
+    "id": 28,
+    "tu_vung": "菜",
+    "pinyin_tu_vung": "cài",
+    "nghia_tu_vung": "món ăn, rau",
+    "cau_di_kem": "他喜欢吃中国菜。",
+    "pinyin_cau_di_kem": "Tā xǐhuan chī Zhōngguó cài.",
+    "nghia_cau_di_kem": "Anh ấy thích ăn món ăn Trung Quốc.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "喜欢",
+      "吃",
+      "中国",
+      "菜"
+    ]
+  },
+  {
+    "id": 29,
+    "tu_vung": "差",
+    "pinyin_tu_vung": "chà",
+    "nghia_tu_vung": "kém, tệ",
+    "cau_di_kem": "刚来中国的时候，我的汉语很差。",
+    "pinyin_cau_di_kem": "Gāng lái Zhōngguó de shíhou, wǒ de Hànyǔ hěn chà.",
+    "nghia_cau_di_kem": "Lúc mới đến Trung Quốc, tiếng Trung của tôi rất kém.",
+    "danh_sach_tu_trong_cau": [
+      "刚",
+      "来",
+      "中国",
+      "的",
+      "时候",
+      "我",
+      "的",
+      "汉语",
+      "很",
+      "差"
+    ]
+  },
+  {
+    "id": 30,
+    "tu_vung": "茶",
+    "pinyin_tu_vung": "chá",
+    "nghia_tu_vung": "trà",
+    "cau_di_kem": "爷爷喜欢喝茶。",
+    "pinyin_cau_di_kem": "Yéye xǐhuan hē chá.",
+    "nghia_cau_di_kem": "Ông nội thích uống trà.",
+    "danh_sach_tu_trong_cau": [
+      "爷爷",
+      "喜欢",
+      "喝",
+      "茶"
+    ]
+  },
+  {
+    "id": 31,
+    "tu_vung": "常",
+    "pinyin_tu_vung": "cháng",
+    "nghia_tu_vung": "thường, hay",
+    "cau_di_kem": "我常去书店买书。",
+    "pinyin_cau_di_kem": "Wǒ cháng qù shūdiàn mǎi shū.",
+    "nghia_cau_di_kem": "Tôi thường đến hiệu sách mua sách.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "常",
+      "去",
+      "书店",
+      "买",
+      "书"
+    ]
+  },
+  {
+    "id": 32,
+    "tu_vung": "常常",
+    "pinyin_tu_vung": "chángcháng",
+    "nghia_tu_vung": "thường xuyên",
+    "cau_di_kem": "他常常来我家玩。",
+    "pinyin_cau_di_kem": "Tā chángcháng lái wǒ jiā wán.",
+    "nghia_cau_di_kem": "Anh ấy thường xuyên đến nhà tôi chơi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "常常",
+      "来",
+      "我",
+      "家",
+      "玩"
+    ]
+  },
+  {
+    "id": 33,
+    "tu_vung": "唱",
+    "pinyin_tu_vung": "chàng",
+    "nghia_tu_vung": "hát",
+    "cau_di_kem": "他喜欢唱中文歌。",
+    "pinyin_cau_di_kem": "Tā xǐhuan chàng Zhōngwén gē.",
+    "nghia_cau_di_kem": "Anh ấy thích hát nhạc tiếng Trung.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "喜欢",
+      "唱",
+      "中文",
+      "歌"
+    ]
+  },
+  {
+    "id": 34,
+    "tu_vung": "唱歌",
+    "pinyin_tu_vung": "chànggē",
+    "nghia_tu_vung": "hát, ca hát",
+    "cau_di_kem": "我妈妈很喜欢唱歌。",
+    "pinyin_cau_di_kem": "Wǒ māma hěn xǐhuan chànggē.",
+    "nghia_cau_di_kem": "Mẹ tôi rất thích ca hát.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "妈妈",
+      "很",
+      "喜欢",
+      "唱歌"
+    ]
+  },
+  {
+    "id": 35,
+    "tu_vung": "车",
+    "pinyin_tu_vung": "chē",
+    "nghia_tu_vung": "xe",
+    "cau_di_kem": "我家有一辆红色的车。",
+    "pinyin_cau_di_kem": "Wǒ jiā yǒu yī liàng hóngsè de chē.",
+    "nghia_cau_di_kem": "Nhà tôi có một chiếc xe màu đỏ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "家",
+      "有",
+      "一",
+      "辆",
+      "红色",
+      "的",
+      "车"
+    ]
+  },
+  {
+    "id": 36,
+    "tu_vung": "车票",
+    "pinyin_tu_vung": "chēpiào",
+    "nghia_tu_vung": "vé xe",
+    "cau_di_kem": "我有两张车票。",
+    "pinyin_cau_di_kem": "Wǒ yǒu liǎng zhāng chēpiào.",
+    "nghia_cau_di_kem": "Tôi có hai tấm vé xe.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "有",
+      "两",
+      "张",
+      "车票"
+    ]
+  },
+  {
+    "id": 37,
+    "tu_vung": "车上",
+    "pinyin_tu_vung": "chēshàng",
+    "nghia_tu_vung": "trên xe",
+    "cau_di_kem": "车上的人太多了。",
+    "pinyin_cau_di_kem": "Chēshàng de rén tài duō le.",
+    "nghia_cau_di_kem": "Người trên xe đông quá rồi.",
+    "danh_sach_tu_trong_cau": [
+      "车上",
+      "的",
+      "人",
+      "太",
+      "多",
+      "了"
+    ]
+  },
+  {
+    "id": 38,
+    "tu_vung": "车站",
+    "pinyin_tu_vung": "chēzhàn",
+    "nghia_tu_vung": "bến xe, nhà ga",
+    "cau_di_kem": "请问车站在哪？",
+    "pinyin_cau_di_kem": "Qǐngwèn chēzhàn zài nǎ?",
+    "nghia_cau_di_kem": "Xin hỏi bến xe ở đâu?",
+    "danh_sach_tu_trong_cau": [
+      "请问",
+      "车站",
+      "在",
+      "哪"
+    ]
+  },
+  {
+    "id": 39,
+    "tu_vung": "吃饭",
+    "pinyin_tu_vung": "chīfàn",
+    "nghia_tu_vung": "ăn cơm",
+    "cau_di_kem": "你吃饭了没？",
+    "pinyin_cau_di_kem": "Nǐ chīfàn le méi?",
+    "nghia_cau_di_kem": "Bạn ăn cơm chưa?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "吃饭",
+      "了",
+      "没"
+    ]
+  },
+  {
+    "id": 40,
+    "tu_vung": "出门",
+    "pinyin_tu_vung": "chūmén",
+    "nghia_tu_vung": "ra ngoài, ra khỏi nhà",
+    "cau_di_kem": "他早上六点就出门了。",
+    "pinyin_cau_di_kem": "Tā zǎoshang liù diǎn jiù chūmén le.",
+    "nghia_cau_di_kem": "Anh ấy 6 giờ sáng đã ra khỏi nhà rồi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "早上",
+      "六",
+      "点",
+      "就",
+      "出门",
+      "了"
+    ]
+  },
+  {
+    "id": 41,
+    "tu_vung": "出来",
+    "pinyin_tu_vung": "chūlái",
+    "nghia_tu_vung": "đi ra, ló ra",
+    "cau_di_kem": "太阳出来了。",
+    "pinyin_cau_di_kem": "Tàiyáng chūlái le.",
+    "nghia_cau_di_kem": "Mặt trời mọc (ló ra) rồi.",
+    "danh_sach_tu_trong_cau": [
+      "太阳",
+      "出来",
+      "了"
+    ]
+  },
+  {
+    "id": 42,
+    "tu_vung": "出去",
+    "pinyin_tu_vung": "chūqù",
+    "nghia_tu_vung": "đi ra ngoài",
+    "cau_di_kem": "我每天晚上都出去跑步。",
+    "pinyin_cau_di_kem": "Wǒ měitiān wǎnshang dōu chūqù pǎobù.",
+    "nghia_cau_di_kem": "Tối nào tôi cũng ra ngoài chạy bộ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "每天",
+      "晚上",
+      "都",
+      "出去",
+      "跑步"
+    ]
+  },
+  {
+    "id": 43,
+    "tu_vung": "穿",
+    "pinyin_tu_vung": "chuān",
+    "nghia_tu_vung": "mặc",
+    "cau_di_kem": "他喜欢穿黑色的衣服。",
+    "pinyin_cau_di_kem": "Tā xǐhuan chuān hēisè de yīfu.",
+    "nghia_cau_di_kem": "Anh ấy thích mặc quần áo màu đen.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "喜欢",
+      "穿",
+      "黑色",
+      "的",
+      "衣服"
+    ]
+  },
+  {
+    "id": 44,
+    "tu_vung": "床",
+    "pinyin_tu_vung": "chuáng",
+    "nghia_tu_vung": "cái giường",
+    "cau_di_kem": "他躺在床上看书。",
+    "pinyin_cau_di_kem": "Tā tǎng zài chuángshang kànshū.",
+    "nghia_cau_di_kem": "Anh ấy nằm trên giường đọc sách.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "躺",
+      "在",
+      "床上",
+      "看书"
+    ]
+  },
+  {
+    "id": 45,
+    "tu_vung": "次",
+    "pinyin_tu_vung": "cì",
+    "nghia_tu_vung": "lần",
+    "cau_di_kem": "这部电影我看好几次了。",
+    "pinyin_cau_di_kem": "Zhè bù diànyǐng wǒ kàn hǎo jǐ cì le.",
+    "nghia_cau_di_kem": "Bộ phim này tôi xem mấy lần rồi.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "部",
+      "电影",
+      "我",
+      "看",
+      "好几",
+      "次",
+      "了"
+    ]
+  },
+  {
+    "id": 46,
+    "tu_vung": "从",
+    "pinyin_tu_vung": "cóng",
+    "nghia_tu_vung": "từ",
+    "cau_di_kem": "我从小就喜欢游泳。",
+    "pinyin_cau_di_kem": "Wǒ cóng xiǎo jiù xǐhuan yóuyǒng.",
+    "nghia_cau_di_kem": "Tôi từ nhỏ đã thích bơi lội.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "从",
+      "小",
+      "就",
+      "喜欢",
+      "游泳"
+    ]
+  },
+  {
+    "id": 47,
+    "tu_vung": "错",
+    "pinyin_tu_vung": "cuò",
+    "nghia_tu_vung": "sai",
+    "cau_di_kem": "这个句子你做错了。",
+    "pinyin_cau_di_kem": "Zhège jùzi nǐ zuò cuò le.",
+    "nghia_cau_di_kem": "Câu này bạn làm sai rồi.",
+    "danh_sach_tu_trong_cau": [
+      "这个",
+      "句子",
+      "你",
+      "做",
+      "错",
+      "了"
+    ]
+  },
+  {
+    "id": 48,
+    "tu_vung": "打车",
+    "pinyin_tu_vung": "dǎchē",
+    "nghia_tu_vung": "bắt taxi",
+    "cau_di_kem": "打车回家。",
+    "pinyin_cau_di_kem": "Dǎchē huíjiā.",
+    "nghia_cau_di_kem": "Bắt taxi về nhà.",
+    "danh_sach_tu_trong_cau": [
+      "打车",
+      "回家"
+    ]
+  },
+  {
+    "id": 49,
+    "tu_vung": "打开",
+    "pinyin_tu_vung": "dǎkāi",
+    "nghia_tu_vung": "mở ra",
+    "cau_di_kem": "今天天气很好，打开窗户吧。",
+    "pinyin_cau_di_kem": "Jīntiān tiānqì hěn hǎo, dǎkāi chuānghu ba.",
+    "nghia_cau_di_kem": "Hôm nay thời tiết rất đẹp, mở cửa sổ đi.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "天气",
+      "很",
+      "好",
+      "打开",
+      "窗户",
+      "吧"
+    ]
+  },
+  {
+    "id": 50,
+    "tu_vung": "打球",
+    "pinyin_tu_vung": "dǎqiú",
+    "nghia_tu_vung": "chơi bóng",
+    "cau_di_kem": "我常去打球。",
+    "pinyin_cau_di_kem": "Wǒ cháng qù dǎqiú.",
+    "nghia_cau_di_kem": "Tôi thường đi chơi bóng.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "常",
+      "去",
+      "打球"
+    ]
+  },
+  {
+    "id": 51,
+    "tu_vung": "大",
+    "pinyin_tu_vung": "dà",
+    "nghia_tu_vung": "to, lớn",
+    "cau_di_kem": "他的眼睛好大。",
+    "pinyin_cau_di_kem": "Tā de yǎnjing hǎo dà.",
+    "nghia_cau_di_kem": "Mắt của anh ấy to thật.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "的",
+      "眼睛",
+      "好",
+      "大"
+    ]
+  },
+  {
+    "id": 52,
+    "tu_vung": "大学",
+    "pinyin_tu_vung": "dàxué",
+    "nghia_tu_vung": "đại học",
+    "cau_di_kem": "我考上大学了。",
+    "pinyin_cau_di_kem": "Wǒ kǎoshàng dàxué le.",
+    "nghia_cau_di_kem": "Tôi thi đỗ đại học rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "考上",
+      "大学",
+      "了"
+    ]
+  },
+  {
+    "id": 53,
+    "tu_vung": "大学生",
+    "pinyin_tu_vung": "dàxuéshēng",
+    "nghia_tu_vung": "sinh viên đại học",
+    "cau_di_kem": "他是大学生。",
+    "pinyin_cau_di_kem": "Tā shì dàxuéshēng.",
+    "nghia_cau_di_kem": "Anh ấy là sinh viên đại học.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "是",
+      "大学生"
+    ]
+  },
+  {
+    "id": 54,
+    "tu_vung": "到",
+    "pinyin_tu_vung": "dào",
+    "nghia_tu_vung": "đến",
+    "cau_di_kem": "我已经到学校了。",
+    "pinyin_cau_di_kem": "Wǒ yǐjīng dào xuéxiào le.",
+    "nghia_cau_di_kem": "Tôi đã đến trường rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "已经",
+      "到",
+      "学校",
+      "了"
+    ]
+  },
+  {
+    "id": 55,
+    "tu_vung": "得到",
+    "pinyin_tu_vung": "dédào",
+    "nghia_tu_vung": "đạt được, nhận được",
+    "cau_di_kem": "只要好好学习，会得到好成绩。",
+    "pinyin_cau_di_kem": "Zhǐyào hǎohāo xuéxí, huì dédào hǎo chéngjì.",
+    "nghia_cau_di_kem": "Chỉ cần chăm chỉ học tập, sẽ đạt được thành tích tốt.",
+    "danh_sach_tu_trong_cau": [
+      "只要",
+      "好好",
+      "学习",
+      "会",
+      "得到",
+      "好",
+      "成绩"
+    ]
+  },
+  {
+    "id": 56,
+    "tu_vung": "的",
+    "pinyin_tu_vung": "de",
+    "nghia_tu_vung": "của (trợ từ)",
+    "cau_di_kem": "这是我的手机。",
+    "pinyin_cau_di_kem": "Zhè shì wǒ de shǒujī.",
+    "nghia_cau_di_kem": "Đây là điện thoại của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "是",
+      "我",
+      "的",
+      "手机"
+    ]
+  },
+  {
+    "id": 57,
+    "tu_vung": "等",
+    "pinyin_tu_vung": "děng",
+    "nghia_tu_vung": "đợi, chờ",
+    "cau_di_kem": "你等我一下。",
+    "pinyin_cau_di_kem": "Nǐ děng wǒ yīxià.",
+    "nghia_cau_di_kem": "Bạn đợi tôi một chút.",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "等",
+      "我",
+      "一下"
+    ]
+  },
+  {
+    "id": 58,
+    "tu_vung": "地点",
+    "pinyin_tu_vung": "dìdiǎn",
+    "nghia_tu_vung": "địa điểm",
+    "cau_di_kem": "那个地点很有名，你去过了吗？",
+    "pinyin_cau_di_kem": "Nàge dìdiǎn hěn yǒumíng, nǐ qù guo le ma?",
+    "nghia_cau_di_kem": "Địa điểm đó rất nổi tiếng, bạn đã từng đi chưa?",
+    "danh_sach_tu_trong_cau": [
+      "那个",
+      "地点",
+      "很",
+      "有名",
+      "你",
+      "去",
+      "过",
+      "了",
+      "吗"
+    ]
+  },
+  {
+    "id": 59,
+    "tu_vung": "地方",
+    "pinyin_tu_vung": "dìfang",
+    "nghia_tu_vung": "nơi, chỗ",
+    "cau_di_kem": "这个地方有很多好吃的东西。",
+    "pinyin_cau_di_kem": "Zhège dìfang yǒu hěn duō hǎochī de dōngxi.",
+    "nghia_cau_di_kem": "Nơi này có rất nhiều đồ ăn ngon.",
+    "danh_sach_tu_trong_cau": [
+      "这个",
+      "地方",
+      "有",
+      "很",
+      "多",
+      "好吃",
+      "的",
+      "东西"
+    ]
+  },
+  {
+    "id": 60,
+    "tu_vung": "地上",
+    "pinyin_tu_vung": "dìshang",
+    "nghia_tu_vung": "trên mặt đất",
+    "cau_di_kem": "那孩子坐在地上玩游戏。",
+    "pinyin_cau_di_kem": "Nà háizi zuò zài dìshang wán yóuxì.",
+    "nghia_cau_di_kem": "Đứa trẻ đó ngồi trên đất chơi game.",
+    "danh_sach_tu_trong_cau": [
+      "那",
+      "孩子",
+      "坐",
+      "在",
+      "地上",
+      "玩",
+      "游戏"
+    ]
+  },
+  {
+    "id": 61,
+    "tu_vung": "地图",
+    "pinyin_tu_vung": "dìtú",
+    "nghia_tu_vung": "bản đồ",
+    "cau_di_kem": "墙上有一张地图。",
+    "pinyin_cau_di_kem": "Qiángshang yǒu yī zhāng dìtú.",
+    "nghia_cau_di_kem": "Trên tường có một tấm bản đồ.",
+    "danh_sach_tu_trong_cau": [
+      "墙上",
+      "有",
+      "一",
+      "张",
+      "地图"
+    ]
+  },
+  {
+    "id": 62,
+    "tu_vung": "弟弟",
+    "pinyin_tu_vung": "dìdi",
+    "nghia_tu_vung": "em trai",
+    "cau_di_kem": "弟弟是我的。",
+    "pinyin_cau_di_kem": "Dìdi shì wǒ de.",
+    "nghia_cau_di_kem": "Em trai là của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "弟弟",
+      "是",
+      "我",
+      "的"
+    ]
+  },
+  {
+    "id": 63,
+    "tu_vung": "第",
+    "pinyin_tu_vung": "dì",
+    "nghia_tu_vung": "thứ (chỉ thứ tự)",
+    "cau_di_kem": "我这次考了第二名。",
+    "pinyin_cau_di_kem": "Wǒ zhè cì kǎo le dì èr míng.",
+    "nghia_cau_di_kem": "Lần này tôi thi được hạng hai.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "这",
+      "次",
+      "考",
+      "了",
+      "第",
+      "二",
+      "名"
+    ]
+  },
+  {
+    "id": 64,
+    "tu_vung": "点",
+    "pinyin_tu_vung": "diǎn",
+    "nghia_tu_vung": "một chút (有点)",
+    "cau_di_kem": "今天有点热。",
+    "pinyin_cau_di_kem": "Jīntiān yǒudiǎn rè.",
+    "nghia_cau_di_kem": "Hôm nay hơi nóng.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "有点",
+      "热"
+    ]
+  },
+  {
+    "id": 65,
+    "tu_vung": "电",
+    "pinyin_tu_vung": "diàn",
+    "nghia_tu_vung": "điện, pin",
+    "cau_di_kem": "我的手机没电了。",
+    "pinyin_cau_di_kem": "Wǒ de shǒujī méi diàn le.",
+    "nghia_cau_di_kem": "Điện thoại của tôi hết pin rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "手机",
+      "没",
+      "电",
+      "了"
+    ]
+  },
+  {
+    "id": 66,
+    "tu_vung": "电话",
+    "pinyin_tu_vung": "diànhuà",
+    "nghia_tu_vung": "điện thoại",
+    "cau_di_kem": "这是你的电话吗？",
+    "pinyin_cau_di_kem": "Zhè shì nǐ de diànhuà ma?",
+    "nghia_cau_di_kem": "Đây là số điện thoại của bạn à?",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "是",
+      "你",
+      "的",
+      "电话",
+      "吗"
+    ]
+  },
+  {
+    "id": 67,
+    "tu_vung": "电脑",
+    "pinyin_tu_vung": "diànnǎo",
+    "nghia_tu_vung": "máy tính",
+    "cau_di_kem": "我想买一台电脑。",
+    "pinyin_cau_di_kem": "Wǒ xiǎng mǎi yī tái diànnǎo.",
+    "nghia_cau_di_kem": "Tôi muốn mua một chiếc máy tính.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "想",
+      "买",
+      "一",
+      "台",
+      "电脑"
+    ]
+  },
+  {
+    "id": 68,
+    "tu_vung": "电视",
+    "pinyin_tu_vung": "diànshì",
+    "nghia_tu_vung": "tivi",
+    "cau_di_kem": "我在家里看电视。",
+    "pinyin_cau_di_kem": "Wǒ zài jiālǐ kàn diànshì.",
+    "nghia_cau_di_kem": "Tôi xem tivi ở nhà.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "在",
+      "家里",
+      "看",
+      "电视"
+    ]
+  },
+  {
+    "id": 69,
+    "tu_vung": "电视",
+    "pinyin_tu_vung": "diànshì",
+    "nghia_tu_vung": "tivi",
+    "cau_di_kem": "他房间里有电视。",
+    "pinyin_cau_di_kem": "Tā fángjiān lǐ yǒu diànshì.",
+    "nghia_cau_di_kem": "Trong phòng anh ấy có tivi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "房间",
+      "里",
+      "有",
+      "电视"
+    ]
+  },
+  {
+    "id": 70,
+    "tu_vung": "电影",
+    "pinyin_tu_vung": "diànyǐng",
+    "nghia_tu_vung": "phim điện ảnh",
+    "cau_di_kem": "这部电影很好看。",
+    "pinyin_cau_di_kem": "Zhè bù diànyǐng hěn hǎokàn.",
+    "nghia_cau_di_kem": "Bộ phim này rất hay.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "部",
+      "电影",
+      "很",
+      "好看"
+    ]
+  },
+  {
+    "id": 71,
+    "tu_vung": "电影院",
+    "pinyin_tu_vung": "diànyǐngyuàn",
+    "nghia_tu_vung": "rạp chiếu phim",
+    "cau_di_kem": "我在电影院门口等你。",
+    "pinyin_cau_di_kem": "Wǒ zài diànyǐngyuàn ménkǒu děng nǐ.",
+    "nghia_cau_di_kem": "Tôi đợi bạn ở cổng rạp chiếu phim.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "在",
+      "电影院",
+      "门口",
+      "等",
+      "你"
+    ]
+  },
+  {
+    "id": 72,
+    "tu_vung": "东门",
+    "pinyin_tu_vung": "dōngmén",
+    "nghia_tu_vung": "cổng đông",
+    "cau_di_kem": "我在学校东门等你。",
+    "pinyin_cau_di_kem": "Wǒ zài xuéxiào dōngmén děng nǐ.",
+    "nghia_cau_di_kem": "Tôi đợi bạn ở cổng đông trường học.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "在",
+      "学校",
+      "东门",
+      "等",
+      "你"
+    ]
+  },
+  {
+    "id": 73,
+    "tu_vung": "东边",
+    "pinyin_tu_vung": "dōngbiān",
+    "nghia_tu_vung": "phía đông",
+    "cau_di_kem": "图书馆在学校东边。",
+    "pinyin_cau_di_kem": "Túshūguǎn zài xuéxiào dōngbiān.",
+    "nghia_cau_di_kem": "Thư viện ở phía đông trường học.",
+    "danh_sach_tu_trong_cau": [
+      "图书馆",
+      "在",
+      "学校",
+      "东边"
+    ]
+  },
+  {
+    "id": 74,
+    "tu_vung": "东西",
+    "pinyin_tu_vung": "dōngxi",
+    "nghia_tu_vung": "đồ vật, đồ đạc",
+    "cau_di_kem": "这是什么东西？",
+    "pinyin_cau_di_kem": "Zhè shì shénme dōngxi?",
+    "nghia_cau_di_kem": "Đây là cái gì thế?",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "是",
+      "什么",
+      "东西"
+    ]
+  },
+  {
+    "id": 75,
+    "tu_vung": "动",
+    "pinyin_tu_vung": "dòng",
+    "nghia_tu_vung": "chạm vào, động vào",
+    "cau_di_kem": "你不要动我的东西。",
+    "pinyin_cau_di_kem": "Nǐ bù yào dòng wǒ de dōngxi.",
+    "nghia_cau_di_kem": "Bạn đừng động vào đồ của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "不要",
+      "动",
+      "我",
+      "的",
+      "东西"
+    ]
+  },
+  {
+    "id": 76,
+    "tu_vung": "动作",
+    "pinyin_tu_vung": "dòngzuò",
+    "nghia_tu_vung": "động tác",
+    "cau_di_kem": "他表演的动作真迷人。",
+    "pinyin_cau_di_kem": "Tā biǎoyǎn de dòngzuò zhēn mírén.",
+    "nghia_cau_di_kem": "Động tác biểu diễn của anh ấy thật mê hoặc.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "表演",
+      "的",
+      "动作",
+      "真",
+      "迷人"
+    ]
+  },
+  {
+    "id": 77,
+    "tu_vung": "都",
+    "pinyin_tu_vung": "dōu",
+    "nghia_tu_vung": "đều",
+    "cau_di_kem": "这些书我都看完了。",
+    "pinyin_cau_di_kem": "Zhèxiē shū wǒ dōu kàn wán le.",
+    "nghia_cau_di_kem": "Những quyển sách này tôi đều xem xong rồi.",
+    "danh_sach_tu_trong_cau": [
+      "这些",
+      "书",
+      "我",
+      "都",
+      "看",
+      "完",
+      "了"
+    ]
+  },
+  {
+    "id": 78,
+    "tu_vung": "读",
+    "pinyin_tu_vung": "dú",
+    "nghia_tu_vung": "đọc",
+    "cau_di_kem": "你在读什么书？",
+    "pinyin_cau_di_kem": "Nǐ zài dú shénme shū?",
+    "nghia_cau_di_kem": "Bạn đang đọc sách gì thế?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "在",
+      "读",
+      "什么",
+      "书"
+    ]
+  },
+  {
+    "id": 79,
+    "tu_vung": "读书",
+    "pinyin_tu_vung": "dúshū",
+    "nghia_tu_vung": "đọc sách, đi học",
+    "cau_di_kem": "我爷爷很喜欢读书。",
+    "pinyin_cau_di_kem": "Wǒ yéye hěn xǐhuan dúshū.",
+    "nghia_cau_di_kem": "Ông nội tôi rất thích đọc sách.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "爷爷",
+      "很",
+      "喜欢",
+      "读书"
+    ]
+  },
+  {
+    "id": 80,
+    "tu_vung": "对不起",
+    "pinyin_tu_vung": "duìbuqǐ",
+    "nghia_tu_vung": "xin lỗi",
+    "cau_di_kem": "对不起，我来晚了。",
+    "pinyin_cau_di_kem": "Duìbuqǐ, wǒ lái wǎn le.",
+    "nghia_cau_di_kem": "Xin lỗi, tôi đến muộn rồi.",
+    "danh_sach_tu_trong_cau": [
+      "对不起",
+      "我",
+      "来",
+      "晚",
+      "了"
+    ]
+  },
+  {
+    "id": 81,
+    "tu_vung": "多",
+    "pinyin_tu_vung": "duō",
+    "nghia_tu_vung": "nhiều",
+    "cau_di_kem": "他有很多很多。",
+    "pinyin_cau_di_kem": "Tā yǒu hěn duō hěn duō.",
+    "nghia_cau_di_kem": "Anh ấy có rất nhiều, rất nhiều.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "有",
+      "很",
+      "多",
+      "很",
+      "多"
+    ]
+  },
+  {
+    "id": 82,
+    "tu_vung": "多大",
+    "pinyin_tu_vung": "duōdà",
+    "nghia_tu_vung": "bao nhiêu tuổi",
+    "cau_di_kem": "你今年多大了？",
+    "pinyin_cau_di_kem": "Nǐ jīnnián duōdà le?",
+    "nghia_cau_di_kem": "Năm nay bạn bao nhiêu tuổi rồi?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "今年",
+      "多大",
+      "了"
+    ]
+  },
+  {
+    "id": 83,
+    "tu_vung": "多少",
+    "pinyin_tu_vung": "duōshao",
+    "nghia_tu_vung": "bao nhiêu",
+    "cau_di_kem": "这件衣服多少钱？",
+    "pinyin_cau_di_kem": "Zhè jiàn yīfu duōshao qián?",
+    "nghia_cau_di_kem": "Bộ quần áo này bao nhiêu tiền?",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "件",
+      "衣服",
+      "多少",
+      "钱"
+    ]
+  },
+  {
+    "id": 84,
+    "tu_vung": "饿",
+    "pinyin_tu_vung": "è",
+    "nghia_tu_vung": "đói",
+    "cau_di_kem": "我饿了，我们去吃饭吧。",
+    "pinyin_cau_di_kem": "Wǒ è le, wǒmen qù chīfàn ba.",
+    "nghia_cau_di_kem": "Tôi đói rồi, chúng ta đi ăn cơm đi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "饿",
+      "了",
+      "我们",
+      "去",
+      "吃饭",
+      "吧"
+    ]
+  },
+  {
+    "id": 85,
+    "tu_vung": "三",
+    "pinyin_tu_vung": "sān",
+    "nghia_tu_vung": "ba (3)",
+    "cau_di_kem": "今年三岁。",
+    "pinyin_cau_di_kem": "Jīnnián sān suì.",
+    "nghia_cau_di_kem": "Năm nay ba tuổi.",
+    "danh_sach_tu_trong_cau": [
+      "今年",
+      "三",
+      "岁"
+    ]
+  },
+  {
+    "id": 86,
+    "tu_vung": "二",
+    "pinyin_tu_vung": "èr",
+    "nghia_tu_vung": "hai (2)",
+    "cau_di_kem": "今天是三月二号。",
+    "pinyin_cau_di_kem": "Jīntiān shì sān yuè èr hào.",
+    "nghia_cau_di_kem": "Hôm nay là ngày 2 tháng 3.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "是",
+      "三",
+      "月",
+      "二",
+      "号"
+    ]
+  },
+  {
+    "id": 87,
+    "tu_vung": "饭",
+    "pinyin_tu_vung": "fàn",
+    "nghia_tu_vung": "cơm",
+    "cau_di_kem": "你吃饭了吗？",
+    "pinyin_cau_di_kem": "Nǐ chīfàn le ma?",
+    "nghia_cau_di_kem": "Bạn ăn cơm chưa?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "吃饭",
+      "了",
+      "吗"
+    ]
+  },
+  {
+    "id": 88,
+    "tu_vung": "饭店",
+    "pinyin_tu_vung": "fàndiàn",
+    "nghia_tu_vung": "nhà hàng, quán ăn",
+    "cau_di_kem": "这家饭店的菜很好吃。",
+    "pinyin_cau_di_kem": "Zhè jiā fàndiàn de cài hěn hǎochī.",
+    "nghia_cau_di_kem": "Món ăn của nhà hàng này rất ngon.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "家",
+      "饭店",
+      "的",
+      "菜",
+      "很",
+      "好吃"
+    ]
+  },
+  {
+    "id": 89,
+    "tu_vung": "房间",
+    "pinyin_tu_vung": "fángjiān",
+    "nghia_tu_vung": "căn phòng",
+    "cau_di_kem": "他的房间很大。",
+    "pinyin_cau_di_kem": "Tā de fángjiān hěn dà.",
+    "nghia_cau_di_kem": "Căn phòng của anh ấy rất lớn.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "的",
+      "房间",
+      "很",
+      "大"
+    ]
+  },
+  {
+    "id": 90,
+    "tu_vung": "房子",
+    "pinyin_tu_vung": "fángzi",
+    "nghia_tu_vung": "ngôi nhà",
+    "cau_di_kem": "他的房子比我的小。",
+    "pinyin_cau_di_kem": "Tā de fángzi bǐ wǒ de xiǎo.",
+    "nghia_cau_di_kem": "Ngôi nhà của anh ấy nhỏ hơn nhà của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "的",
+      "房子",
+      "比",
+      "我",
+      "的",
+      "小"
+    ]
+  },
+  {
+    "id": 91,
+    "tu_vung": "放",
+    "pinyin_tu_vung": "fàng",
+    "nghia_tu_vung": "đặt, để",
+    "cau_di_kem": "我的手机放在桌子上。",
+    "pinyin_cau_di_kem": "Wǒ de shǒujī fàng zài zhuōzi shang.",
+    "nghia_cau_di_kem": "Điện thoại của tôi đặt trên bàn.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "手机",
+      "放",
+      "在",
+      "桌子",
+      "上"
+    ]
+  },
+  {
+    "id": 92,
+    "tu_vung": "放假",
+    "pinyin_tu_vung": "fàngjià",
+    "nghia_tu_vung": "nghỉ lễ, nghỉ học",
+    "cau_di_kem": "我们明天放假。",
+    "pinyin_cau_di_kem": "Wǒmen míngtiān fàngjià.",
+    "nghia_cau_di_kem": "Ngày mai chúng tôi được nghỉ.",
+    "danh_sach_tu_trong_cau": [
+      "我们",
+      "明天",
+      "放假"
+    ]
+  },
+  {
+    "id": 93,
+    "tu_vung": "放学",
+    "pinyin_tu_vung": "fàngxué",
+    "nghia_tu_vung": "tan học",
+    "cau_di_kem": "你几点放学？",
+    "pinyin_cau_di_kem": "Nǐ jǐ diǎn fàngxué?",
+    "nghia_cau_di_kem": "Mấy giờ bạn tan học?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "几",
+      "点",
+      "放学"
+    ]
+  },
+  {
+    "id": 94,
+    "tu_vung": "飞",
+    "pinyin_tu_vung": "fēi",
+    "nghia_tu_vung": "bay, cất cánh",
+    "cau_di_kem": "飞机快起飞了。",
+    "pinyin_cau_di_kem": "Fēijī kuài qǐfēi le.",
+    "nghia_cau_di_kem": "Máy bay sắp cất cánh rồi.",
+    "danh_sach_tu_trong_cau": [
+      "飞机",
+      "快",
+      "起飞",
+      "了"
+    ]
+  },
+  {
+    "id": 95,
+    "tu_vung": "飞机",
+    "pinyin_tu_vung": "fēijī",
+    "nghia_tu_vung": "máy bay",
+    "cau_di_kem": "我喜欢坐飞机。",
+    "pinyin_cau_di_kem": "Wǒ xǐhuan zuò fēijī.",
+    "nghia_cau_di_kem": "Tôi thích đi máy bay.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "喜欢",
+      "坐",
+      "飞机"
+    ]
+  },
+  {
+    "id": 96,
+    "tu_vung": "非常",
+    "pinyin_tu_vung": "fēicháng",
+    "nghia_tu_vung": "vô cùng, rất",
+    "cau_di_kem": "我非常羡慕他。",
+    "pinyin_cau_di_kem": "Wǒ fēicháng xiànmù tā.",
+    "nghia_cau_di_kem": "Tôi vô cùng ngưỡng mộ anh ấy.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "非常",
+      "羡慕",
+      "他"
+    ]
+  },
+  {
+    "id": 97,
+    "tu_vung": "分",
+    "pinyin_tu_vung": "fēn",
+    "nghia_tu_vung": "phút",
+    "cau_di_kem": "现在九点五分。",
+    "pinyin_cau_di_kem": "Xiànzài jiǔ diǎn wǔ fēn.",
+    "nghia_cau_di_kem": "Bây giờ là 9 giờ 5 phút.",
+    "danh_sach_tu_trong_cau": [
+      "现在",
+      "九",
+      "点",
+      "五",
+      "分"
+    ]
+  },
+  {
+    "id": 98,
+    "tu_vung": "风",
+    "pinyin_tu_vung": "fēng",
+    "nghia_tu_vung": "gió",
+    "cau_di_kem": "今天风很大。",
+    "pinyin_cau_di_kem": "Jīntiān fēng hěn dà.",
+    "nghia_cau_di_kem": "Hôm nay gió rất to.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "风",
+      "很",
+      "大"
+    ]
+  },
+  {
+    "id": 99,
+    "tu_vung": "干",
+    "pinyin_tu_vung": "gān",
+    "nghia_tu_vung": "khô",
+    "cau_di_kem": "我的衣服晒干了。",
+    "pinyin_cau_di_kem": "Wǒ de yīfu shài gān le.",
+    "nghia_cau_di_kem": "Quần áo của tôi phơi khô rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "衣服",
+      "晒",
+      "干",
+      "了"
+    ]
+  },
+  {
+    "id": 100,
+    "tu_vung": "干净",
+    "pinyin_tu_vung": "gānjìng",
+    "nghia_tu_vung": "sạch sẽ",
+    "cau_di_kem": "他的房间很干净。",
+    "pinyin_cau_di_kem": "Tā de fángjiān hěn gānjìng.",
+    "nghia_cau_di_kem": "Phòng của anh ấy rất sạch sẽ.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "的",
+      "房间",
+      "很",
+      "干净"
+    ]
+  },
+  {
+    "id": 101,
+    "tu_vung": "干",
+    "pinyin_tu_vung": "gàn",
+    "nghia_tu_vung": "làm",
+    "cau_di_kem": "我今天要干很多事。",
+    "pinyin_cau_di_kem": "Wǒ jīntiān yào gàn hěn duō shì.",
+    "nghia_cau_di_kem": "Hôm nay tôi phải làm rất nhiều việc.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "今天",
+      "要",
+      "干",
+      "很",
+      "多",
+      "事"
+    ]
+  },
+  {
+    "id": 102,
+    "tu_vung": "高",
+    "pinyin_tu_vung": "gāo",
+    "nghia_tu_vung": "cao",
+    "cau_di_kem": "他是我们最高的学生。",
+    "pinyin_cau_di_kem": "Tā shì wǒmen zuì gāo de xuésheng.",
+    "nghia_cau_di_kem": "Cậu ấy là học sinh cao nhất của chúng tôi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "是",
+      "我们",
+      "最",
+      "高",
+      "的",
+      "学生"
+    ]
+  },
+  {
+    "id": 103,
+    "tu_vung": "高兴",
+    "pinyin_tu_vung": "gāoxìng",
+    "nghia_tu_vung": "vui vẻ",
+    "cau_di_kem": "他高兴地说。",
+    "pinyin_cau_di_kem": "Tā gāoxìng de shuō.",
+    "nghia_cau_di_kem": "Anh ấy vui vẻ nói.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "高兴",
+      "地",
+      "说"
+    ]
+  },
+  {
+    "id": 104,
+    "tu_vung": "好玩",
+    "pinyin_tu_vung": "hǎowán",
+    "nghia_tu_vung": "vui, thú vị",
+    "cau_di_kem": "河内有什么好玩的地方吗？",
+    "pinyin_cau_di_kem": "Hénèi yǒu shénme hǎowán de dìfang ma?",
+    "nghia_cau_di_kem": "Hà Nội có chỗ nào vui không?",
+    "danh_sach_tu_trong_cau": [
+      "河内",
+      "有",
+      "什么",
+      "好玩",
+      "的",
+      "地方",
+      "吗"
+    ]
+  },
+  {
+    "id": 105,
+    "tu_vung": "好",
+    "pinyin_tu_vung": "hǎo",
+    "nghia_tu_vung": "tốt, đẹp",
+    "cau_di_kem": "今天是好天。",
+    "pinyin_cau_di_kem": "Jīntiān shì hǎo tiān.",
+    "nghia_cau_di_kem": "Hôm nay là một ngày đẹp trời.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "是",
+      "好",
+      "天"
+    ]
+  },
+  {
+    "id": 106,
+    "tu_vung": "想",
+    "pinyin_tu_vung": "xiǎng",
+    "nghia_tu_vung": "nghĩ",
+    "cau_di_kem": "你想什么？",
+    "pinyin_cau_di_kem": "Nǐ xiǎng shénme?",
+    "nghia_cau_di_kem": "Bạn đang nghĩ gì thế?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "想",
+      "什么"
+    ]
+  },
+  {
+    "id": 107,
+    "tu_vung": "和",
+    "pinyin_tu_vung": "hé",
+    "nghia_tu_vung": "và, với",
+    "cau_di_kem": "我和他是同班同学。",
+    "pinyin_cau_di_kem": "Wǒ hé tā shì tóngbān tóngxué.",
+    "nghia_cau_di_kem": "Tôi và anh ấy là bạn cùng lớp.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "和",
+      "他",
+      "是",
+      "同班",
+      "同学"
+    ]
+  },
+  {
+    "id": 108,
+    "tu_vung": "很",
+    "pinyin_tu_vung": "hěn",
+    "nghia_tu_vung": "rất",
+    "cau_di_kem": "他很漂亮。",
+    "pinyin_cau_di_kem": "Tā hěn piàoliang.",
+    "nghia_cau_di_kem": "Cô ấy rất xinh đẹp.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "很",
+      "漂亮"
+    ]
+  },
+  {
+    "id": 109,
+    "tu_vung": "后",
+    "pinyin_tu_vung": "hòu",
+    "nghia_tu_vung": "sau khi",
+    "cau_di_kem": "放学后我想去超市买东西。",
+    "pinyin_cau_di_kem": "Fàngxué hòu wǒ xiǎng qù chāoshì mǎi dōngxi.",
+    "nghia_cau_di_kem": "Sau khi tan học tôi muốn đi siêu thị mua đồ.",
+    "danh_sach_tu_trong_cau": [
+      "放学",
+      "后",
+      "我",
+      "想",
+      "去",
+      "超市",
+      "买",
+      "东西"
+    ]
+  },
+  {
+    "id": 110,
+    "tu_vung": "后面",
+    "pinyin_tu_vung": "hòumiàn",
+    "nghia_tu_vung": "phía sau",
+    "cau_di_kem": "坐在我后面。",
+    "pinyin_cau_di_kem": "Zuò zài wǒ hòumiàn.",
+    "nghia_cau_di_kem": "Ngồi ở phía sau tôi.",
+    "danh_sach_tu_trong_cau": [
+      "坐",
+      "在",
+      "我",
+      "后面"
+    ]
+  },
+  {
+    "id": 111,
+    "tu_vung": "后天",
+    "pinyin_tu_vung": "hòutiān",
+    "nghia_tu_vung": "ngày kia",
+    "cau_di_kem": "后天我有事。",
+    "pinyin_cau_di_kem": "Hòutiān wǒ yǒu shì.",
+    "nghia_cau_di_kem": "Ngày kia tôi có việc.",
+    "danh_sach_tu_trong_cau": [
+      "后天",
+      "我",
+      "有",
+      "事"
+    ]
+  },
+  {
+    "id": 112,
+    "tu_vung": "花",
+    "pinyin_tu_vung": "huā",
+    "nghia_tu_vung": "hoa",
+    "cau_di_kem": "我给老师送了一束花。",
+    "pinyin_cau_di_kem": "Wǒ gěi lǎoshī sòng le yī shù huā.",
+    "nghia_cau_di_kem": "Tôi tặng cô giáo một bó hoa.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "给",
+      "老师",
+      "送",
+      "了",
+      "一",
+      "束",
+      "花"
+    ]
+  },
+  {
+    "id": 113,
+    "tu_vung": "讲话",
+    "pinyin_tu_vung": "jiǎnghuà",
+    "nghia_tu_vung": "nói chuyện",
+    "cau_di_kem": "上课的时候不要讲话。",
+    "pinyin_cau_di_kem": "Shàngkè de shíhou bù yào jiǎnghuà.",
+    "nghia_cau_di_kem": "Trong lúc học đừng nói chuyện.",
+    "danh_sach_tu_trong_cau": [
+      "上课",
+      "的",
+      "时候",
+      "不要",
+      "讲话"
+    ]
+  },
+  {
+    "id": 114,
+    "tu_vung": "坏",
+    "pinyin_tu_vung": "huài",
+    "nghia_tu_vung": "hỏng",
+    "cau_di_kem": "我的车坏了。",
+    "pinyin_cau_di_kem": "Wǒ de chē huài le.",
+    "nghia_cau_di_kem": "Xe của tôi hỏng rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "车",
+      "坏",
+      "了"
+    ]
+  },
+  {
+    "id": 115,
+    "tu_vung": "还",
+    "pinyin_tu_vung": "huán",
+    "nghia_tu_vung": "trả lại",
+    "cau_di_kem": "我的书呢？你快还给我吧。",
+    "pinyin_cau_di_kem": "Wǒ de shū ne? Nǐ kuài huán gěi wǒ ba.",
+    "nghia_cau_di_kem": "Sách của tôi đâu? Bạn mau trả lại cho tôi đi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "书",
+      "呢",
+      "你",
+      "快",
+      "还",
+      "给",
+      "我",
+      "吧"
+    ]
+  },
+  {
+    "id": 116,
+    "tu_vung": "回",
+    "pinyin_tu_vung": "huí",
+    "nghia_tu_vung": "về",
+    "cau_di_kem": "明天我回家看父母。",
+    "pinyin_cau_di_kem": "Míngtiān wǒ huíjiā kàn fùmǔ.",
+    "nghia_cau_di_kem": "Ngày mai tôi về nhà thăm bố mẹ.",
+    "danh_sach_tu_trong_cau": [
+      "明天",
+      "我",
+      "回家",
+      "看",
+      "父母"
+    ]
+  },
+  {
+    "id": 117,
+    "tu_vung": "回答",
+    "pinyin_tu_vung": "huídá",
+    "nghia_tu_vung": "trả lời",
+    "cau_di_kem": "请你回答我的问题。",
+    "pinyin_cau_di_kem": "Qǐng nǐ huídá wǒ de wèntí.",
+    "nghia_cau_di_kem": "Xin bạn hãy trả lời câu hỏi của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "请",
+      "你",
+      "回答",
+      "我",
+      "的",
+      "问题"
+    ]
+  },
+  {
+    "id": 118,
+    "tu_vung": "回到",
+    "pinyin_tu_vung": "huídào",
+    "nghia_tu_vung": "quay về, trở về",
+    "cau_di_kem": "我已经回到学校了。",
+    "pinyin_cau_di_kem": "Wǒ yǐjīng huídào xuéxiào le.",
+    "nghia_cau_di_kem": "Tôi đã quay về trường rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "已经",
+      "回到",
+      "学校",
+      "了"
+    ]
+  },
+  {
+    "id": 119,
+    "tu_vung": "回去",
+    "pinyin_tu_vung": "huíqù",
+    "nghia_tu_vung": "quay về (đi ra xa người nói)",
+    "cau_di_kem": "我现在要回去了。",
+    "pinyin_cau_di_kem": "Wǒ xiànzài yào huíqù le.",
+    "nghia_cau_di_kem": "Bây giờ tôi phải về rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "现在",
+      "要",
+      "回去",
+      "了"
+    ]
+  },
+  {
+    "id": 120,
+    "tu_vung": "会",
+    "pinyin_tu_vung": "huì",
+    "nghia_tu_vung": "biết (kỹ năng)",
+    "cau_di_kem": "你会说汉语吗？",
+    "pinyin_cau_di_kem": "Nǐ huì shuō Hànyǔ ma?",
+    "nghia_cau_di_kem": "Bạn biết nói tiếng Trung không?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "会",
+      "说",
+      "汉语",
+      "吗"
+    ]
+  },
+  {
+    "id": 121,
+    "tu_vung": "火车",
+    "pinyin_tu_vung": "huǒchē",
+    "nghia_tu_vung": "tàu hỏa",
+    "cau_di_kem": "我明天坐火车回家。",
+    "pinyin_cau_di_kem": "Wǒ míngtiān zuò huǒchē huíjiā.",
+    "nghia_cau_di_kem": "Ngày mai tôi đi tàu hỏa về nhà.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "明天",
+      "坐",
+      "火车",
+      "回家"
+    ]
+  },
+  {
+    "id": 122,
+    "tu_vung": "机场",
+    "pinyin_tu_vung": "jīchǎng",
+    "nghia_tu_vung": "sân bay",
+    "cau_di_kem": "你到机场了吗？",
+    "pinyin_cau_di_kem": "Nǐ dào jīchǎng le ma?",
+    "nghia_cau_di_kem": "Bạn đến sân bay chưa?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "到",
+      "机场",
+      "了",
+      "吗"
+    ]
+  },
+  {
+    "id": 123,
+    "tu_vung": "机票",
+    "pinyin_tu_vung": "jīpiào",
+    "nghia_tu_vung": "vé máy bay",
+    "cau_di_kem": "你帮我买四张机票好吗？",
+    "pinyin_cau_di_kem": "Nǐ bāng wǒ mǎi sì zhāng jīpiào hǎo ma?",
+    "nghia_cau_di_kem": "Bạn giúp tôi mua 4 tấm vé máy bay được không?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "帮",
+      "我",
+      "买",
+      "四",
+      "张",
+      "机票",
+      "好吗"
+    ]
+  },
+  {
+    "id": 124,
+    "tu_vung": "鸡蛋",
+    "pinyin_tu_vung": "jīdàn",
+    "nghia_tu_vung": "trứng gà",
+    "cau_di_kem": "今天早上我收到一批鸡蛋。",
+    "pinyin_cau_di_kem": "Jīntiān zǎoshang wǒ shōudào yī pī jīdàn.",
+    "nghia_cau_di_kem": "Sáng nay tôi nhận được một lô trứng gà.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "早上",
+      "我",
+      "收到",
+      "一",
+      "批",
+      "鸡蛋"
+    ]
+  },
+  {
+    "id": 125,
+    "tu_vung": "几",
+    "pinyin_tu_vung": "jǐ",
+    "nghia_tu_vung": "mấy",
+    "cau_di_kem": "今天是星期几？",
+    "pinyin_cau_di_kem": "Jīntiān shì xīngqī jǐ?",
+    "nghia_cau_di_kem": "Hôm nay là thứ mấy?",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "是",
+      "星期",
+      "几"
+    ]
+  },
+  {
+    "id": 126,
+    "tu_vung": "记得",
+    "pinyin_tu_vung": "jìde",
+    "nghia_tu_vung": "nhớ",
+    "cau_di_kem": "你记得今天要做什么吗？",
+    "pinyin_cau_di_kem": "Nǐ jìde jīntiān yào zuò shénme ma?",
+    "nghia_cau_di_kem": "Bạn có nhớ hôm nay phải làm gì không?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "记得",
+      "今天",
+      "要",
+      "做",
+      "什么",
+      "吗"
+    ]
+  },
+  {
+    "id": 127,
+    "tu_vung": "集合",
+    "pinyin_tu_vung": "jíhé",
+    "nghia_tu_vung": "tập hợp",
+    "cau_di_kem": "我们明天早上八点集合。",
+    "pinyin_cau_di_kem": "Wǒmen míngtiān zǎoshang bā diǎn jíhé.",
+    "nghia_cau_di_kem": "Sáng mai 8 giờ chúng ta tập hợp.",
+    "danh_sach_tu_trong_cau": [
+      "我们",
+      "明天",
+      "早上",
+      "八",
+      "点",
+      "集合"
+    ]
+  },
+  {
+    "id": 128,
+    "tu_vung": "记住",
+    "pinyin_tu_vung": "jìzhù",
+    "nghia_tu_vung": "ghi nhớ, nhớ kỹ",
+    "cau_di_kem": "这些生词你都记住了吗？",
+    "pinyin_cau_di_kem": "Zhèxiē shēngcí nǐ dōu jìzhù le ma?",
+    "nghia_cau_di_kem": "Những từ mới này bạn đều nhớ kỹ chưa?",
+    "danh_sach_tu_trong_cau": [
+      "这些",
+      "生词",
+      "你",
+      "都",
+      "记住",
+      "了",
+      "吗"
+    ]
+  },
+  {
+    "id": 129,
+    "tu_vung": "家",
+    "pinyin_tu_vung": "jiā",
+    "nghia_tu_vung": "nhà",
+    "cau_di_kem": "你家住在哪里？",
+    "pinyin_cau_di_kem": "Nǐ jiā zhù zài nǎlǐ?",
+    "nghia_cau_di_kem": "Nhà bạn sống ở đâu?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "家",
+      "住",
+      "在",
+      "哪里"
+    ]
+  },
+  {
+    "id": 130,
+    "tu_vung": "家人",
+    "pinyin_tu_vung": "jiārén",
+    "nghia_tu_vung": "người nhà",
+    "cau_di_kem": "我的家人们都很喜欢吃饺子。",
+    "pinyin_cau_di_kem": "Wǒ de jiārénmen dōu hěn xǐhuan chī jiǎozi.",
+    "nghia_cau_di_kem": "Người nhà tôi đều rất thích ăn sủi cảo.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "家人们",
+      "都",
+      "很",
+      "喜欢",
+      "吃",
+      "饺子"
+    ]
+  },
+  {
+    "id": 131,
+    "tu_vung": "间",
+    "pinyin_tu_vung": "jiān",
+    "nghia_tu_vung": "giữa",
+    "cau_di_kem": "我和他之间的关系很好。",
+    "pinyin_cau_di_kem": "Wǒ hé tā zhījiān de guānxì hěn hǎo.",
+    "nghia_cau_di_kem": "Mối quan hệ giữa tôi và anh ấy rất tốt.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "和",
+      "他",
+      "之间",
+      "的",
+      "关系",
+      "很",
+      "好"
+    ]
+  },
+  {
+    "id": 132,
+    "tu_vung": "见到",
+    "pinyin_tu_vung": "jiàndào",
+    "nghia_tu_vung": "gặp được",
+    "cau_di_kem": "刚才我见到他在外面买东西。",
+    "pinyin_cau_di_kem": "Gāngcái wǒ jiàndào tā zài wàimiàn mǎi dōngxi.",
+    "nghia_cau_di_kem": "Vừa nãy tôi gặp anh ấy mua đồ ở bên ngoài.",
+    "danh_sach_tu_trong_cau": [
+      "刚才",
+      "我",
+      "见到",
+      "他",
+      "在",
+      "外面",
+      "买",
+      "东西"
+    ]
+  },
+  {
+    "id": 133,
+    "tu_vung": "见面",
+    "pinyin_tu_vung": "jiànmiàn",
+    "nghia_tu_vung": "gặp mặt",
+    "cau_di_kem": "我们见面两次了。",
+    "pinyin_cau_di_kem": "Wǒmen jiànmiàn liǎng cì le.",
+    "nghia_cau_di_kem": "Chúng tôi đã gặp mặt hai lần rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我们",
+      "见面",
+      "两",
+      "次",
+      "了"
+    ]
+  },
+  {
+    "id": 134,
+    "tu_vung": "教",
+    "pinyin_tu_vung": "jiāo",
+    "nghia_tu_vung": "dạy",
+    "cau_di_kem": "你可以教我学汉语吗？",
+    "pinyin_cau_di_kem": "Nǐ kěyǐ jiāo wǒ xué Hànyǔ ma?",
+    "nghia_cau_di_kem": "Bạn có thể dạy tôi học tiếng Trung không?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "可以",
+      "教",
+      "我",
+      "学",
+      "汉语",
+      "吗"
+    ]
+  },
+  {
+    "id": 135,
+    "tu_vung": "叫",
+    "pinyin_tu_vung": "jiào",
+    "nghia_tu_vung": "tên là, gọi là",
+    "cau_di_kem": "你叫什么名字？",
+    "pinyin_cau_di_kem": "Nǐ jiào shénme míngzi?",
+    "nghia_cau_di_kem": "Bạn tên là gì?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "叫",
+      "什么",
+      "名字"
+    ]
+  },
+  {
+    "id": 136,
+    "tu_vung": "姐姐",
+    "pinyin_tu_vung": "jiějie",
+    "nghia_tu_vung": "chị gái",
+    "cau_di_kem": "她是我的姐姐。",
+    "pinyin_cau_di_kem": "Tā shì wǒ de jiějie.",
+    "nghia_cau_di_kem": "Cô ấy là chị gái của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "她",
+      "是",
+      "我",
+      "的",
+      "姐姐"
+    ]
+  },
+  {
+    "id": 137,
+    "tu_vung": "介绍",
+    "pinyin_tu_vung": "jièshào",
+    "nghia_tu_vung": "giới thiệu",
+    "cau_di_kem": "请你介绍一下你最好的朋友。",
+    "pinyin_cau_di_kem": "Qǐng nǐ jièshào yīxià nǐ zuì hǎo de péngyou.",
+    "nghia_cau_di_kem": "Hãy giới thiệu một chút về người bạn thân nhất của bạn.",
+    "danh_sach_tu_trong_cau": [
+      "请",
+      "你",
+      "介绍",
+      "一下",
+      "你",
+      "最",
+      "好",
+      "的",
+      "朋友"
+    ]
+  },
+  {
+    "id": 138,
+    "tu_vung": "今年",
+    "pinyin_tu_vung": "jīnnián",
+    "nghia_tu_vung": "năm nay",
+    "cau_di_kem": "今年的冬天很冷。",
+    "pinyin_cau_di_kem": "Jīnnián de dōngtiān hěn lěng.",
+    "nghia_cau_di_kem": "Mùa đông năm nay rất lạnh.",
+    "danh_sach_tu_trong_cau": [
+      "今年",
+      "的",
+      "冬天",
+      "很",
+      "冷"
+    ]
+  },
+  {
+    "id": 139,
+    "tu_vung": "今天",
+    "pinyin_tu_vung": "jīntiān",
+    "nghia_tu_vung": "hôm nay",
+    "cau_di_kem": "今天我要上学。",
+    "pinyin_cau_di_kem": "Jīntiān wǒ yào shàngxué.",
+    "nghia_cau_di_kem": "Hôm nay tôi phải đi học.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "我",
+      "要",
+      "上学"
+    ]
+  },
+  {
+    "id": 140,
+    "tu_vung": "进去",
+    "pinyin_tu_vung": "jìnqù",
+    "nghia_tu_vung": "đi vào trong",
+    "cau_di_kem": "你进去见他吧，他等你很久了。",
+    "pinyin_cau_di_kem": "Nǐ jìnqù jiàn tā ba, tā děng nǐ hěn jiǔ le.",
+    "nghia_cau_di_kem": "Bạn vào trong gặp anh ấy đi, anh ấy đợi bạn lâu lắm rồi.",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "进去",
+      "见",
+      "他",
+      "吧",
+      "他",
+      "等",
+      "你",
+      "很",
+      "久",
+      "了"
+    ]
+  },
+  {
+    "id": 141,
+    "tu_vung": "进来",
+    "pinyin_tu_vung": "jìnlái",
+    "nghia_tu_vung": "vào đây (về phía người nói)",
+    "cau_di_kem": "你快来吧。",
+    "pinyin_cau_di_kem": "Nǐ kuài lái ba.",
+    "nghia_cau_di_kem": "Bạn mau đến đi.",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "快",
+      "来",
+      "吧"
+    ]
+  },
+  {
+    "id": 142,
+    "tu_vung": "进不去",
+    "pinyin_tu_vung": "jìn bu qù",
+    "nghia_tu_vung": "không vào được",
+    "cau_di_kem": "这条路太小了，汽车进不去。",
+    "pinyin_cau_di_kem": "Zhè tiáo lù tài xiǎo le, qìchē jìn bu qù.",
+    "nghia_cau_di_kem": "Con đường này nhỏ quá, ô tô không vào được.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "条",
+      "路",
+      "太",
+      "小",
+      "了",
+      "汽车",
+      "进不去"
+    ]
+  },
+  {
+    "id": 143,
+    "tu_vung": "九",
+    "pinyin_tu_vung": "jiǔ",
+    "nghia_tu_vung": "số chín (9)",
+    "cau_di_kem": "他养了九只猫。",
+    "pinyin_cau_di_kem": "Tā yǎng le jiǔ zhī māo.",
+    "nghia_cau_di_kem": "Anh ấy nuôi chín con mèo.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "养",
+      "了",
+      "九",
+      "只",
+      "猫"
+    ]
+  },
+  {
+    "id": 144,
+    "tu_vung": "就",
+    "pinyin_tu_vung": "jiù",
+    "nghia_tu_vung": "đã, liền (nhấn mạnh sớm)",
+    "cau_di_kem": "我六点就起床了。",
+    "pinyin_cau_di_kem": "Wǒ liù diǎn jiù qǐchuáng le.",
+    "nghia_cau_di_kem": "Tôi 6 giờ đã thức dậy rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "六",
+      "点",
+      "就",
+      "起床",
+      "了"
+    ]
+  },
+  {
+    "id": 145,
+    "tu_vung": "觉得",
+    "pinyin_tu_vung": "juéde",
+    "nghia_tu_vung": "cảm thấy",
+    "cau_di_kem": "我觉得这本书很有趣。",
+    "pinyin_cau_di_kem": "Wǒ juéde zhè běn shū hěn yǒuqù.",
+    "nghia_cau_di_kem": "Tôi cảm thấy quyển sách này rất thú vị.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "觉得",
+      "这",
+      "本",
+      "书",
+      "很",
+      "有趣"
+    ]
+  },
+  {
+    "id": 146,
+    "tu_vung": "开",
+    "pinyin_tu_vung": "kāi",
+    "nghia_tu_vung": "mở",
+    "cau_di_kem": "他们马上就到了，我先开门。",
+    "pinyin_cau_di_kem": "Tāmen mǎshàng jiù dào le, wǒ xiān kāimén.",
+    "nghia_cau_di_kem": "Họ sắp đến rồi, tôi mở cửa trước đây.",
+    "danh_sach_tu_trong_cau": [
+      "他们",
+      "马上",
+      "就",
+      "到",
+      "了",
+      "我",
+      "先",
+      "开门"
+    ]
+  },
+  {
+    "id": 147,
+    "tu_vung": "开车",
+    "pinyin_tu_vung": "kāichē",
+    "nghia_tu_vung": "lái xe",
+    "cau_di_kem": "我还不会开车。",
+    "pinyin_cau_di_kem": "Wǒ hái bù huì kāichē.",
+    "nghia_cau_di_kem": "Tôi vẫn chưa biết lái xe.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "还",
+      "不",
+      "会",
+      "开车"
+    ]
+  },
+  {
+    "id": 148,
+    "tu_vung": "开会",
+    "pinyin_tu_vung": "kāihuì",
+    "nghia_tu_vung": "họp",
+    "cau_di_kem": "我正在开会。",
+    "pinyin_cau_di_kem": "Wǒ zhèngzài kāihuì.",
+    "nghia_cau_di_kem": "Tôi đang họp.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "正在",
+      "开会"
+    ]
+  },
+  {
+    "id": 149,
+    "tu_vung": "开玩笑",
+    "pinyin_tu_vung": "kāi wánxiào",
+    "nghia_tu_vung": "nói đùa",
+    "cau_di_kem": "他常开玩笑。",
+    "pinyin_cau_di_kem": "Tā cháng kāi wánxiào.",
+    "nghia_cau_di_kem": "Anh ấy thường hay nói đùa.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "常",
+      "开玩笑"
+    ]
+  },
+  {
+    "id": 150,
+    "tu_vung": "看",
+    "pinyin_tu_vung": "kàn",
+    "nghia_tu_vung": "xem",
+    "cau_di_kem": "我想去看电影。",
+    "pinyin_cau_di_kem": "Wǒ xiǎng qù kàn diànyǐng.",
+    "nghia_cau_di_kem": "Tôi muốn đi xem phim.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "想",
+      "去",
+      "看",
+      "电影"
+    ]
+  },
+  {
+    "id": 151,
+    "tu_vung": "看病",
+    "pinyin_tu_vung": "kànbìng",
+    "nghia_tu_vung": "khám bệnh",
+    "cau_di_kem": "下午我要去医院看病。",
+    "pinyin_cau_di_kem": "Xiàwǔ wǒ yào qù yīyuàn kànbìng.",
+    "nghia_cau_di_kem": "Chiều nay tôi phải đến bệnh viện khám bệnh.",
+    "danh_sach_tu_trong_cau": [
+      "下午",
+      "我",
+      "要",
+      "去",
+      "医院",
+      "看病"
+    ]
+  },
+  {
+    "id": 152,
+    "tu_vung": "看到",
+    "pinyin_tu_vung": "kàndào",
+    "nghia_tu_vung": "nhìn thấy",
+    "cau_di_kem": "你看到我的钥匙了吗？",
+    "pinyin_cau_di_kem": "Nǐ kàndào wǒ de yàoshi le ma?",
+    "nghia_cau_di_kem": "Bạn có nhìn thấy chìa khóa của tôi không?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "看到",
+      "我",
+      "的",
+      "钥匙",
+      "了",
+      "吗"
+    ]
+  },
+  {
+    "id": 153,
+    "tu_vung": "看见",
+    "pinyin_tu_vung": "kànjiàn",
+    "nghia_tu_vung": "nhìn thấy",
+    "cau_di_kem": "猫看见老鼠了。",
+    "pinyin_cau_di_kem": "Māo kànjiàn lǎoshǔ le.",
+    "nghia_cau_di_kem": "Con mèo nhìn thấy con chuột rồi.",
+    "danh_sach_tu_trong_cau": [
+      "猫",
+      "看见",
+      "老鼠",
+      "了"
+    ]
+  },
+  {
+    "id": 154,
+    "tu_vung": "考",
+    "pinyin_tu_vung": "kǎo",
+    "nghia_tu_vung": "thi",
+    "cau_di_kem": "我弟弟考上北京大学了。",
+    "pinyin_cau_di_kem": "Wǒ dìdi kǎoshàng Běijīng Dàxué le.",
+    "nghia_cau_di_kem": "Em trai tôi thi đỗ Đại học Bắc Kinh rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "弟弟",
+      "考上",
+      "北京大学",
+      "了"
+    ]
+  },
+  {
+    "id": 155,
+    "tu_vung": "考试",
+    "pinyin_tu_vung": "kǎoshì",
+    "nghia_tu_vung": "kỳ thi, bài thi",
+    "cau_di_kem": "快到期末考试了，我一定要努力。",
+    "pinyin_cau_di_kem": "Kuài dào qīmò kǎoshì le, wǒ yīdìng yào nǔlì.",
+    "nghia_cau_di_kem": "Sắp đến kỳ thi cuối kỳ rồi, tôi nhất định phải cố gắng.",
+    "danh_sach_tu_trong_cau": [
+      "快",
+      "到",
+      "期末",
+      "考试",
+      "了",
+      "我",
+      "一定",
+      "要",
+      "努力"
+    ]
+  },
+  {
+    "id": 156,
+    "tu_vung": "课",
+    "pinyin_tu_vung": "kè",
+    "nghia_tu_vung": "tiết học, môn học",
+    "cau_di_kem": "星期六下午我没课。",
+    "pinyin_cau_di_kem": "Xīngqīliù xiàwǔ wǒ méi kè.",
+    "nghia_cau_di_kem": "Chiều thứ Bảy tôi không có tiết học.",
+    "danh_sach_tu_trong_cau": [
+      "星期六",
+      "下午",
+      "我",
+      "没",
+      "课"
+    ]
+  },
+  {
+    "id": 157,
+    "tu_vung": "课本",
+    "pinyin_tu_vung": "kèběn",
+    "nghia_tu_vung": "sách giáo khoa",
+    "cau_di_kem": "明天考试不用带课本。",
+    "pinyin_cau_di_kem": "Míngtiān kǎoshì bù yòng dài kèběn.",
+    "nghia_cau_di_kem": "Ngày mai thi không cần mang sách giáo khoa.",
+    "danh_sach_tu_trong_cau": [
+      "明天",
+      "考试",
+      "不用",
+      "带",
+      "课本"
+    ]
+  },
+  {
+    "id": 158,
+    "tu_vung": "课文",
+    "pinyin_tu_vung": "kèwén",
+    "nghia_tu_vung": "bài khóa",
+    "cau_di_kem": "今天的课文太长了。",
+    "pinyin_cau_di_kem": "Jīntiān de kèwén tài cháng le.",
+    "nghia_cau_di_kem": "Bài khóa hôm nay dài quá rồi.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "的",
+      "课文",
+      "太",
+      "长",
+      "了"
+    ]
+  },
+  {
+    "id": 159,
+    "tu_vung": "口",
+    "pinyin_tu_vung": "kǒu",
+    "nghia_tu_vung": "nhân khẩu (lượng từ)",
+    "cau_di_kem": "你家里有几口人？",
+    "pinyin_cau_di_kem": "Nǐ jiālǐ yǒu jǐ kǒu rén?",
+    "nghia_cau_di_kem": "Nhà bạn có mấy người?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "家里",
+      "有",
+      "几",
+      "口",
+      "人"
+    ]
+  },
+  {
+    "id": 160,
+    "tu_vung": "块",
+    "pinyin_tu_vung": "kuài",
+    "nghia_tu_vung": "đồng (đơn vị tiền tệ)",
+    "cau_di_kem": "两斤苹果一百块。",
+    "pinyin_cau_di_kem": "Liǎng jīn píngguǒ yībǎi kuài.",
+    "nghia_cau_di_kem": "Hai cân táo một trăm tệ.",
+    "danh_sach_tu_trong_cau": [
+      "两",
+      "斤",
+      "苹果",
+      "一",
+      "百",
+      "块"
+    ]
+  },
+  {
+    "id": 161,
+    "tu_vung": "来",
+    "pinyin_tu_vung": "lái",
+    "nghia_tu_vung": "đến",
+    "cau_di_kem": "你来我家。",
+    "pinyin_cau_di_kem": "Nǐ lái wǒ jiā.",
+    "nghia_cau_di_kem": "Bạn đến nhà tôi đi.",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "来",
+      "我",
+      "家"
+    ]
+  },
+  {
+    "id": 162,
+    "tu_vung": "来到",
+    "pinyin_tu_vung": "láidào",
+    "nghia_tu_vung": "đến nơi",
+    "cau_di_kem": "你来到了吗？",
+    "pinyin_cau_di_kem": "Nǐ láidào le ma?",
+    "nghia_cau_di_kem": "Bạn đã đến chưa?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "来到",
+      "了",
+      "吗"
+    ]
+  },
+  {
+    "id": 163,
+    "tu_vung": "老",
+    "pinyin_tu_vung": "lǎo",
+    "nghia_tu_vung": "già",
+    "cau_di_kem": "妈妈常说他老了。",
+    "pinyin_cau_di_kem": "Māma cháng shuō tā lǎo le.",
+    "nghia_cau_di_kem": "Mẹ thường nói bà ấy già rồi.",
+    "danh_sach_tu_trong_cau": [
+      "妈妈",
+      "常",
+      "说",
+      "他",
+      "老",
+      "了"
+    ]
+  },
+  {
+    "id": 164,
+    "tu_vung": "老人",
+    "pinyin_tu_vung": "lǎorén",
+    "nghia_tu_vung": "người già",
+    "cau_di_kem": "老人们喜欢早上公园运动。",
+    "pinyin_cau_di_kem": "Lǎorénmen xǐhuan zǎoshang gōngyuán yùndòng.",
+    "nghia_cau_di_kem": "Người già thích buổi sáng tập thể dục ở công viên.",
+    "danh_sach_tu_trong_cau": [
+      "老人们",
+      "喜欢",
+      "早上",
+      "公园",
+      "运动"
+    ]
+  },
+  {
+    "id": 165,
+    "tu_vung": "老师",
+    "pinyin_tu_vung": "lǎoshī",
+    "nghia_tu_vung": "giáo viên",
+    "cau_di_kem": "我们的英语老师很严格。",
+    "pinyin_cau_di_kem": "Wǒmen de Yīngyǔ lǎoshī hěn yángé.",
+    "nghia_cau_di_kem": "Giáo viên tiếng Anh của chúng tôi rất nghiêm khắc.",
+    "danh_sach_tu_trong_cau": [
+      "我们",
+      "的",
+      "英语",
+      "老师",
+      "很",
+      "严格"
+    ]
+  },
+  {
+    "id": 166,
+    "tu_vung": "了",
+    "pinyin_tu_vung": "le",
+    "nghia_tu_vung": "rồi (trợ từ)",
+    "cau_di_kem": "我已经做完作业了。",
+    "pinyin_cau_di_kem": "Wǒ yǐjīng zuò wán zuòyè le.",
+    "nghia_cau_di_kem": "Tôi đã làm xong bài tập về nhà rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "已经",
+      "做完",
+      "作业",
+      "了"
+    ]
+  },
+  {
+    "id": 167,
+    "tu_vung": "累",
+    "pinyin_tu_vung": "lèi",
+    "nghia_tu_vung": "mệt",
+    "cau_di_kem": "今天累吗？",
+    "pinyin_cau_di_kem": "Jīntiān lèi ma?",
+    "nghia_cau_di_kem": "Hôm nay có mệt không?",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "累",
+      "吗"
+    ]
+  },
+  {
+    "id": 168,
+    "tu_vung": "冷",
+    "pinyin_tu_vung": "lěng",
+    "nghia_tu_vung": "lạnh",
+    "cau_di_kem": "北京的冬天很冷。",
+    "pinyin_cau_di_kem": "Běijīng de dōngtiān hěn lěng.",
+    "nghia_cau_di_kem": "Mùa đông ở Bắc Kinh rất lạnh.",
+    "danh_sach_tu_trong_cau": [
+      "北京",
+      "的",
+      "冬天",
+      "很",
+      "冷"
+    ]
+  },
+  {
+    "id": 169,
+    "tu_vung": "里面",
+    "pinyin_tu_vung": "lǐmiàn",
+    "nghia_tu_vung": "bên trong",
+    "cau_di_kem": "这里面是什么东西？",
+    "pinyin_cau_di_kem": "Zhè lǐmiàn shì shénme dōngxi?",
+    "nghia_cau_di_kem": "Bên trong này là thứ gì thế?",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "里面",
+      "是",
+      "什么",
+      "东西"
+    ]
+  },
+  {
+    "id": 170,
+    "tu_vung": "两",
+    "pinyin_tu_vung": "liǎng",
+    "nghia_tu_vung": "hai (lượng từ)",
+    "cau_di_kem": "我有两个妹妹。",
+    "pinyin_cau_di_kem": "Wǒ yǒu liǎng gè mèimei.",
+    "nghia_cau_di_kem": "Tôi có hai cô em gái.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "有",
+      "两",
+      "个",
+      "妹妹"
+    ]
+  },
+  {
+    "id": 171,
+    "tu_vung": "零",
+    "pinyin_tu_vung": "líng",
+    "nghia_tu_vung": "số không (0)",
+    "cau_di_kem": "这里冬天气温最低是零度。",
+    "pinyin_cau_di_kem": "Zhèlǐ dōngtiān qìwēn zuìdī shì líng dù.",
+    "nghia_cau_di_kem": "Nhiệt độ thấp nhất mùa đông ở đây là không độ.",
+    "danh_sach_tu_trong_cau": [
+      "这里",
+      "冬天",
+      "气温",
+      "最低",
+      "是",
+      "零",
+      "度"
+    ]
+  },
+  {
+    "id": 172,
+    "tu_vung": "六",
+    "pinyin_tu_vung": "liù",
+    "nghia_tu_vung": "số sáu (6)",
+    "cau_di_kem": "我生日在六月份。",
+    "pinyin_cau_di_kem": "Wǒ shēngrì zài liù yuèfèn.",
+    "nghia_cau_di_kem": "Sinh nhật của tôi vào tháng sáu.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "生日",
+      "在",
+      "六",
+      "月份"
+    ]
+  },
+  {
+    "id": 173,
+    "tu_vung": "楼",
+    "pinyin_tu_vung": "lóu",
+    "nghia_tu_vung": "tầng, lầu",
+    "cau_di_kem": "我家住在一楼。",
+    "pinyin_cau_di_kem": "Wǒ jiā zhù zài yī lóu.",
+    "nghia_cau_di_kem": "Nhà tôi sống ở tầng một.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "家",
+      "住",
+      "在",
+      "一",
+      "楼"
+    ]
+  },
+  {
+    "id": 174,
+    "tu_vung": "楼上",
+    "pinyin_tu_vung": "lóushàng",
+    "nghia_tu_vung": "trên lầu, tầng trên",
+    "cau_di_kem": "我的房间在楼上。",
+    "pinyin_cau_di_kem": "Wǒ de fángjiān zài lóushàng.",
+    "nghia_cau_di_kem": "Phòng của tôi ở tầng trên.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "房间",
+      "在",
+      "楼上"
+    ]
+  },
+  {
+    "id": 175,
+    "tu_vung": "楼下",
+    "pinyin_tu_vung": "lóuxià",
+    "nghia_tu_vung": "dưới lầu, tầng dưới",
+    "cau_di_kem": "我公司楼下有奶茶店。",
+    "pinyin_cau_di_kem": "Wǒ gōngsī lóuxià yǒu nǎichá diàn.",
+    "nghia_cau_di_kem": "Dưới lầu công ty tôi có quán trà sữa.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "公司",
+      "楼下",
+      "有",
+      "奶茶店"
+    ]
+  },
+  {
+    "id": 176,
+    "tu_vung": "路",
+    "pinyin_tu_vung": "lù",
+    "nghia_tu_vung": "con đường",
+    "cau_di_kem": "这条路很长。",
+    "pinyin_cau_di_kem": "Zhè tiáo lù hěn cháng.",
+    "nghia_cau_di_kem": "Con đường này rất dài.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "条",
+      "路",
+      "很",
+      "长"
+    ]
+  },
+  {
+    "id": 177,
+    "tu_vung": "这里",
+    "pinyin_tu_vung": "zhèlǐ",
+    "nghia_tu_vung": "ở đây",
+    "cau_di_kem": "我在这里等你。",
+    "pinyin_cau_di_kem": "Wǒ zài zhèlǐ děng nǐ.",
+    "nghia_cau_di_kem": "Tôi đợi bạn ở đây.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "在",
+      "这里",
+      "等",
+      "你"
+    ]
+  },
+  {
+    "id": 178,
+    "tu_vung": "路上",
+    "pinyin_tu_vung": "lùshang",
+    "nghia_tu_vung": "trên đường",
+    "cau_di_kem": "今天下雨，路上没有几个人。",
+    "pinyin_cau_di_kem": "Jīntiān xiàyǔ, lùshang méiyǒu jǐ gè rén.",
+    "nghia_cau_di_kem": "Hôm nay trời mưa, trên đường không có mấy người.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "下雨",
+      "路上",
+      "没有",
+      "几",
+      "个",
+      "人"
+    ]
+  },
+  {
+    "id": 179,
+    "tu_vung": "妈妈",
+    "pinyin_tu_vung": "māma",
+    "nghia_tu_vung": "mẹ",
+    "cau_di_kem": "我妈妈做饭很好吃。",
+    "pinyin_cau_di_kem": "Wǒ māma zuòfàn hěn hǎochī.",
+    "nghia_cau_di_kem": "Mẹ tôi nấu ăn rất ngon.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "妈妈",
+      "做饭",
+      "很",
+      "好吃"
+    ]
+  },
+  {
+    "id": 180,
+    "tu_vung": "马路",
+    "pinyin_tu_vung": "mǎlù",
+    "nghia_tu_vung": "đường cái, đường lộ",
+    "cau_di_kem": "过马路的时候要小心车辆。",
+    "pinyin_cau_di_kem": "Guò mǎlù de shíhou yào xiǎoxīn chēliàng.",
+    "nghia_cau_di_kem": "Lúc qua đường phải cẩn thận xe cộ.",
+    "danh_sach_tu_trong_cau": [
+      "过",
+      "马路",
+      "的",
+      "时候",
+      "要",
+      "小心",
+      "车辆"
+    ]
+  },
+  {
+    "id": 181,
+    "tu_vung": "马上",
+    "pinyin_tu_vung": "mǎshàng",
+    "nghia_tu_vung": "lập tức, ngay",
+    "cau_di_kem": "等我一会儿，我马上到。",
+    "pinyin_cau_di_kem": "Děng wǒ yīhuìr, wǒ mǎshàng dào.",
+    "nghia_cau_di_kem": "Đợi tôi một chút, tôi đến ngay.",
+    "danh_sach_tu_trong_cau": [
+      "等",
+      "我",
+      "一会儿",
+      "我",
+      "马上",
+      "到"
+    ]
+  },
+  {
+    "id": 182,
+    "tu_vung": "买",
+    "pinyin_tu_vung": "mǎi",
+    "nghia_tu_vung": "mua",
+    "cau_di_kem": "我想去超市买东西。",
+    "pinyin_cau_di_kem": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+    "nghia_cau_di_kem": "Tôi muốn đi siêu thị mua đồ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "想",
+      "去",
+      "超市",
+      "买",
+      "东西"
+    ]
+  },
+  {
+    "id": 183,
+    "tu_vung": "没有",
+    "pinyin_tu_vung": "méiyǒu",
+    "nghia_tu_vung": "không có, không",
+    "cau_di_kem": "我没有这么说。",
+    "pinyin_cau_di_kem": "Wǒ méiyǒu zhème shuō.",
+    "nghia_cau_di_kem": "Tôi không có nói như vậy.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "没有",
+      "这么",
+      "说"
+    ]
+  },
+  {
+    "id": 184,
+    "tu_vung": "没关系",
+    "pinyin_tu_vung": "méi guānxi",
+    "nghia_tu_vung": "không sao đâu",
+    "cau_di_kem": "对不起，没关系。",
+    "pinyin_cau_di_kem": "Duìbuqǐ, méi guānxi.",
+    "nghia_cau_di_kem": "Xin lỗi. Không sao đâu.",
+    "danh_sach_tu_trong_cau": [
+      "对不起",
+      "没关系"
+    ]
+  },
+  {
+    "id": 185,
+    "tu_vung": "没什么",
+    "pinyin_tu_vung": "méi shénme",
+    "nghia_tu_vung": "không có gì",
+    "cau_di_kem": "谢谢你，没什么。",
+    "pinyin_cau_di_kem": "Xièxie nǐ, méi shénme.",
+    "nghia_cau_di_kem": "Cảm ơn bạn. Không có gì.",
+    "danh_sach_tu_trong_cau": [
+      "谢谢",
+      "你",
+      "没什么"
+    ]
+  },
+  {
+    "id": 186,
+    "tu_vung": "没事",
+    "pinyin_tu_vung": "méi shì",
+    "nghia_tu_vung": "không có việc gì, rảnh",
+    "cau_di_kem": "我明天没事，我们去玩吧。",
+    "pinyin_cau_di_kem": "Wǒ míngtiān méi shì, wǒmen qù wán ba.",
+    "nghia_cau_di_kem": "Ngày mai tôi không có việc gì, chúng ta đi chơi đi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "明天",
+      "没事",
+      "我们",
+      "去",
+      "玩",
+      "吧"
+    ]
+  },
+  {
+    "id": 187,
+    "tu_vung": "门",
+    "pinyin_tu_vung": "mén",
+    "nghia_tu_vung": "cửa",
+    "cau_di_kem": "我家的门上贴着字。",
+    "pinyin_cau_di_kem": "Wǒ jiā de mén shang tiē zhe zì.",
+    "nghia_cau_di_kem": "Trên cửa nhà tôi có dán chữ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "家",
+      "的",
+      "门",
+      "上",
+      "贴着",
+      "字"
+    ]
+  },
+  {
+    "id": 188,
+    "tu_vung": "门口",
+    "pinyin_tu_vung": "ménkǒu",
+    "nghia_tu_vung": "cổng, trước cửa",
+    "cau_di_kem": "我在学校门口等你。",
+    "pinyin_cau_di_kem": "Wǒ zài xuéxiào ménkǒu děng nǐ.",
+    "nghia_cau_di_kem": "Tôi đợi bạn ở cổng trường học.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "在",
+      "学校",
+      "门口",
+      "等",
+      "你"
+    ]
+  },
+  {
+    "id": 189,
+    "tu_vung": "门票",
+    "pinyin_tu_vung": "ménpiào",
+    "nghia_tu_vung": "vé vào cửa",
+    "cau_di_kem": "这里要买门票才能进去。",
+    "pinyin_cau_di_kem": "Zhèlǐ yào mǎi ménpiào cái néng jìnqù.",
+    "nghia_cau_di_kem": "Ở đây phải mua vé vào cửa mới vào được.",
+    "danh_sach_tu_trong_cau": [
+      "这里",
+      "要",
+      "买",
+      "门票",
+      "才能",
+      "进去"
+    ]
+  },
+  {
+    "id": 190,
+    "tu_vung": "们",
+    "pinyin_tu_vung": "men",
+    "nghia_tu_vung": "các, chúng (chỉ số nhiều)",
+    "cau_di_kem": "我们都是学生。",
+    "pinyin_cau_di_kem": "Wǒmen dōu shì xuésheng.",
+    "nghia_cau_di_kem": "Chúng tôi đều là học sinh.",
+    "danh_sach_tu_trong_cau": [
+      "我们",
+      "都",
+      "是",
+      "学生"
+    ]
+  },
+  {
+    "id": 191,
+    "tu_vung": "米饭",
+    "pinyin_tu_vung": "mǐfàn",
+    "nghia_tu_vung": "cơm trắng",
+    "cau_di_kem": "我不想吃包子，想吃米饭。",
+    "pinyin_cau_di_kem": "Wǒ bù xiǎng chī bāozi, xiǎng chī mǐfàn.",
+    "nghia_cau_di_kem": "Tôi không muốn ăn bánh bao, muốn ăn cơm trắng.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "不",
+      "想",
+      "吃",
+      "包子",
+      "想",
+      "吃",
+      "米饭"
+    ]
+  },
+  {
+    "id": 192,
+    "tu_vung": "面包",
+    "pinyin_tu_vung": "miànbāo",
+    "nghia_tu_vung": "bánh mì",
+    "cau_di_kem": "早上我吃了面包。",
+    "pinyin_cau_di_kem": "Zǎoshang wǒ chī le miànbāo.",
+    "nghia_cau_di_kem": "Buổi sáng tôi đã ăn bánh mì.",
+    "danh_sach_tu_trong_cau": [
+      "早上",
+      "我",
+      "吃",
+      "了",
+      "面包"
+    ]
+  },
+  {
+    "id": 193,
+    "tu_vung": "面条",
+    "pinyin_tu_vung": "miàntiáo",
+    "nghia_tu_vung": "mì sợi",
+    "cau_di_kem": "我不喜欢吃面条。",
+    "pinyin_cau_di_kem": "Wǒ bù xǐhuan chī miàntiáo.",
+    "nghia_cau_di_kem": "Tôi không thích ăn mì sợi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "不",
+      "喜欢",
+      "吃",
+      "面条"
+    ]
+  },
+  {
+    "id": 194,
+    "tu_vung": "名字",
+    "pinyin_tu_vung": "míngzi",
+    "nghia_tu_vung": "tên",
+    "cau_di_kem": "你的名字很好听。",
+    "pinyin_cau_di_kem": "Nǐ de míngzi hěn hǎotīng.",
+    "nghia_cau_di_kem": "Tên của bạn nghe rất hay.",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "的",
+      "名字",
+      "很",
+      "好听"
+    ]
+  },
+  {
+    "id": 195,
+    "tu_vung": "明白",
+    "pinyin_tu_vung": "míngbai",
+    "nghia_tu_vung": "hiểu rõ",
+    "cau_di_kem": "我明白了这句话的意思。",
+    "pinyin_cau_di_kem": "Wǒ míngbai le zhè jù huà de yìsi.",
+    "nghia_cau_di_kem": "Tôi đã hiểu rõ ý nghĩa của câu nói này.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "明白",
+      "了",
+      "这",
+      "句",
+      "话",
+      "的",
+      "意思"
+    ]
+  },
+  {
+    "id": 196,
+    "tu_vung": "明年",
+    "pinyin_tu_vung": "míngnián",
+    "nghia_tu_vung": "năm sau",
+    "cau_di_kem": "明年我想去北京。",
+    "pinyin_cau_di_kem": "Míngnián wǒ xiǎng qù Běijīng.",
+    "nghia_cau_di_kem": "Năm sau tôi muốn đi Bắc Kinh.",
+    "danh_sach_tu_trong_cau": [
+      "明年",
+      "我",
+      "想",
+      "去",
+      "北京"
+    ]
+  },
+  {
+    "id": 197,
+    "tu_vung": "明天",
+    "pinyin_tu_vung": "míngtiān",
+    "nghia_tu_vung": "ngày mai",
+    "cau_di_kem": "明天你想去看电影吗？",
+    "pinyin_cau_di_kem": "Míngtiān nǐ xiǎng qù kàn diànyǐng ma?",
+    "nghia_cau_di_kem": "Ngày mai bạn có muốn đi xem phim không?",
+    "danh_sach_tu_trong_cau": [
+      "明天",
+      "你",
+      "想",
+      "去",
+      "看",
+      "电影",
+      "吗"
+    ]
+  },
+  {
+    "id": 198,
+    "tu_vung": "拿",
+    "pinyin_tu_vung": "ná",
+    "nghia_tu_vung": "cầm, lấy",
+    "cau_di_kem": "我回家拿几件衣服。",
+    "pinyin_cau_di_kem": "Wǒ huíjiā ná jǐ jiàn yīfu.",
+    "nghia_cau_di_kem": "Tôi về nhà lấy mấy bộ quần áo.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "回家",
+      "拿",
+      "几",
+      "件",
+      "衣服"
+    ]
+  },
+  {
+    "id": 199,
+    "tu_vung": "哪",
+    "pinyin_tu_vung": "nǎ",
+    "nghia_tu_vung": "nào",
+    "cau_di_kem": "哪位同学会说汉语？",
+    "pinyin_cau_di_kem": "Nǎ wèi tóngxué huì shuō Hànyǔ?",
+    "nghia_cau_di_kem": "Bạn học nào biết nói tiếng Trung?",
+    "danh_sach_tu_trong_cau": [
+      "哪",
+      "位",
+      "同学",
+      "会",
+      "说",
+      "汉语"
+    ]
+  },
+  {
+    "id": 200,
+    "tu_vung": "哪儿",
+    "pinyin_tu_vung": "nǎr",
+    "nghia_tu_vung": "ở đâu",
+    "cau_di_kem": "请问教学楼在哪？",
+    "pinyin_cau_di_kem": "Qǐngwèn jiàoxuélóu zài nǎ?",
+    "nghia_cau_di_kem": "Xin hỏi tòa nhà giảng đường ở đâu?",
+    "danh_sach_tu_trong_cau": [
+      "请问",
+      "教学楼",
+      "在",
+      "哪"
+    ]
+  },
+  {
+    "id": 201,
+    "tu_vung": "这些",
+    "pinyin_tu_vung": "zhèxiē",
+    "nghia_tu_vung": "những cái này",
+    "cau_di_kem": "这些书是你的书。",
+    "pinyin_cau_di_kem": "Zhèxiē shū shì nǐ de shū.",
+    "nghia_cau_di_kem": "Những quyển sách này là sách của bạn.",
+    "danh_sach_tu_trong_cau": [
+      "这些",
+      "书",
+      "是",
+      "你",
+      "的",
+      "书"
+    ]
+  },
+  {
+    "id": 202,
+    "tu_vung": "那",
+    "pinyin_tu_vung": "nà",
+    "nghia_tu_vung": "đó, kia",
+    "cau_di_kem": "那是我的同学。",
+    "pinyin_cau_di_kem": "Nà shì wǒ de tóngxué.",
+    "nghia_cau_di_kem": "Đó là bạn học của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "那",
+      "是",
+      "我",
+      "的",
+      "同学"
+    ]
+  },
+  {
+    "id": 203,
+    "tu_vung": "那边",
+    "pinyin_tu_vung": "nàbiān",
+    "nghia_tu_vung": "bên kia, phía kia",
+    "cau_di_kem": "那边是学校食堂。",
+    "pinyin_cau_di_kem": "Nàbiān shì xuéxiào shítáng.",
+    "nghia_cau_di_kem": "Phía kia là nhà ăn trường học.",
+    "danh_sach_tu_trong_cau": [
+      "那边",
+      "是",
+      "学校",
+      "食堂"
+    ]
+  },
+  {
+    "id": 204,
+    "tu_vung": "那里",
+    "pinyin_tu_vung": "nàlǐ",
+    "nghia_tu_vung": "chỗ đó, nơi đó",
+    "cau_di_kem": "那里是什么地方？",
+    "pinyin_cau_di_kem": "Nàlǐ shì shénme dìfang?",
+    "nghia_cau_di_kem": "Nơi đó là chỗ nào thế?",
+    "danh_sach_tu_trong_cau": [
+      "那里",
+      "是",
+      "什么",
+      "地方"
+    ]
+  },
+  {
+    "id": 205,
+    "tu_vung": "那",
+    "pinyin_tu_vung": "nà",
+    "nghia_tu_vung": "ở đó",
+    "cau_di_kem": "他一直在那坐着。",
+    "pinyin_cau_di_kem": "Tā yīzhí zài nà zuò zhe.",
+    "nghia_cau_di_kem": "Anh ấy vẫn luôn ngồi ở đó.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "一直",
+      "在",
+      "那",
+      "坐着"
+    ]
+  },
+  {
+    "id": 206,
+    "tu_vung": "那些",
+    "pinyin_tu_vung": "nàxiē",
+    "nghia_tu_vung": "những cái kia",
+    "cau_di_kem": "那些花真美。",
+    "pinyin_cau_di_kem": "Nàxiē huā zhēn měi.",
+    "nghia_cau_di_kem": "Những bông hoa kia thật đẹp.",
+    "danh_sach_tu_trong_cau": [
+      "那些",
+      "花",
+      "真",
+      "美"
+    ]
+  },
+  {
+    "id": 207,
+    "tu_vung": "牛奶",
+    "pinyin_tu_vung": "niúnǎi",
+    "nghia_tu_vung": "sữa bò",
+    "cau_di_kem": "我每天喝一瓶牛奶。",
+    "pinyin_cau_di_kem": "Wǒ měitiān hē yī píng niúnǎi.",
+    "nghia_cau_di_kem": "Mỗi ngày tôi uống một chai sữa bò.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "每天",
+      "喝",
+      "一",
+      "瓶",
+      "牛奶"
+    ]
+  },
+  {
+    "id": 208,
+    "tu_vung": "奶奶",
+    "pinyin_tu_vung": "nǎinai",
+    "nghia_tu_vung": "bà nội",
+    "cau_di_kem": "我的奶奶对我很好。",
+    "pinyin_cau_di_kem": "Wǒ de nǎinai duì wǒ hěn hǎo.",
+    "nghia_cau_di_kem": "Bà nội tôi đối với tôi rất tốt.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "奶奶",
+      "对",
+      "我",
+      "很",
+      "好"
+    ]
+  },
+  {
+    "id": 209,
+    "tu_vung": "南边",
+    "pinyin_tu_vung": "nánbiān",
+    "nghia_tu_vung": "phía nam",
+    "cau_di_kem": "那边是南边。",
+    "pinyin_cau_di_kem": "Nàbiān shì nánbiān.",
+    "nghia_cau_di_kem": "Phía kia là phía nam.",
+    "danh_sach_tu_trong_cau": [
+      "那边",
+      "是",
+      "南边"
+    ]
+  },
+  {
+    "id": 210,
+    "tu_vung": "男朋友",
+    "pinyin_tu_vung": "nánpéngyou",
+    "nghia_tu_vung": "bạn trai",
+    "cau_di_kem": "这是我男朋友。",
+    "pinyin_cau_di_kem": "Zhè shì wǒ nánpéngyou.",
+    "nghia_cau_di_kem": "Đây là bạn trai tôi.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "是",
+      "我",
+      "男朋友"
+    ]
+  },
+  {
+    "id": 211,
+    "tu_vung": "男人",
+    "pinyin_tu_vung": "nánrén",
+    "nghia_tu_vung": "người đàn ông",
+    "cau_di_kem": "那个男人是他的爸爸。",
+    "pinyin_cau_di_kem": "Nàge nánrén shì tā de bàba.",
+    "nghia_cau_di_kem": "Người đàn ông đó là bố của anh ấy.",
+    "danh_sach_tu_trong_cau": [
+      "那个",
+      "男人",
+      "是",
+      "他",
+      "的",
+      "爸爸"
+    ]
+  },
+  {
+    "id": 212,
+    "tu_vung": "男生",
+    "pinyin_tu_vung": "nánshēng",
+    "nghia_tu_vung": "con trai, nam sinh",
+    "cau_di_kem": "男生都喜欢打游戏。",
+    "pinyin_cau_di_kem": "Nánshēng dōu xǐhuan dǎ yóuxì.",
+    "nghia_cau_di_kem": "Con trai đều thích chơi game.",
+    "danh_sach_tu_trong_cau": [
+      "男生",
+      "都",
+      "喜欢",
+      "打",
+      "游戏"
+    ]
+  },
+  {
+    "id": 213,
+    "tu_vung": "南门",
+    "pinyin_tu_vung": "nánmén",
+    "nghia_tu_vung": "cổng nam",
+    "cau_di_kem": "我在南门等你。",
+    "pinyin_cau_di_kem": "Wǒ zài nánmén děng nǐ.",
+    "nghia_cau_di_kem": "Tôi đợi bạn ở cổng nam.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "在",
+      "南门",
+      "等",
+      "你"
+    ]
+  },
+  {
+    "id": 214,
+    "tu_vung": "南边",
+    "pinyin_tu_vung": "nánbiān",
+    "nghia_tu_vung": "phía nam",
+    "cau_di_kem": "图书馆在学校南边。",
+    "pinyin_cau_di_kem": "Túshūguǎn zài xuéxiào nánbiān.",
+    "nghia_cau_di_kem": "Thư viện ở phía nam trường học.",
+    "danh_sach_tu_trong_cau": [
+      "图书馆",
+      "在",
+      "学校",
+      "南边"
+    ]
+  },
+  {
+    "id": 215,
+    "tu_vung": "难",
+    "pinyin_tu_vung": "nán",
+    "nghia_tu_vung": "khó",
+    "cau_di_kem": "这道题太难了，我不会做。",
+    "pinyin_cau_di_kem": "Zhè dào tí tài nán le, wǒ bù huì zuò.",
+    "nghia_cau_di_kem": "Bài này khó quá rồi, tôi không biết làm.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "道",
+      "题",
+      "太",
+      "难",
+      "了",
+      "我",
+      "不会",
+      "做"
+    ]
+  },
+  {
+    "id": 216,
+    "tu_vung": "能",
+    "pinyin_tu_vung": "néng",
+    "nghia_tu_vung": "có thể",
+    "cau_di_kem": "你能帮我一下吗？",
+    "pinyin_cau_di_kem": "Nǐ néng bāng wǒ yīxià ma?",
+    "nghia_cau_di_kem": "Bạn có thể giúp tôi một chút không?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "能",
+      "帮",
+      "我",
+      "一下",
+      "吗"
+    ]
+  },
+  {
+    "id": 217,
+    "tu_vung": "你",
+    "pinyin_tu_vung": "nǐ",
+    "nghia_tu_vung": "bạn",
+    "cau_di_kem": "你昨天为什么没有来上课？",
+    "pinyin_cau_di_kem": "Nǐ zuótiān wèishénme méiyǒu lái shàngkè?",
+    "nghia_cau_di_kem": "Hôm qua tại sao bạn không đến lớp?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "昨天",
+      "为什么",
+      "没有",
+      "来",
+      "上课"
+    ]
+  },
+  {
+    "id": 218,
+    "tu_vung": "你们",
+    "pinyin_tu_vung": "nǐmen",
+    "nghia_tu_vung": "các bạn",
+    "cau_di_kem": "你们想去哪里？",
+    "pinyin_cau_di_kem": "Nǐmen xiǎng qù nǎlǐ?",
+    "nghia_cau_di_kem": "Các bạn muốn đi đâu?",
+    "danh_sach_tu_trong_cau": [
+      "你们",
+      "想",
+      "去",
+      "哪里"
+    ]
+  },
+  {
+    "id": 219,
+    "tu_vung": "年",
+    "pinyin_tu_vung": "nián",
+    "nghia_tu_vung": "năm",
+    "cau_di_kem": "你是哪一年出生的？",
+    "pinyin_cau_di_kem": "Nǐ shì nǎ yī nián chūshēng de?",
+    "nghia_cau_di_kem": "Bạn sinh năm nào?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "是",
+      "哪",
+      "一",
+      "年",
+      "出生",
+      "的"
+    ]
+  },
+  {
+    "id": 220,
+    "tu_vung": "您",
+    "pinyin_tu_vung": "nín",
+    "nghia_tu_vung": "ngài, ông/bà (kính ngữ)",
+    "cau_di_kem": "不好意思，让您久等了。",
+    "pinyin_cau_di_kem": "Bù hǎoyìsi, ràng nín jiǔ děng le.",
+    "nghia_cau_di_kem": "Xin lỗi, để ngài phải đợi lâu rồi.",
+    "danh_sach_tu_trong_cau": [
+      "不好意思",
+      "让",
+      "您",
+      "久",
+      "等",
+      "了"
+    ]
+  },
+  {
+    "id": 221,
+    "tu_vung": "牛奶",
+    "pinyin_tu_vung": "niúnǎi",
+    "nghia_tu_vung": "sữa bò",
+    "cau_di_kem": "我想买一瓶牛奶。",
+    "pinyin_cau_di_kem": "Wǒ xiǎng mǎi yī píng niúnǎi.",
+    "nghia_cau_di_kem": "Tôi muốn mua một chai sữa bò.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "想",
+      "买",
+      "一",
+      "瓶",
+      "牛奶"
+    ]
+  },
+  {
+    "id": 222,
+    "tu_vung": "女",
+    "pinyin_tu_vung": "nǚ",
+    "nghia_tu_vung": "nữ",
+    "cau_di_kem": "我的孩子的性别是女。",
+    "pinyin_cau_di_kem": "Wǒ de háizi de xìngbié shì nǚ.",
+    "nghia_cau_di_kem": "Giới tính con tôi là nữ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "孩子",
+      "的",
+      "性别",
+      "是",
+      "女"
+    ]
+  },
+  {
+    "id": 223,
+    "tu_vung": "女儿",
+    "pinyin_tu_vung": "nǚ'ér",
+    "nghia_tu_vung": "con gái",
+    "cau_di_kem": "我的女儿今年四岁。",
+    "pinyin_cau_di_kem": "Wǒ de nǚ'ér jīnnián sì suì.",
+    "nghia_cau_di_kem": "Con gái tôi năm nay bốn tuổi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "女儿",
+      "今年",
+      "四",
+      "岁"
+    ]
+  },
+  {
+    "id": 224,
+    "tu_vung": "女孩",
+    "pinyin_tu_vung": "nǚhái",
+    "nghia_tu_vung": "cô gái, bé gái",
+    "cau_di_kem": "这个女孩真可爱。",
+    "pinyin_cau_di_kem": "Zhège nǚhái zhēn kě'ài.",
+    "nghia_cau_di_kem": "Cô bé này thật đáng yêu.",
+    "danh_sach_tu_trong_cau": [
+      "这个",
+      "女孩",
+      "真",
+      "可爱"
+    ]
+  },
+  {
+    "id": 225,
+    "tu_vung": "女朋友",
+    "pinyin_tu_vung": "nǚpéngyou",
+    "nghia_tu_vung": "bạn gái",
+    "cau_di_kem": "我的女朋友比我小一岁。",
+    "pinyin_cau_di_kem": "Wǒ de nǚpéngyou bǐ wǒ xiǎo yī suì.",
+    "nghia_cau_di_kem": "Bạn gái tôi nhỏ hơn tôi một tuổi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "女朋友",
+      "比",
+      "我",
+      "小",
+      "一",
+      "岁"
+    ]
+  },
+  {
+    "id": 226,
+    "tu_vung": "女人",
+    "pinyin_tu_vung": "nǚrén",
+    "nghia_tu_vung": "người phụ nữ",
+    "cau_di_kem": "女人都喜欢化妆。",
+    "pinyin_cau_di_kem": "Nǚrén dōu xǐhuan huàzhuāng.",
+    "nghia_cau_di_kem": "Phụ nữ đều thích trang điểm.",
+    "danh_sach_tu_trong_cau": [
+      "女人",
+      "都",
+      "喜欢",
+      "化妆"
+    ]
+  },
+  {
+    "id": 227,
+    "tu_vung": "旁边",
+    "pinyin_tu_vung": "pángbiān",
+    "nghia_tu_vung": "bên cạnh",
+    "cau_di_kem": "他旁边的那个人是谁？",
+    "pinyin_cau_di_kem": "Tā pángbiān de nàge rén shì shéi?",
+    "nghia_cau_di_kem": "Người bên cạnh anh ấy là ai thế?",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "旁边",
+      "的",
+      "那个",
+      "人",
+      "是",
+      "谁"
+    ]
+  },
+  {
+    "id": 228,
+    "tu_vung": "朋友",
+    "pinyin_tu_vung": "péngyou",
+    "nghia_tu_vung": "bạn bè",
+    "cau_di_kem": "他是我的好朋友。",
+    "pinyin_cau_di_kem": "Tā shì wǒ de hǎo péngyou.",
+    "nghia_cau_di_kem": "Anh ấy là bạn tốt của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "是",
+      "我",
+      "的",
+      "好",
+      "朋友"
+    ]
+  },
+  {
+    "id": 229,
+    "tu_vung": "票",
+    "pinyin_tu_vung": "piào",
+    "nghia_tu_vung": "vé",
+    "cau_di_kem": "我买了明天回河内的车票。",
+    "pinyin_cau_di_kem": "Wǒ mǎi le míngtiān huí Hénèi de chēpiào.",
+    "nghia_cau_di_kem": "Tôi đã mua vé xe ngày mai về Hà Nội.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "买",
+      "了",
+      "明天",
+      "回",
+      "河内",
+      "的",
+      "车票"
+    ]
+  },
+  {
+    "id": 230,
+    "tu_vung": "七",
+    "pinyin_tu_vung": "qī",
+    "nghia_tu_vung": "số bảy (7)",
+    "cau_di_kem": "我在这里工作七年了。",
+    "pinyin_cau_di_kem": "Wǒ zài zhèlǐ gōngzuò qī nián le.",
+    "nghia_cau_di_kem": "Tôi làm việc ở đây bảy năm rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "在",
+      "这里",
+      "工作",
+      "七",
+      "年",
+      "了"
+    ]
+  },
+  {
+    "id": 231,
+    "tu_vung": "起来",
+    "pinyin_tu_vung": "qǐlái",
+    "nghia_tu_vung": "đứng lên, dậy",
+    "cau_di_kem": "老师让他站起来。",
+    "pinyin_cau_di_kem": "Lǎoshī ràng tā zhàn qǐlái.",
+    "nghia_cau_di_kem": "Giáo viên bảo cậu ấy đứng lên.",
+    "danh_sach_tu_trong_cau": [
+      "老师",
+      "让",
+      "他",
+      "站",
+      "起来"
+    ]
+  },
+  {
+    "id": 232,
+    "tu_vung": "起床",
+    "pinyin_tu_vung": "qǐchuáng",
+    "nghia_tu_vung": "thức dậy, rời giường",
+    "cau_di_kem": "他还没有起床。",
+    "pinyin_cau_di_kem": "Tā hái méiyǒu qǐchuáng.",
+    "nghia_cau_di_kem": "Cậu ấy vẫn chưa thức dậy.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "还",
+      "没有",
+      "起床"
+    ]
+  },
+  {
+    "id": 233,
+    "tu_vung": "起床",
+    "pinyin_tu_vung": "qǐchuáng",
+    "nghia_tu_vung": "thức dậy",
+    "cau_di_kem": "别睡了，快起床。",
+    "pinyin_cau_di_kem": "Bié shuì le, kuài qǐchuáng.",
+    "nghia_cau_di_kem": "Đừng ngủ nữa, mau dậy đi.",
+    "danh_sach_tu_trong_cau": [
+      "别",
+      "睡",
+      "了",
+      "快",
+      "起床"
+    ]
+  },
+  {
+    "id": 234,
+    "tu_vung": "汽车",
+    "pinyin_tu_vung": "qìchē",
+    "nghia_tu_vung": "xe ô tô",
+    "cau_di_kem": "这辆汽车是谁的车？",
+    "pinyin_cau_di_kem": "Zhè liàng qìchē shì shéi de chē?",
+    "nghia_cau_di_kem": "Chiếc ô tô này là xe của ai?",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "辆",
+      "汽车",
+      "是",
+      "谁",
+      "的",
+      "车"
+    ]
+  },
+  {
+    "id": 235,
+    "tu_vung": "前",
+    "pinyin_tu_vung": "qián",
+    "nghia_tu_vung": "trước khi",
+    "cau_di_kem": "我睡觉前听音乐。",
+    "pinyin_cau_di_kem": "Wǒ shuìjiào qián tīng yīnyuè.",
+    "nghia_cau_di_kem": "Tôi nghe nhạc trước khi đi ngủ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "睡觉",
+      "前",
+      "听",
+      "音乐"
+    ]
+  },
+  {
+    "id": 236,
+    "tu_vung": "前",
+    "pinyin_tu_vung": "qián",
+    "nghia_tu_vung": "phía trước",
+    "cau_di_kem": "我现在在校门前。",
+    "pinyin_cau_di_kem": "Wǒ xiànzài zài xiàomén qián.",
+    "nghia_cau_di_kem": "Bây giờ tôi đang ở trước cổng trường.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "现在",
+      "在",
+      "校门",
+      "前"
+    ]
+  },
+  {
+    "id": 237,
+    "tu_vung": "前天",
+    "pinyin_tu_vung": "qiántiān",
+    "nghia_tu_vung": "hôm kia",
+    "cau_di_kem": "他前天就回学校了。",
+    "pinyin_cau_di_kem": "Tā qiántiān jiù huí xuéxiào le.",
+    "nghia_cau_di_kem": "Hôm kia anh ấy đã về trường rồi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "前天",
+      "就",
+      "回",
+      "学校",
+      "了"
+    ]
+  },
+  {
+    "id": 238,
+    "tu_vung": "钱",
+    "pinyin_tu_vung": "qián",
+    "nghia_tu_vung": "tiền",
+    "cau_di_kem": "一个西瓜多少钱？",
+    "pinyin_cau_di_kem": "Yī gè xīguā duōshao qián?",
+    "nghia_cau_di_kem": "Một quả dưa hấu bao nhiêu tiền?",
+    "danh_sach_tu_trong_cau": [
+      "一",
+      "个",
+      "西瓜",
+      "多少",
+      "钱"
+    ]
+  },
+  {
+    "id": 239,
+    "tu_vung": "钱包",
+    "pinyin_tu_vung": "qiánbāo",
+    "nghia_tu_vung": "ví tiền",
+    "cau_di_kem": "我忘记带钱包了。",
+    "pinyin_cau_di_kem": "Wǒ wàngjì dài qiánbāo le.",
+    "nghia_cau_di_kem": "Tôi quên mang ví tiền rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "忘记",
+      "带",
+      "钱包",
+      "了"
+    ]
+  },
+  {
+    "id": 240,
+    "tu_vung": "请",
+    "pinyin_tu_vung": "qǐng",
+    "nghia_tu_vung": "mời",
+    "cau_di_kem": "我请你吃饭。",
+    "pinyin_cau_di_kem": "Wǒ qǐng nǐ chīfàn.",
+    "nghia_cau_di_kem": "Tôi mời bạn ăn cơm.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "请",
+      "你",
+      "吃饭"
+    ]
+  },
+  {
+    "id": 241,
+    "tu_vung": "请假",
+    "pinyin_tu_vung": "qǐngjià",
+    "nghia_tu_vung": "xin nghỉ phép",
+    "cau_di_kem": "我生病了，所以想请假。",
+    "pinyin_cau_di_kem": "Wǒ shēngbìng le, suǒyǐ xiǎng qǐngjià.",
+    "nghia_cau_di_kem": "Tôi bị ốm rồi, nên muốn xin nghỉ phép.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "生病",
+      "了",
+      "所以",
+      "想",
+      "请假"
+    ]
+  },
+  {
+    "id": 242,
+    "tu_vung": "请进",
+    "pinyin_tu_vung": "qǐngjìn",
+    "nghia_tu_vung": "mời vào",
+    "cau_di_kem": "不好意思，等久了，快请进。",
+    "pinyin_cau_di_kem": "Bù hǎoyìsi, děng jiǔ le, kuài qǐngjìn.",
+    "nghia_cau_di_kem": "Xin lỗi, đợi lâu rồi, mau mời vào.",
+    "danh_sach_tu_trong_cau": [
+      "不好意思",
+      "等",
+      "久",
+      "了",
+      "快",
+      "请进"
+    ]
+  },
+  {
+    "id": 243,
+    "tu_vung": "请问",
+    "pinyin_tu_vung": "qǐngwèn",
+    "nghia_tu_vung": "xin hỏi",
+    "cau_di_kem": "请问这本书是你的书吗？",
+    "pinyin_cau_di_kem": "Qǐngwèn zhè běn shū shì nǐ de shū ma?",
+    "nghia_cau_di_kem": "Xin hỏi quyển sách này là sách của bạn phải không?",
+    "danh_sach_tu_trong_cau": [
+      "请问",
+      "这",
+      "本",
+      "书",
+      "是",
+      "你",
+      "的",
+      "书",
+      "吗"
+    ]
+  },
+  {
+    "id": 244,
+    "tu_vung": "请坐",
+    "pinyin_tu_vung": "qǐngzuò",
+    "nghia_tu_vung": "mời ngồi",
+    "cau_di_kem": "欢迎来我家，大家请坐。",
+    "pinyin_cau_di_kem": "Huānyíng lái wǒ jiā, dàjiā qǐngzuò.",
+    "nghia_cau_di_kem": "Chào mừng đến nhà tôi, mọi người mời ngồi.",
+    "danh_sach_tu_trong_cau": [
+      "欢迎",
+      "来",
+      "我",
+      "家",
+      "大家",
+      "请坐"
+    ]
+  },
+  {
+    "id": 245,
+    "tu_vung": "球",
+    "pinyin_tu_vung": "qiú",
+    "nghia_tu_vung": "quả bóng",
+    "cau_di_kem": "这个球的颜色是黄色。",
+    "pinyin_cau_di_kem": "Zhège qiú de yánsè shì huángsè.",
+    "nghia_cau_di_kem": "Màu sắc của quả bóng này là màu vàng.",
+    "danh_sach_tu_trong_cau": [
+      "这个",
+      "球",
+      "的",
+      "颜色",
+      "是",
+      "黄色"
+    ]
+  },
+  {
+    "id": 246,
+    "tu_vung": "去",
+    "pinyin_tu_vung": "qù",
+    "nghia_tu_vung": "đi",
+    "cau_di_kem": "我想跟你去玩。",
+    "pinyin_cau_di_kem": "Wǒ xiǎng gēn nǐ qù wán.",
+    "nghia_cau_di_kem": "Tôi muốn đi chơi với bạn.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "想",
+      "跟",
+      "你",
+      "去",
+      "玩"
+    ]
+  },
+  {
+    "id": 247,
+    "tu_vung": "去年",
+    "pinyin_tu_vung": "qùnián",
+    "nghia_tu_vung": "năm ngoái",
+    "cau_di_kem": "我去年去中国玩了。",
+    "pinyin_cau_di_kem": "Wǒ qùnián qù Zhōngguó wán le.",
+    "nghia_cau_di_kem": "Năm ngoái tôi đã đi Trung Quốc chơi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "去年",
+      "去",
+      "中国",
+      "玩",
+      "了"
+    ]
+  },
+  {
+    "id": 248,
+    "tu_vung": "热",
+    "pinyin_tu_vung": "rè",
+    "nghia_tu_vung": "nóng",
+    "cau_di_kem": "河内的夏天非常热。",
+    "pinyin_cau_di_kem": "Hénèi de xiàtiān fēicháng rè.",
+    "nghia_cau_di_kem": "Mùa hè ở Hà Nội vô cùng nóng.",
+    "danh_sach_tu_trong_cau": [
+      "河内",
+      "的",
+      "夏天",
+      "非常",
+      "热"
+    ]
+  },
+  {
+    "id": 249,
+    "tu_vung": "人",
+    "pinyin_tu_vung": "rén",
+    "nghia_tu_vung": "người",
+    "cau_di_kem": "周末去公园的人很多。",
+    "pinyin_cau_di_kem": "Zhōumò qù gōngyuán de rén hěn duō.",
+    "nghia_cau_di_kem": "Người đi công viên vào cuối tuần rất đông.",
+    "danh_sach_tu_trong_cau": [
+      "周末",
+      "去",
+      "公园",
+      "的",
+      "人",
+      "很",
+      "多"
+    ]
+  },
+  {
+    "id": 250,
+    "tu_vung": "认真",
+    "pinyin_tu_vung": "rènzhēn",
+    "nghia_tu_vung": "chăm chỉ, nghiêm túc",
+    "cau_di_kem": "他学得很认真。",
+    "pinyin_cau_di_kem": "Tā xué de hěn rènzhēn.",
+    "nghia_cau_di_kem": "Cậu ấy học rất chăm chỉ.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "学",
+      "得",
+      "很",
+      "认真"
+    ]
+  },
+  {
+    "id": 251,
+    "tu_vung": "日",
+    "pinyin_tu_vung": "rì",
+    "nghia_tu_vung": "ngày",
+    "cau_di_kem": "今天是几月几日？",
+    "pinyin_cau_di_kem": "Jīntiān shì jǐ yuè jǐ rì?",
+    "nghia_cau_di_kem": "Hôm nay là ngày mấy tháng mấy?",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "是",
+      "几",
+      "月",
+      "几",
+      "日"
+    ]
+  },
+  {
+    "id": 252,
+    "tu_vung": "日期",
+    "pinyin_tu_vung": "rìqī",
+    "nghia_tu_vung": "ngày tháng",
+    "cau_di_kem": "你们开学的日期是哪一天？",
+    "pinyin_cau_di_kem": "Nǐmen kāixué de rìqī shì nǎ yī tiān?",
+    "nghia_cau_di_kem": "Ngày khai giảng của các bạn là ngày nào?",
+    "danh_sach_tu_trong_cau": [
+      "你们",
+      "开学",
+      "的",
+      "日期",
+      "是",
+      "哪",
+      "一",
+      "天"
+    ]
+  },
+  {
+    "id": 253,
+    "tu_vung": "肉",
+    "pinyin_tu_vung": "ròu",
+    "nghia_tu_vung": "thịt",
+    "cau_di_kem": "我喜欢吃肉，不喜欢吃菜。",
+    "pinyin_cau_di_kem": "Wǒ xǐhuan chī ròu, bù xǐhuan chī cài.",
+    "nghia_cau_di_kem": "Tôi thích ăn thịt, không thích ăn rau.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "喜欢",
+      "吃",
+      "肉",
+      "不",
+      "喜欢",
+      "吃",
+      "菜"
+    ]
+  },
+  {
+    "id": 254,
+    "tu_vung": "山",
+    "pinyin_tu_vung": "shān",
+    "nghia_tu_vung": "núi",
+    "cau_di_kem": "这座山很高。",
+    "pinyin_cau_di_kem": "Zhè zuò shān hěn gāo.",
+    "nghia_cau_di_kem": "Ngọn núi này rất cao.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "座",
+      "山",
+      "很",
+      "高"
+    ]
+  },
+  {
+    "id": 255,
+    "tu_vung": "操场",
+    "pinyin_tu_vung": "cāochǎng",
+    "nghia_tu_vung": "sân vận động, sân tập",
+    "cau_di_kem": "我家旁边有一个很大的操场。",
+    "pinyin_cau_di_kem": "Wǒ jiā pángbiān yǒu yī gè hěn dà de cāochǎng.",
+    "nghia_cau_di_kem": "Bên cạnh nhà tôi có một sân vận động rất lớn.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "家",
+      "旁边",
+      "有",
+      "一",
+      "个",
+      "很",
+      "大",
+      "的",
+      "操场"
+    ]
+  },
+  {
+    "id": 256,
+    "tu_vung": "商店",
+    "pinyin_tu_vung": "shāngdiàn",
+    "nghia_tu_vung": "cửa hàng",
+    "cau_di_kem": "这个商店没有我想买的东西。",
+    "pinyin_cau_di_kem": "Zhège shāngdiàn méiyǒu wǒ xiǎng mǎi de dōngxi.",
+    "nghia_cau_di_kem": "Cửa hàng này không có đồ tôi muốn mua.",
+    "danh_sach_tu_trong_cau": [
+      "这个",
+      "商店",
+      "没有",
+      "我",
+      "想",
+      "买",
+      "的",
+      "东西"
+    ]
+  },
+  {
+    "id": 257,
+    "tu_vung": "上",
+    "pinyin_tu_vung": "shàng",
+    "nghia_tu_vung": "trên",
+    "cau_di_kem": "桌子上放着很多书。",
+    "pinyin_cau_di_kem": "Zhuōzi shang fàng zhe hěn duō shū.",
+    "nghia_cau_di_kem": "Trên bàn đặt rất nhiều sách.",
+    "danh_sach_tu_trong_cau": [
+      "桌子",
+      "上",
+      "放",
+      "着",
+      "很",
+      "多",
+      "书"
+    ]
+  },
+  {
+    "id": 258,
+    "tu_vung": "上班",
+    "pinyin_tu_vung": "shàngbān",
+    "nghia_tu_vung": "đi làm",
+    "cau_di_kem": "我们八点半上班吧。",
+    "pinyin_cau_di_kem": "Wǒmen bā diǎn bàn shàngbān ba.",
+    "nghia_cau_di_kem": "Chúng ta 8 giờ rưỡi đi làm nhé.",
+    "danh_sach_tu_trong_cau": [
+      "我们",
+      "八",
+      "点",
+      "半",
+      "上班",
+      "吧"
+    ]
+  },
+  {
+    "id": 259,
+    "tu_vung": "上",
+    "pinyin_tu_vung": "shàng",
+    "nghia_tu_vung": "ở trên",
+    "cau_di_kem": "我的手机在桌子上。",
+    "pinyin_cau_di_kem": "Wǒ de shǒujī zài zhuōzi shang.",
+    "nghia_cau_di_kem": "Điện thoại của tôi ở trên bàn.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "手机",
+      "在",
+      "桌子",
+      "上"
+    ]
+  },
+  {
+    "id": 260,
+    "tu_vung": "上车",
+    "pinyin_tu_vung": "shàngchē",
+    "nghia_tu_vung": "lên xe",
+    "cau_di_kem": "我已经上车了。",
+    "pinyin_cau_di_kem": "Wǒ yǐjīng shàngchē le.",
+    "nghia_cau_di_kem": "Tôi đã lên xe rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "已经",
+      "上车",
+      "了"
+    ]
+  },
+  {
+    "id": 261,
+    "tu_vung": "上次",
+    "pinyin_tu_vung": "shàngcì",
+    "nghia_tu_vung": "lần trước",
+    "cau_di_kem": "上次你说的家在哪？",
+    "pinyin_cau_di_kem": "Shàngcì nǐ shuō de jiā zài nǎ?",
+    "nghia_cau_di_kem": "Nhà mà lần trước bạn nói ở đâu?",
+    "danh_sach_tu_trong_cau": [
+      "上次",
+      "你",
+      "说",
+      "的",
+      "家",
+      "在",
+      "哪"
+    ]
+  },
+  {
+    "id": 262,
+    "tu_vung": "上课",
+    "pinyin_tu_vung": "shàngkè",
+    "nghia_tu_vung": "vào học, lên lớp",
+    "cau_di_kem": "他去上课了。",
+    "pinyin_cau_di_kem": "Tā qù shàngkè le.",
+    "nghia_cau_di_kem": "Cậu ấy đi học rồi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "去",
+      "上课",
+      "了"
+    ]
+  },
+  {
+    "id": 263,
+    "tu_vung": "上网",
+    "pinyin_tu_vung": "shàngwǎng",
+    "nghia_tu_vung": "lên mạng",
+    "cau_di_kem": "我弟弟喜欢上网打游戏。",
+    "pinyin_cau_di_kem": "Wǒ dìdi xǐhuan shàngwǎng dǎ yóuxì.",
+    "nghia_cau_di_kem": "Em trai tôi thích lên mạng chơi game.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "弟弟",
+      "喜欢",
+      "上网",
+      "打",
+      "游戏"
+    ]
+  },
+  {
+    "id": 264,
+    "tu_vung": "上学",
+    "pinyin_tu_vung": "shàngxué",
+    "nghia_tu_vung": "đi học",
+    "cau_di_kem": "我还在上学，没有去工作。",
+    "pinyin_cau_di_kem": "Wǒ hái zài shàngxué, méiyǒu qù gōngzuò.",
+    "nghia_cau_di_kem": "Tôi vẫn đang đi học, chưa đi làm.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "还",
+      "在",
+      "上学",
+      "没有",
+      "去",
+      "工作"
+    ]
+  },
+  {
+    "id": 265,
+    "tu_vung": "少",
+    "pinyin_tu_vung": "shǎo",
+    "nghia_tu_vung": "ít",
+    "cau_di_kem": "我很少看电视。",
+    "pinyin_cau_di_kem": "Wǒ hěn shǎo kàn diànshì.",
+    "nghia_cau_di_kem": "Tôi rất ít xem tivi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "很",
+      "少",
+      "看",
+      "电视"
+    ]
+  },
+  {
+    "id": 266,
+    "tu_vung": "谁",
+    "pinyin_tu_vung": "shéi",
+    "nghia_tu_vung": "ai",
+    "cau_di_kem": "你是谁？",
+    "pinyin_cau_di_kem": "Nǐ shì shéi?",
+    "nghia_cau_di_kem": "Bạn là ai?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "是",
+      "谁"
+    ]
+  },
+  {
+    "id": 267,
+    "tu_vung": "身上",
+    "pinyin_tu_vung": "shēnshàng",
+    "nghia_tu_vung": "trên người",
+    "cau_di_kem": "他身上穿的衣服是白色的。",
+    "pinyin_cau_di_kem": "Tā shēnshàng chuān de yīfu shì báisè de.",
+    "nghia_cau_di_kem": "Quần áo mặc trên người anh ấy là màu trắng.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "身上",
+      "穿",
+      "的",
+      "衣服",
+      "是",
+      "白色",
+      "的"
+    ]
+  },
+  {
+    "id": 268,
+    "tu_vung": "身体",
+    "pinyin_tu_vung": "shēntǐ",
+    "nghia_tu_vung": "sức khỏe, cơ thể",
+    "cau_di_kem": "你爸爸的身体怎么样了？",
+    "pinyin_cau_di_kem": "Nǐ bàba de shēntǐ zěnmeyàng le?",
+    "nghia_cau_di_kem": "Sức khỏe của bố bạn thế nào rồi?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "爸爸",
+      "的",
+      "身体",
+      "怎么样",
+      "了"
+    ]
+  },
+  {
+    "id": 269,
+    "tu_vung": "什么",
+    "pinyin_tu_vung": "shénme",
+    "nghia_tu_vung": "cái gì",
+    "cau_di_kem": "你们在做什么？",
+    "pinyin_cau_di_kem": "Nǐmen zài zuò shénme?",
+    "nghia_cau_di_kem": "Các bạn đang làm gì thế?",
+    "danh_sach_tu_trong_cau": [
+      "你们",
+      "在",
+      "做",
+      "什么"
+    ]
+  },
+  {
+    "id": 270,
+    "tu_vung": "生病",
+    "pinyin_tu_vung": "shēngbìng",
+    "nghia_tu_vung": "bị ốm, đổ bệnh",
+    "cau_di_kem": "他生病了，所以今天不来了。",
+    "pinyin_cau_di_kem": "Tā shēngbìng le, suǒyǐ jīntiān bù lái le.",
+    "nghia_cau_di_kem": "Cậu ấy bị ốm rồi, nên hôm nay không đến.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "生病",
+      "了",
+      "所以",
+      "今天",
+      "不",
+      "来",
+      "了"
+    ]
+  },
+  {
+    "id": 271,
+    "tu_vung": "生气",
+    "pinyin_tu_vung": "shēngqì",
+    "nghia_tu_vung": "tức giận",
+    "cau_di_kem": "我不是故意的，你不要生气了。",
+    "pinyin_cau_di_kem": "Wǒ bù shì gùyì de, nǐ bù yào shēngqì le.",
+    "nghia_cau_di_kem": "Tôi không cố ý đâu, bạn đừng tức giận nữa.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "不是",
+      "故意",
+      "的",
+      "你",
+      "不要",
+      "生气",
+      "了"
+    ]
+  },
+  {
+    "id": 272,
+    "tu_vung": "生日",
+    "pinyin_tu_vung": "shēngrì",
+    "nghia_tu_vung": "sinh nhật",
+    "cau_di_kem": "我的生日快到了。",
+    "pinyin_cau_di_kem": "Wǒ de shēngrì kuài dào le.",
+    "nghia_cau_di_kem": "Sinh nhật của tôi sắp đến rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "生日",
+      "快",
+      "到",
+      "了"
+    ]
+  },
+  {
+    "id": 273,
+    "tu_vung": "十",
+    "pinyin_tu_vung": "shí",
+    "nghia_tu_vung": "mười (10)",
+    "cau_di_kem": "还有十分钟就下课了。",
+    "pinyin_cau_di_kem": "Hái yǒu shí fēnzhōng jiù xiàkè le.",
+    "nghia_cau_di_kem": "Còn mười phút nữa là tan học rồi.",
+    "danh_sach_tu_trong_cau": [
+      "还",
+      "有",
+      "十",
+      "分钟",
+      "就",
+      "下课",
+      "了"
+    ]
+  },
+  {
+    "id": 274,
+    "tu_vung": "时候",
+    "pinyin_tu_vung": "shíhou",
+    "nghia_tu_vung": "khi, lúc",
+    "cau_di_kem": "我工作的时候要喝一杯咖啡。",
+    "pinyin_cau_di_kem": "Wǒ gōngzuò de shíhou yào hē yī bēi kāfēi.",
+    "nghia_cau_di_kem": "Lúc tôi làm việc phải uống một ly cà phê.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "工作",
+      "的",
+      "时候",
+      "要",
+      "喝",
+      "一",
+      "杯",
+      "咖啡"
+    ]
+  },
+  {
+    "id": 275,
+    "tu_vung": "时间",
+    "pinyin_tu_vung": "shíjiān",
+    "nghia_tu_vung": "thời gian",
+    "cau_di_kem": "你学习汉语多长时间了？",
+    "pinyin_cau_di_kem": "Nǐ xuéxí Hànyǔ duō cháng shíjiān le?",
+    "nghia_cau_di_kem": "Bạn học tiếng Trung bao lâu rồi?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "学习",
+      "汉语",
+      "多",
+      "长",
+      "时间",
+      "了"
+    ]
+  },
+  {
+    "id": 276,
+    "tu_vung": "事",
+    "pinyin_tu_vung": "shì",
+    "nghia_tu_vung": "việc, chuyện",
+    "cau_di_kem": "你有什么事吗？",
+    "pinyin_cau_di_kem": "Nǐ yǒu shénme shì ma?",
+    "nghia_cau_di_kem": "Bạn có chuyện gì à?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "有",
+      "什么",
+      "事",
+      "吗"
+    ]
+  },
+  {
+    "id": 277,
+    "tu_vung": "试试",
+    "pinyin_tu_vung": "shìshi",
+    "nghia_tu_vung": "thử xem",
+    "cau_di_kem": "我想试试这件衣服。",
+    "pinyin_cau_di_kem": "Wǒ xiǎng shìshi zhè jiàn yīfu.",
+    "nghia_cau_di_kem": "Tôi muốn thử bộ quần áo này.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "想",
+      "试试",
+      "这",
+      "件",
+      "衣服"
+    ]
+  },
+  {
+    "id": 278,
+    "tu_vung": "她",
+    "pinyin_tu_vung": "tā",
+    "nghia_tu_vung": "cô ấy",
+    "cau_di_kem": "她是我的姐姐。",
+    "pinyin_cau_di_kem": "Tā shì wǒ de jiějie.",
+    "nghia_cau_di_kem": "Cô ấy là chị gái tôi.",
+    "danh_sach_tu_trong_cau": [
+      "她",
+      "是",
+      "我",
+      "的",
+      "姐姐"
+    ]
+  },
+  {
+    "id": 279,
+    "tu_vung": "是不是",
+    "pinyin_tu_vung": "shì bu shì",
+    "nghia_tu_vung": "có phải không",
+    "cau_di_kem": "这个手机是不是你的？",
+    "pinyin_cau_di_kem": "Zhège shǒujī shì bu shì nǐ de?",
+    "nghia_cau_di_kem": "Cái điện thoại này có phải của bạn không?",
+    "danh_sach_tu_trong_cau": [
+      "这个",
+      "手机",
+      "是不是",
+      "你",
+      "的"
+    ]
+  },
+  {
+    "id": 280,
+    "tu_vung": "手",
+    "pinyin_tu_vung": "shǒu",
+    "nghia_tu_vung": "bàn tay",
+    "cau_di_kem": "我的手受伤了。",
+    "pinyin_cau_di_kem": "Wǒ de shǒu shòushāng le.",
+    "nghia_cau_di_kem": "Tay tôi bị thương rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "手",
+      "受伤",
+      "了"
+    ]
+  },  {
+    "id": 281,
+    "tu_vung": "手机",
+    "pinyin_tu_vung": "shǒujī",
+    "nghia_tu_vung": "điện thoại di động",
+    "cau_di_kem": "我的手机坏了。",
+    "pinyin_cau_di_kem": "Wǒ de shǒujī huài le.",
+    "nghia_cau_di_kem": "Điện thoại của tôi hỏng rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "手机",
+      "坏",
+      "了"
+    ]
+  },
+  {
+    "id": 282,
+    "tu_vung": "是",
+    "pinyin_tu_vung": "shì",
+    "nghia_tu_vung": "là",
+    "cau_di_kem": "这是什么？",
+    "pinyin_cau_di_kem": "Zhè shì shénme?",
+    "nghia_cau_di_kem": "Đây là cái gì?",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "是",
+      "什么"
+    ]
+  },
+  {
+    "id": 283,
+    "tu_vung": "书包",
+    "pinyin_tu_vung": "shūbāo",
+    "nghia_tu_vung": "cặp sách",
+    "cau_di_kem": "我的书包很重。",
+    "pinyin_cau_di_kem": "Wǒ de shūbāo hěn zhòng.",
+    "nghia_cau_di_kem": "Cặp sách của tôi rất nặng.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "书包",
+      "很",
+      "重"
+    ]
+  },
+  {
+    "id": 284,
+    "tu_vung": "树",
+    "pinyin_tu_vung": "shù",
+    "nghia_tu_vung": "cái cây",
+    "cau_di_kem": "我家门前有一棵树。",
+    "pinyin_cau_di_kem": "Wǒ jiā ménqián yǒu yī kē shù.",
+    "nghia_cau_di_kem": "Trước cửa nhà tôi có một cái cây.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "家",
+      "门前",
+      "有",
+      "一",
+      "棵",
+      "树"
+    ]
+  },
+  {
+    "id": 285,
+    "tu_vung": "水",
+    "pinyin_tu_vung": "shuǐ",
+    "nghia_tu_vung": "nước",
+    "cau_di_kem": "你想喝水吗？",
+    "pinyin_cau_di_kem": "Nǐ xiǎng hē shuǐ ma?",
+    "nghia_cau_di_kem": "Bạn muốn uống nước không?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "想",
+      "喝",
+      "水",
+      "吗"
+    ]
+  },
+  {
+    "id": 286,
+    "tu_vung": "水果",
+    "pinyin_tu_vung": "shuǐguǒ",
+    "nghia_tu_vung": "hoa quả, trái cây",
+    "cau_di_kem": "我去超市买水果。",
+    "pinyin_cau_di_kem": "Wǒ qù chāoshì mǎi shuǐguǒ.",
+    "nghia_cau_di_kem": "Tôi đi siêu thị mua hoa quả.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "去",
+      "超市",
+      "买",
+      "水果"
+    ]
+  },
+  {
+    "id": 287,
+    "tu_vung": "睡",
+    "pinyin_tu_vung": "shuì",
+    "nghia_tu_vung": "ngủ",
+    "cau_di_kem": "他还没睡。",
+    "pinyin_cau_di_kem": "Tā hái méi shuì.",
+    "nghia_cau_di_kem": "Anh ấy vẫn chưa ngủ.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "还",
+      "没",
+      "睡"
+    ]
+  },
+  {
+    "id": 288,
+    "tu_vung": "睡觉",
+    "pinyin_tu_vung": "shuìjiào",
+    "nghia_tu_vung": "đi ngủ",
+    "cau_di_kem": "我还不想睡觉。",
+    "pinyin_cau_di_kem": "Wǒ hái bù xiǎng shuìjiào.",
+    "nghia_cau_di_kem": "Tôi vẫn chưa muốn đi ngủ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "还",
+      "不",
+      "想",
+      "睡觉"
+    ]
+  },
+  {
+    "id": 289,
+    "tu_vung": "说",
+    "pinyin_tu_vung": "shuō",
+    "nghia_tu_vung": "nói",
+    "cau_di_kem": "他对我说，明天他想去玩。",
+    "pinyin_cau_di_kem": "Tā duì wǒ shuō, míngtiān tā xiǎng qù wán.",
+    "nghia_cau_di_kem": "Anh ấy nói với tôi, ngày mai anh ấy muốn đi chơi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "对",
+      "我",
+      "说",
+      "明天",
+      "他",
+      "想",
+      "去",
+      "玩"
+    ]
+  },
+  {
+    "id": 290,
+    "tu_vung": "说",
+    "pinyin_tu_vung": "shuō",
+    "nghia_tu_vung": "nói chuyện",
+    "cau_di_kem": "他不想跟我说。",
+    "pinyin_cau_di_kem": "Tā bù xiǎng gēn wǒ shuō.",
+    "nghia_cau_di_kem": "Anh ấy không muốn nói với tôi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "不",
+      "想",
+      "跟",
+      "我",
+      "说"
+    ]
+  },
+  {
+    "id": 291,
+    "tu_vung": "四",
+    "pinyin_tu_vung": "sì",
+    "nghia_tu_vung": "bốn (4)",
+    "cau_di_kem": "我今天上四个小时的课。",
+    "pinyin_cau_di_kem": "Wǒ jīntiān shàng sì gè xiǎoshí de kè.",
+    "nghia_cau_di_kem": "Hôm nay tôi học bốn tiếng đồng hồ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "今天",
+      "上",
+      "四",
+      "个",
+      "小时",
+      "的",
+      "课"
+    ]
+  },
+  {
+    "id": 292,
+    "tu_vung": "送",
+    "pinyin_tu_vung": "sòng",
+    "nghia_tu_vung": "tặng",
+    "cau_di_kem": "我送给妈妈一条裙子。",
+    "pinyin_cau_di_kem": "Wǒ sòng gěi māma yī tiáo qúnzi.",
+    "nghia_cau_di_kem": "Tôi tặng mẹ một chiếc váy.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "送给",
+      "妈妈",
+      "一",
+      "条",
+      "裙子"
+    ]
+  },
+  {
+    "id": 293,
+    "tu_vung": "他们",
+    "pinyin_tu_vung": "tāmen",
+    "nghia_tu_vung": "họ, bọn họ",
+    "cau_di_kem": "他们是我的学生。",
+    "pinyin_cau_di_kem": "Tāmen shì wǒ de xuésheng.",
+    "nghia_cau_di_kem": "Họ là học sinh của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "他们",
+      "是",
+      "我",
+      "的",
+      "学生"
+    ]
+  },
+  {
+    "id": 294,
+    "tu_vung": "他",
+    "pinyin_tu_vung": "tā",
+    "nghia_tu_vung": "anh ấy",
+    "cau_di_kem": "他很喜欢吃苹果。",
+    "pinyin_cau_di_kem": "Tā hěn xǐhuan chī píngguǒ.",
+    "nghia_cau_di_kem": "Anh ấy rất thích ăn táo.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "很",
+      "喜欢",
+      "吃",
+      "苹果"
+    ]
+  },
+  {
+    "id": 295,
+    "tu_vung": "他们",
+    "pinyin_tu_vung": "tāmen",
+    "nghia_tu_vung": "họ",
+    "cau_di_kem": "他们是我的好朋友。",
+    "pinyin_cau_di_kem": "Tāmen shì wǒ de hǎo péngyou.",
+    "nghia_cau_di_kem": "Họ là bạn tốt của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "他们",
+      "是",
+      "我",
+      "的",
+      "好",
+      "朋友"
+    ]
+  },
+  {
+    "id": 296,
+    "tu_vung": "太",
+    "pinyin_tu_vung": "tài",
+    "nghia_tu_vung": "quá",
+    "cau_di_kem": "天太热了。",
+    "pinyin_cau_di_kem": "Tiān tài rè le.",
+    "nghia_cau_di_kem": "Trời nóng quá rồi.",
+    "danh_sach_tu_trong_cau": [
+      "天",
+      "太",
+      "热",
+      "了"
+    ]
+  },
+  {
+    "id": 297,
+    "tu_vung": "天",
+    "pinyin_tu_vung": "tiān",
+    "nghia_tu_vung": "trời",
+    "cau_di_kem": "天黑了，快到晚上了。",
+    "pinyin_cau_di_kem": "Tiān hēi le, kuài dào wǎnshang le.",
+    "nghia_cau_di_kem": "Trời tối rồi, sắp đến buổi tối rồi.",
+    "danh_sach_tu_trong_cau": [
+      "天",
+      "黑",
+      "了",
+      "快",
+      "到",
+      "晚上",
+      "了"
+    ]
+  },
+  {
+    "id": 298,
+    "tu_vung": "听",
+    "pinyin_tu_vung": "tīng",
+    "nghia_tu_vung": "nghe",
+    "cau_di_kem": "我喜欢听音乐。",
+    "pinyin_cau_di_kem": "Wǒ xǐhuan tīng yīnyuè.",
+    "nghia_cau_di_kem": "Tôi thích nghe nhạc.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "喜欢",
+      "听",
+      "音乐"
+    ]
+  },
+  {
+    "id": 299,
+    "tu_vung": "听到",
+    "pinyin_tu_vung": "tīngdào",
+    "nghia_tu_vung": "nghe thấy",
+    "cau_di_kem": "我听到他在外面叫我。",
+    "pinyin_cau_di_kem": "Wǒ tīngdào tā zài wàimiàn jiào wǒ.",
+    "nghia_cau_di_kem": "Tôi nghe thấy anh ấy gọi tôi ở bên ngoài.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "听到",
+      "他",
+      "在",
+      "外面",
+      "叫",
+      "我"
+    ]
+  },
+  {
+    "id": 300,
+    "tu_vung": "听见",
+    "pinyin_tu_vung": "tīngjiàn",
+    "nghia_tu_vung": "nghe thấy",
+    "cau_di_kem": "你听见他说的话了吗？",
+    "pinyin_cau_di_kem": "Nǐ tīngjiàn tā shuō de huà le ma?",
+    "nghia_cau_di_kem": "Bạn nghe thấy lời anh ấy nói chưa?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "听见",
+      "他",
+      "说",
+      "的",
+      "话",
+      "了",
+      "吗"
+    ]
+  },
+  {
+    "id": 301,
+    "tu_vung": "听写",
+    "pinyin_tu_vung": "tīngxiě",
+    "nghia_tu_vung": "nghe viết, chính tả",
+    "cau_di_kem": "我听写的成绩很好。",
+    "pinyin_cau_di_kem": "Wǒ tīngxiě de chéngjì hěn hǎo.",
+    "nghia_cau_di_kem": "Thành tích nghe viết của tôi rất tốt.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "听写",
+      "的",
+      "成绩",
+      "很",
+      "好"
+    ]
+  },
+  {
+    "id": 302,
+    "tu_vung": "同学",
+    "pinyin_tu_vung": "tóngxué",
+    "nghia_tu_vung": "bạn học",
+    "cau_di_kem": "他是我的同学。",
+    "pinyin_cau_di_kem": "Tā shì wǒ de tóngxué.",
+    "nghia_cau_di_kem": "Cậu ấy là bạn học của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "是",
+      "我",
+      "的",
+      "同学"
+    ]
+  },
+  {
+    "id": 303,
+    "tu_vung": "图书馆",
+    "pinyin_tu_vung": "túshūguǎn",
+    "nghia_tu_vung": "thư viện",
+    "cau_di_kem": "图书馆的人很多。",
+    "pinyin_cau_di_kem": "Túshūguǎn de rén hěn duō.",
+    "nghia_cau_di_kem": "Người ở thư viện rất đông.",
+    "danh_sach_tu_trong_cau": [
+      "图书馆",
+      "的",
+      "人",
+      "很",
+      "多"
+    ]
+  },
+  {
+    "id": 304,
+    "tu_vung": "外面",
+    "pinyin_tu_vung": "wàimiàn",
+    "nghia_tu_vung": "bên ngoài",
+    "cau_di_kem": "他在外面站着。",
+    "pinyin_cau_di_kem": "Tā zài wàimiàn zhàn zhe.",
+    "nghia_cau_di_kem": "Anh ấy đang đứng ở bên ngoài.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "在",
+      "外面",
+      "站着"
+    ]
+  },
+  {
+    "id": 305,
+    "tu_vung": "外国",
+    "pinyin_tu_vung": "wàiguó",
+    "nghia_tu_vung": "nước ngoài",
+    "cau_di_kem": "他看外国的电影。",
+    "pinyin_cau_di_kem": "Tā kàn wàiguó de diànyǐng.",
+    "nghia_cau_di_kem": "Anh ấy xem phim nước ngoài.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "看",
+      "外国",
+      "的",
+      "电影"
+    ]
+  },
+  {
+    "id": 306,
+    "tu_vung": "外语",
+    "pinyin_tu_vung": "wàiyǔ",
+    "nghia_tu_vung": "ngoại ngữ",
+    "cau_di_kem": "我会两门外语。",
+    "pinyin_cau_di_kem": "Wǒ huì liǎng mén wàiyǔ.",
+    "nghia_cau_di_kem": "Tôi biết hai ngoại ngữ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "会",
+      "两",
+      "门",
+      "外语"
+    ]
+  },
+  {
+    "id": 307,
+    "tu_vung": "晚",
+    "pinyin_tu_vung": "wǎn",
+    "nghia_tu_vung": "muộn",
+    "cau_di_kem": "你来得太晚了。",
+    "pinyin_cau_di_kem": "Nǐ lái de tài wǎn le.",
+    "nghia_cau_di_kem": "Bạn đến muộn quá rồi.",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "来",
+      "得",
+      "太",
+      "晚",
+      "了"
+    ]
+  },
+  {
+    "id": 308,
+    "tu_vung": "不",
+    "pinyin_tu_vung": "bù",
+    "nghia_tu_vung": "không",
+    "cau_di_kem": "我不想吃饭。",
+    "pinyin_cau_di_kem": "Wǒ bù xiǎng chīfàn.",
+    "nghia_cau_di_kem": "Tôi không muốn ăn cơm.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "不",
+      "想",
+      "吃饭"
+    ]
+  },
+  {
+    "id": 309,
+    "tu_vung": "晚上",
+    "pinyin_tu_vung": "wǎnshang",
+    "nghia_tu_vung": "buổi tối",
+    "cau_di_kem": "昨天晚上你几点睡觉？",
+    "pinyin_cau_di_kem": "Zuótiān wǎnshang nǐ jǐ diǎn shuìjiào?",
+    "nghia_cau_di_kem": "Tối hôm qua mấy giờ bạn đi ngủ?",
+    "danh_sach_tu_trong_cau": [
+      "昨天",
+      "晚上",
+      "你",
+      "几",
+      "点",
+      "睡觉"
+    ]
+  },
+  {
+    "id": 310,
+    "tu_vung": "网上",
+    "pinyin_tu_vung": "wǎngshàng",
+    "nghia_tu_vung": "trên mạng",
+    "cau_di_kem": "网上有很多学习资料。",
+    "pinyin_cau_di_kem": "Wǎngshàng yǒu hěn duō xuéxí zīliào.",
+    "nghia_cau_di_kem": "Trên mạng có rất nhiều tài liệu học tập.",
+    "danh_sach_tu_trong_cau": [
+      "网上",
+      "有",
+      "很",
+      "多",
+      "学习",
+      "资料"
+    ]
+  },
+  {
+    "id": 311,
+    "tu_vung": "网友",
+    "pinyin_tu_vung": "wǎngyǒu",
+    "nghia_tu_vung": "bạn qua mạng",
+    "cau_di_kem": "他是我在网上认识的网友。",
+    "pinyin_cau_di_kem": "Tā shì wǒ zài wǎngshàng rènshi de wǎngyǒu.",
+    "nghia_cau_di_kem": "Anh ấy là bạn qua mạng mà tôi quen trên mạng.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "是",
+      "我",
+      "在",
+      "网上",
+      "认识",
+      "的",
+      "网友"
+    ]
+  },
+  {
+    "id": 312,
+    "tu_vung": "忘",
+    "pinyin_tu_vung": "wàng",
+    "nghia_tu_vung": "quên",
+    "cau_di_kem": "我忘了关门。",
+    "pinyin_cau_di_kem": "Wǒ wàng le guānmén.",
+    "nghia_cau_di_kem": "Tôi quên đóng cửa rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "忘",
+      "了",
+      "关门"
+    ]
+  },
+  {
+    "id": 313,
+    "tu_vung": "忘记",
+    "pinyin_tu_vung": "wàngjì",
+    "nghia_tu_vung": "quên",
+    "cau_di_kem": "我忘记带雨伞了。",
+    "pinyin_cau_di_kem": "Wǒ wàngjì dài yǔsǎn le.",
+    "nghia_cau_di_kem": "Tôi quên mang ô rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "忘记",
+      "带",
+      "雨伞",
+      "了"
+    ]
+  },
+  {
+    "id": 314,
+    "tu_vung": "高兴",
+    "pinyin_tu_vung": "gāoxìng",
+    "nghia_tu_vung": "vui vẻ",
+    "cau_di_kem": "我今天很高兴。",
+    "pinyin_cau_di_kem": "Wǒ jīntiān hěn gāoxìng.",
+    "nghia_cau_di_kem": "Hôm nay tôi rất vui.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "今天",
+      "很",
+      "高兴"
+    ]
+  },
+  {
+    "id": 315,
+    "tu_vung": "我们",
+    "pinyin_tu_vung": "wǒmen",
+    "nghia_tu_vung": "chúng tôi, chúng ta",
+    "cau_di_kem": "我们明天考试。",
+    "pinyin_cau_di_kem": "Wǒmen míngtiān kǎoshì.",
+    "nghia_cau_di_kem": "Ngày mai chúng tôi thi.",
+    "danh_sach_tu_trong_cau": [
+      "我们",
+      "明天",
+      "考试"
+    ]
+  },
+  {
+    "id": 316,
+    "tu_vung": "饭",
+    "pinyin_tu_vung": "fàn",
+    "nghia_tu_vung": "cơm, bữa ăn",
+    "cau_di_kem": "你想吃什么饭？",
+    "pinyin_cau_di_kem": "Nǐ xiǎng chī shénme fàn?",
+    "nghia_cau_di_kem": "Bạn muốn ăn cơm gì?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "想",
+      "吃",
+      "什么",
+      "饭"
+    ]
+  },
+  {
+    "id": 317,
+    "tu_vung": "西湖",
+    "pinyin_tu_vung": "Xīhú",
+    "nghia_tu_vung": "Hồ Tây",
+    "cau_di_kem": "越南西湖很美。",
+    "pinyin_cau_di_kem": "Yuènán Xīhú hěn měi.",
+    "nghia_cau_di_kem": "Hồ Tây Việt Nam rất đẹp.",
+    "danh_sach_tu_trong_cau": [
+      "越南",
+      "西湖",
+      "很",
+      "美"
+    ]
+  },
+  {
+    "id": 318,
+    "tu_vung": "西边",
+    "pinyin_tu_vung": "xībiān",
+    "nghia_tu_vung": "phía tây",
+    "cau_di_kem": "学校西边是学生宿舍。",
+    "pinyin_cau_di_kem": "Xuéxiào xībiān shì xuésheng sùshè.",
+    "nghia_cau_di_kem": "Phía tây trường học là ký túc xá sinh viên.",
+    "danh_sach_tu_trong_cau": [
+      "学校",
+      "西边",
+      "是",
+      "学生",
+      "宿舍"
+    ]
+  },
+  {
+    "id": 319,
+    "tu_vung": "洗",
+    "pinyin_tu_vung": "xǐ",
+    "nghia_tu_vung": "rửa",
+    "cau_di_kem": "水果要洗了再吃。",
+    "pinyin_cau_di_kem": "Shuǐguǒ yào xǐ le zài chī.",
+    "nghia_cau_di_kem": "Hoa quả phải rửa rồi mới ăn.",
+    "danh_sach_tu_trong_cau": [
+      "水果",
+      "要",
+      "洗",
+      "了",
+      "再",
+      "吃"
+    ]
+  },
+  {
+    "id": 320,
+    "tu_vung": "喜欢",
+    "pinyin_tu_vung": "xǐhuan",
+    "nghia_tu_vung": "thích",
+    "cau_di_kem": "我喜欢吃桃子。",
+    "pinyin_cau_di_kem": "Wǒ xǐhuan chī táozi.",
+    "nghia_cau_di_kem": "Tôi thích ăn quả đào.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "喜欢",
+      "吃",
+      "桃子"
+    ]
+  },
+  {
+    "id": 321,
+    "tu_vung": "下来",
+    "pinyin_tu_vung": "xiàlái",
+    "nghia_tu_vung": "xuống đây",
+    "cau_di_kem": "你快下来，我在楼下等你。",
+    "pinyin_cau_di_kem": "Nǐ kuài xiàlái, wǒ zài lóuxià děng nǐ.",
+    "nghia_cau_di_kem": "Bạn mau xuống đây, tôi đợi bạn dưới lầu.",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "快",
+      "下来",
+      "我",
+      "在",
+      "楼下",
+      "等",
+      "你"
+    ]
+  },
+  {
+    "id": 322,
+    "tu_vung": "下班",
+    "pinyin_tu_vung": "xiàbān",
+    "nghia_tu_vung": "tan làm",
+    "cau_di_kem": "下班以后我们一起去吃饭吧。",
+    "pinyin_cau_di_kem": "Xiàbān yǐhòu wǒmen yīqǐ qù chīfàn ba.",
+    "nghia_cau_di_kem": "Sau khi tan làm chúng ta cùng đi ăn cơm nhé.",
+    "danh_sach_tu_trong_cau": [
+      "下班",
+      "以后",
+      "我们",
+      "一起",
+      "去",
+      "吃饭",
+      "吧"
+    ]
+  },
+  {
+    "id": 323,
+    "tu_vung": "下边",
+    "pinyin_tu_vung": "xiàbiān",
+    "nghia_tu_vung": "bên dưới",
+    "cau_di_kem": "桌子下边有一个球。",
+    "pinyin_cau_di_kem": "Zhuōzi xiàbiān yǒu yī gè qiú.",
+    "nghia_cau_di_kem": "Bên dưới bàn có một quả bóng.",
+    "danh_sach_tu_trong_cau": [
+      "桌子",
+      "下边",
+      "有",
+      "一",
+      "个",
+      "球"
+    ]
+  },
+  {
+    "id": 324,
+    "tu_vung": "下车",
+    "pinyin_tu_vung": "xiàchē",
+    "nghia_tu_vung": "xuống xe",
+    "cau_di_kem": "我在下一站下车。",
+    "pinyin_cau_di_kem": "Wǒ zài xià yī zhàn xiàchē.",
+    "nghia_cau_di_kem": "Tôi xuống xe ở bến tiếp theo.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "在",
+      "下",
+      "一",
+      "站",
+      "下车"
+    ]
+  },
+  {
+    "id": 325,
+    "tu_vung": "下次",
+    "pinyin_tu_vung": "xiàcì",
+    "nghia_tu_vung": "lần sau",
+    "cau_di_kem": "我下次有时间再来。",
+    "pinyin_cau_di_kem": "Wǒ xiàcì yǒu shíjiān zài lái.",
+    "nghia_cau_di_kem": "Lần sau tôi có thời gian sẽ lại đến.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "下次",
+      "有",
+      "时间",
+      "再",
+      "来"
+    ]
+  },
+  {
+    "id": 326,
+    "tu_vung": "下课",
+    "pinyin_tu_vung": "xiàkè",
+    "nghia_tu_vung": "tan học",
+    "cau_di_kem": "我六点下课。",
+    "pinyin_cau_di_kem": "Wǒ liù diǎn xiàkè.",
+    "nghia_cau_di_kem": "Tôi sáu giờ tan học.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "六",
+      "点",
+      "下课"
+    ]
+  },
+  {
+    "id": 327,
+    "tu_vung": "下午",
+    "pinyin_tu_vung": "xiàwǔ",
+    "nghia_tu_vung": "buổi chiều",
+    "cau_di_kem": "下午我在家里看电视。",
+    "pinyin_cau_di_kem": "Xiàwǔ wǒ zài jiālǐ kàn diànshì.",
+    "nghia_cau_di_kem": "Buổi chiều tôi xem tivi ở nhà.",
+    "danh_sach_tu_trong_cau": [
+      "下午",
+      "我",
+      "在",
+      "家里",
+      "看",
+      "电视"
+    ]
+  },
+  {
+    "id": 328,
+    "tu_vung": "下雨",
+    "pinyin_tu_vung": "xiàyǔ",
+    "nghia_tu_vung": "mưa, trời mưa",
+    "cau_di_kem": "今天可能会下雨。",
+    "pinyin_cau_di_kem": "Jīntiān kěnéng huì xiàyǔ.",
+    "nghia_cau_di_kem": "Hôm nay có thể sẽ mưa.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "可能",
+      "会",
+      "下雨"
+    ]
+  },
+  {
+    "id": 329,
+    "tu_vung": "先",
+    "pinyin_tu_vung": "xiān",
+    "nghia_tu_vung": "trước",
+    "cau_di_kem": "你们先吃，我一会儿就吃。",
+    "pinyin_cau_di_kem": "Nǐmen xiān chī, wǒ yīhuìr jiù chī.",
+    "nghia_cau_di_kem": "Các bạn ăn trước đi, lát nữa tôi ăn ngay.",
+    "danh_sach_tu_trong_cau": [
+      "你们",
+      "先",
+      "吃",
+      "我",
+      "一会儿",
+      "就",
+      "吃"
+    ]
+  },
+  {
+    "id": 330,
+    "tu_vung": "先生",
+    "pinyin_tu_vung": "xiānsheng",
+    "nghia_tu_vung": "ông, ngài",
+    "cau_di_kem": "先生您好，您找谁？",
+    "pinyin_cau_di_kem": "Xiānsheng nín hǎo, nín zhǎo shéi?",
+    "nghia_cau_di_kem": "Chào ngài, ngài tìm ai ạ?",
+    "danh_sach_tu_trong_cau": [
+      "先生",
+      "您好",
+      "您",
+      "找",
+      "谁"
+    ]
+  },
+  {
+    "id": 331,
+    "tu_vung": "现在",
+    "pinyin_tu_vung": "xiànzài",
+    "nghia_tu_vung": "bây giờ",
+    "cau_di_kem": "你现在在哪？",
+    "pinyin_cau_di_kem": "Nǐ xiànzài zài nǎ?",
+    "nghia_cau_di_kem": "Bây giờ bạn đang ở đâu?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "现在",
+      "在",
+      "哪"
+    ]
+  },
+  {
+    "id": 332,
+    "tu_vung": "想",
+    "pinyin_tu_vung": "xiǎng",
+    "nghia_tu_vung": "muốn",
+    "cau_di_kem": "我想去书店买一本书。",
+    "pinyin_cau_di_kem": "Wǒ xiǎng qù shūdiàn mǎi yī běn shū.",
+    "nghia_cau_di_kem": "Tôi muốn đi hiệu sách mua một quyển sách.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "想",
+      "去",
+      "书店",
+      "买",
+      "一",
+      "本",
+      "书"
+    ]
+  },
+  {
+    "id": 333,
+    "tu_vung": "小",
+    "pinyin_tu_vung": "xiǎo",
+    "nghia_tu_vung": "nhỏ",
+    "cau_di_kem": "他说的声音好小。",
+    "pinyin_cau_di_kem": "Tā shuō de shēngyīn hǎo xiǎo.",
+    "nghia_cau_di_kem": "Giọng nói của anh ấy nhỏ quá.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "说",
+      "的",
+      "声音",
+      "好",
+      "小"
+    ]
+  },
+  {
+    "id": 334,
+    "tu_vung": "小孩",
+    "pinyin_tu_vung": "xiǎohái",
+    "nghia_tu_vung": "đứa trẻ, trẻ con",
+    "cau_di_kem": "这个小孩是我朋友的儿子。",
+    "pinyin_cau_di_kem": "Zhège xiǎohái shì wǒ péngyou de érzi.",
+    "nghia_cau_di_kem": "Đứa trẻ này là con trai của bạn tôi.",
+    "danh_sach_tu_trong_cau": [
+      "这个",
+      "小孩",
+      "是",
+      "我",
+      "朋友",
+      "的",
+      "儿子"
+    ]
+  },
+  {
+    "id": 335,
+    "tu_vung": "小姐",
+    "pinyin_tu_vung": "xiǎojiě",
+    "nghia_tu_vung": "cô, tiểu thư",
+    "cau_di_kem": "小姐您好，你想买什么东西？",
+    "pinyin_cau_di_kem": "Xiǎojiě nín hǎo, nǐ xiǎng mǎi shénme dōngxi?",
+    "nghia_cau_di_kem": "Chào cô, cô muốn mua đồ gì ạ?",
+    "danh_sach_tu_trong_cau": [
+      "小姐",
+      "您好",
+      "你",
+      "想",
+      "买",
+      "什么",
+      "东西"
+    ]
+  },
+  {
+    "id": 336,
+    "tu_vung": "小朋友",
+    "pinyin_tu_vung": "xiǎopéngyou",
+    "nghia_tu_vung": "các bạn nhỏ, trẻ em",
+    "cau_di_kem": "小朋友们很喜欢看电视。",
+    "pinyin_cau_di_kem": "Xiǎopéngyoumen hěn xǐhuan kàn diànshì.",
+    "nghia_cau_di_kem": "Các bạn nhỏ rất thích xem tivi.",
+    "danh_sach_tu_trong_cau": [
+      "小朋友们",
+      "很",
+      "喜欢",
+      "看",
+      "电视"
+    ]
+  },
+  {
+    "id": 337,
+    "tu_vung": "小时",
+    "pinyin_tu_vung": "xiǎoshí",
+    "nghia_tu_vung": "tiếng đồng hồ",
+    "cau_di_kem": "还有一个小时才上课。",
+    "pinyin_cau_di_kem": "Hái yǒu yī gè xiǎoshí cái shàngkè.",
+    "nghia_cau_di_kem": "Còn một tiếng đồng hồ nữa mới vào học.",
+    "danh_sach_tu_trong_cau": [
+      "还",
+      "有",
+      "一",
+      "个",
+      "小时",
+      "才",
+      "上课"
+    ]
+  },
+  {
+    "id": 338,
+    "tu_vung": "小学",
+    "pinyin_tu_vung": "xiǎoxué",
+    "nghia_tu_vung": "tiểu học",
+    "cau_di_kem": "我的女儿还在上小学。",
+    "pinyin_cau_di_kem": "Wǒ de nǚ'ér hái zài shàng xiǎoxué.",
+    "nghia_cau_di_kem": "Con gái tôi vẫn đang học tiểu học.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "女儿",
+      "还",
+      "在",
+      "上",
+      "小学"
+    ]
+  },
+  {
+    "id": 339,
+    "tu_vung": "小学生",
+    "pinyin_tu_vung": "xiǎoxuéshēng",
+    "nghia_tu_vung": "học sinh tiểu học",
+    "cau_di_kem": "他还是个小学生。",
+    "pinyin_cau_di_kem": "Tā hái shì gè xiǎoxuéshēng.",
+    "nghia_cau_di_kem": "Cậu bé vẫn là một học sinh tiểu học.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "还",
+      "是",
+      "个",
+      "小学生"
+    ]
+  },
+  {
+    "id": 340,
+    "tu_vung": "笑",
+    "pinyin_tu_vung": "xiào",
+    "nghia_tu_vung": "cười",
+    "cau_di_kem": "他笑起来真好看。",
+    "pinyin_cau_di_kem": "Tā xiào qǐlái zhēn hǎokàn.",
+    "nghia_cau_di_kem": "Anh ấy cười lên thật đẹp.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "笑",
+      "起来",
+      "真",
+      "好看"
+    ]
+  },
+  {
+    "id": 341,
+    "tu_vung": "谢谢",
+    "pinyin_tu_vung": "xièxie",
+    "nghia_tu_vung": "cảm ơn",
+    "cau_di_kem": "谢谢你帮助我。",
+    "pinyin_cau_di_kem": "Xièxie nǐ bāngzhù wǒ.",
+    "nghia_cau_di_kem": "Cảm ơn bạn đã giúp đỡ tôi.",
+    "danh_sach_tu_trong_cau": [
+      "谢谢",
+      "你",
+      "帮助",
+      "我"
+    ]
+  },
+  {
+    "id": 342,
+    "tu_vung": "新",
+    "pinyin_tu_vung": "xīn",
+    "nghia_tu_vung": "mới",
+    "cau_di_kem": "我买了一件新衣服。",
+    "pinyin_cau_di_kem": "Wǒ mǎi le yī jiàn xīn yīfu.",
+    "nghia_cau_di_kem": "Tôi đã mua một bộ quần áo mới.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "买",
+      "了",
+      "一",
+      "件",
+      "新",
+      "衣服"
+    ]
+  },
+  {
+    "id": 343,
+    "tu_vung": "星期日",
+    "pinyin_tu_vung": "xīngqīrì",
+    "nghia_tu_vung": "Chủ nhật",
+    "cau_di_kem": "星期日你想去哪里玩？",
+    "pinyin_cau_di_kem": "Xīngqīrì nǐ xiǎng qù nǎlǐ wán?",
+    "nghia_cau_di_kem": "Chủ nhật bạn muốn đi đâu chơi?",
+    "danh_sach_tu_trong_cau": [
+      "星期日",
+      "你",
+      "想",
+      "去",
+      "哪里",
+      "玩"
+    ]
+  },
+  {
+    "id": 344,
+    "tu_vung": "星期天",
+    "pinyin_tu_vung": "xīngqītiān",
+    "nghia_tu_vung": "Chủ nhật",
+    "cau_di_kem": "星期天学生们不上学。",
+    "pinyin_cau_di_kem": "Xīngqītiān xuéshengmen bù shàngxué.",
+    "nghia_cau_di_kem": "Chủ nhật học sinh không đi học.",
+    "danh_sach_tu_trong_cau": [
+      "星期天",
+      "学生们",
+      "不",
+      "上学"
+    ]
+  },
+  {
+    "id": 345,
+    "tu_vung": "行",
+    "pinyin_tu_vung": "xíng",
+    "nghia_tu_vung": "được, ổn",
+    "cau_di_kem": "我今天有事，明天再来行吗？",
+    "pinyin_cau_di_kem": "Wǒ jīntiān yǒu shì, míngtiān zài lái xíng ma?",
+    "nghia_cau_di_kem": "Hôm nay tôi có việc, ngày mai lại đến được không?",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "今天",
+      "有",
+      "事",
+      "明天",
+      "再",
+      "来",
+      "行",
+      "吗"
+    ]
+  },
+  {
+    "id": 346,
+    "tu_vung": "休息",
+    "pinyin_tu_vung": "xiūxi",
+    "nghia_tu_vung": "nghỉ ngơi",
+    "cau_di_kem": "我今天在家休息。",
+    "pinyin_cau_di_kem": "Wǒ jīntiān zài jiā xiūxi.",
+    "nghia_cau_di_kem": "Hôm nay tôi nghỉ ngơi ở nhà.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "今天",
+      "在",
+      "家",
+      "休息"
+    ]
+  },
+  {
+    "id": 347,
+    "tu_vung": "学",
+    "pinyin_tu_vung": "xué",
+    "nghia_tu_vung": "học",
+    "cau_di_kem": "我在学汉语。",
+    "pinyin_cau_di_kem": "Wǒ zài xué Hànyǔ.",
+    "nghia_cau_di_kem": "Tôi đang học tiếng Trung.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "在",
+      "学",
+      "汉语"
+    ]
+  },
+  {
+    "id": 348,
+    "tu_vung": "学生",
+    "pinyin_tu_vung": "xuésheng",
+    "nghia_tu_vung": "học sinh",
+    "cau_di_kem": "我是王老师的学生。",
+    "pinyin_cau_di_kem": "Wǒ shì Wáng lǎoshī de xuésheng.",
+    "nghia_cau_di_kem": "Tôi là học sinh của thầy Vương.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "是",
+      "王",
+      "老师",
+      "的",
+      "学生"
+    ]
+  },
+  {
+    "id": 349,
+    "tu_vung": "学习",
+    "pinyin_tu_vung": "xuéxí",
+    "nghia_tu_vung": "học tập",
+    "cau_di_kem": "你还在学习吗？",
+    "pinyin_cau_di_kem": "Nǐ hái zài xuéxí ma?",
+    "nghia_cau_di_kem": "Bạn vẫn đang học à?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "还",
+      "在",
+      "学习",
+      "吗"
+    ]
+  },
+  {
+    "id": 350,
+    "tu_vung": "学校",
+    "pinyin_tu_vung": "xuéxiào",
+    "nghia_tu_vung": "trường học",
+    "cau_di_kem": "我的学校在北京。",
+    "pinyin_cau_di_kem": "Wǒ de xuéxiào zài Běijīng.",
+    "nghia_cau_di_kem": "Trường học của tôi ở Bắc Kinh.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "学校",
+      "在",
+      "北京"
+    ]
+  },
+  {
+    "id": 351,
+    "tu_vung": "要",
+    "pinyin_tu_vung": "yào",
+    "nghia_tu_vung": "phải, muốn",
+    "cau_di_kem": "我明天要去上班。",
+    "pinyin_cau_di_kem": "Wǒ míngtiān yào qù shàngbān.",
+    "nghia_cau_di_kem": "Ngày mai tôi phải đi làm.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "明天",
+      "要",
+      "去",
+      "上班"
+    ]
+  },
+  {
+    "id": 352,
+    "tu_vung": "爷爷",
+    "pinyin_tu_vung": "yéye",
+    "nghia_tu_vung": "ông nội",
+    "cau_di_kem": "我爷爷今年八十岁了。",
+    "pinyin_cau_di_kem": "Wǒ yéye jīnnián bāshí suì le.",
+    "nghia_cau_di_kem": "Ông nội tôi năm nay tám mươi tuổi rồi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "爷爷",
+      "今年",
+      "八十",
+      "岁",
+      "了"
+    ]
+  },
+  {
+    "id": 353,
+    "tu_vung": "也",
+    "pinyin_tu_vung": "yě",
+    "nghia_tu_vung": "cũng",
+    "cau_di_kem": "我也喜欢吃面条。",
+    "pinyin_cau_di_kem": "Wǒ yě xǐhuan chī miàntiáo.",
+    "nghia_cau_di_kem": "Tôi cũng thích ăn mì sợi.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "也",
+      "喜欢",
+      "吃",
+      "面条"
+    ]
+  },
+  {
+    "id": 354,
+    "tu_vung": "页",
+    "pinyin_tu_vung": "yè",
+    "nghia_tu_vung": "trang (sách)",
+    "cau_di_kem": "这本书有八十页。",
+    "pinyin_cau_di_kem": "Zhè běn shū yǒu bāshí yè.",
+    "nghia_cau_di_kem": "Quyển sách này có tám mươi trang.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "本",
+      "书",
+      "有",
+      "八十",
+      "页"
+    ]
+  },
+  {
+    "id": 355,
+    "tu_vung": "衣服",
+    "pinyin_tu_vung": "yīfu",
+    "nghia_tu_vung": "quần áo",
+    "cau_di_kem": "你穿这件衣服很好看。",
+    "pinyin_cau_di_kem": "Nǐ chuān zhè jiàn yīfu hěn hǎokàn.",
+    "nghia_cau_di_kem": "Bạn mặc bộ quần áo này rất đẹp.",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "穿",
+      "这",
+      "件",
+      "衣服",
+      "很",
+      "好看"
+    ]
+  },
+  {
+    "id": 356,
+    "tu_vung": "医生",
+    "pinyin_tu_vung": "yīshēng",
+    "nghia_tu_vung": "bác sĩ",
+    "cau_di_kem": "他想做一名医生。",
+    "pinyin_cau_di_kem": "Tā xiǎng zuò yī míng yīshēng.",
+    "nghia_cau_di_kem": "Anh ấy muốn làm một bác sĩ.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "想",
+      "做",
+      "一",
+      "名",
+      "医生"
+    ]
+  },
+  {
+    "id": 357,
+    "tu_vung": "旁边",
+    "pinyin_tu_vung": "pángbiān",
+    "nghia_tu_vung": "bên cạnh",
+    "cau_di_kem": "在我家的旁边。",
+    "pinyin_cau_di_kem": "Zài wǒ jiā de pángbiān.",
+    "nghia_cau_di_kem": "Ở bên cạnh nhà tôi.",
+    "danh_sach_tu_trong_cau": [
+      "在",
+      "我",
+      "家",
+      "的",
+      "旁边"
+    ]
+  },
+  {
+    "id": 358,
+    "tu_vung": "一会儿",
+    "pinyin_tu_vung": "yīhuìr",
+    "nghia_tu_vung": "một lát, chút nữa",
+    "cau_di_kem": "我一会儿要出门。",
+    "pinyin_cau_di_kem": "Wǒ yīhuìr yào chūmén.",
+    "nghia_cau_di_kem": "Lát nữa tôi phải ra ngoài.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "一会儿",
+      "要",
+      "出门"
+    ]
+  },
+  {
+    "id": 359,
+    "tu_vung": "一样",
+    "pinyin_tu_vung": "yīyàng",
+    "nghia_tu_vung": "giống nhau",
+    "cau_di_kem": "这两条裤子是一样的。",
+    "pinyin_cau_di_kem": "Zhè liǎng tiáo kùzi shì yīyàng de.",
+    "nghia_cau_di_kem": "Hai chiếc quần này giống hệt nhau.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "两",
+      "条",
+      "裤子",
+      "是",
+      "一样",
+      "的"
+    ]
+  },
+  {
+    "id": 360,
+    "tu_vung": "一边",
+    "pinyin_tu_vung": "yībiān",
+    "nghia_tu_vung": "một bên",
+    "cau_di_kem": "一边是学校，一边是超市。",
+    "pinyin_cau_di_kem": "Yībiān shì xuéxiào, yībiān shì chāoshì.",
+    "nghia_cau_di_kem": "Một bên là trường học, một bên là siêu thị.",
+    "danh_sach_tu_trong_cau": [
+      "一边",
+      "是",
+      "学校",
+      "一边",
+      "是",
+      "超市"
+    ]
+  },
+  {
+    "id": 361,
+    "tu_vung": "一点",
+    "pinyin_tu_vung": "yīdiǎn",
+    "nghia_tu_vung": "một chút",
+    "cau_di_kem": "这本书我看了一点。",
+    "pinyin_cau_di_kem": "Zhè běn shū wǒ kàn le yīdiǎn.",
+    "nghia_cau_di_kem": "Quyển sách này tôi đã xem một chút.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "本",
+      "书",
+      "我",
+      "看",
+      "了",
+      "一点"
+    ]
+  },
+  {
+    "id": 362,
+    "tu_vung": "一起",
+    "pinyin_tu_vung": "yīqǐ",
+    "nghia_tu_vung": "cùng nhau",
+    "cau_di_kem": "我和他一起去学校。",
+    "pinyin_cau_di_kem": "Wǒ hé tā yīqǐ qù xuéxiào.",
+    "nghia_cau_di_kem": "Tôi và anh ấy cùng nhau đi học.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "和",
+      "他",
+      "一起",
+      "去",
+      "学校"
+    ]
+  },
+  {
+    "id": 363,
+    "tu_vung": "一些",
+    "pinyin_tu_vung": "yīxiē",
+    "nghia_tu_vung": "một vài, một số",
+    "cau_di_kem": "我买了一些水果。",
+    "pinyin_cau_di_kem": "Wǒ mǎi le yīxiē shuǐguǒ.",
+    "nghia_cau_di_kem": "Tôi đã mua một ít hoa quả.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "买",
+      "了",
+      "一些",
+      "水果"
+    ]
+  },
+  {
+    "id": 364,
+    "tu_vung": "用",
+    "pinyin_tu_vung": "yòng",
+    "nghia_tu_vung": "dùng",
+    "cau_di_kem": "东方人用筷子吃饭。",
+    "pinyin_cau_di_kem": "Dōngfāngrén yòng kuàizi chīfàn.",
+    "nghia_cau_di_kem": "Người phương Đông dùng đũa ăn cơm.",
+    "danh_sach_tu_trong_cau": [
+      "东方人",
+      "用",
+      "筷子",
+      "吃饭"
+    ]
+  },
+  {
+    "id": 365,
+    "tu_vung": "有的",
+    "pinyin_tu_vung": "yǒude",
+    "nghia_tu_vung": "có người, có cái",
+    "cau_di_kem": "有的人不喜欢吃苹果。",
+    "pinyin_cau_di_kem": "Yǒude rén bù xǐhuan chī píngguǒ.",
+    "nghia_cau_di_kem": "Có người không thích ăn táo.",
+    "danh_sach_tu_trong_cau": [
+      "有的",
+      "人",
+      "不",
+      "喜欢",
+      "吃",
+      "苹果"
+    ]
+  },
+  {
+    "id": 366,
+    "tu_vung": "有名",
+    "pinyin_tu_vung": "yǒumíng",
+    "nghia_tu_vung": "nổi tiếng",
+    "cau_di_kem": "他在中国很有名。",
+    "pinyin_cau_di_kem": "Tā zài Zhōngguó hěn yǒumíng.",
+    "nghia_cau_di_kem": "Anh ấy rất nổi tiếng ở Trung Quốc.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "在",
+      "中国",
+      "很",
+      "有名"
+    ]
+  },
+  {
+    "id": 367,
+    "tu_vung": "有时",
+    "pinyin_tu_vung": "yǒushí",
+    "nghia_tu_vung": "có lúc, thỉnh thoảng",
+    "cau_di_kem": "我有时也会走路去学校。",
+    "pinyin_cau_di_kem": "Wǒ yǒushí yě huì zǒulù qù xuéxiào.",
+    "nghia_cau_di_kem": "Thỉnh thoảng tôi cũng đi bộ đến trường.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "有时",
+      "也",
+      "会",
+      "走路",
+      "去",
+      "学校"
+    ]
+  },
+  {
+    "id": 368,
+    "tu_vung": "有些",
+    "pinyin_tu_vung": "yǒuxiē",
+    "nghia_tu_vung": "có vài, một số",
+    "cau_di_kem": "我有一些问题想问你。",
+    "pinyin_cau_di_kem": "Wǒ yǒu yīxiē wèntí xiǎng wèn nǐ.",
+    "nghia_cau_di_kem": "Tôi có một vài câu hỏi muốn hỏi bạn.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "有",
+      "一些",
+      "问题",
+      "想",
+      "问",
+      "你"
+    ]
+  },
+  {
+    "id": 369,
+    "tu_vung": "有用",
+    "pinyin_tu_vung": "yǒuyòng",
+    "nghia_tu_vung": "hữu ích",
+    "cau_di_kem": "我觉得这本书很有用。",
+    "pinyin_cau_di_kem": "Wǒ juéde zhè běn shū hěn yǒuyòng.",
+    "nghia_cau_di_kem": "Tôi cảm thấy quyển sách này rất hữu ích.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "觉得",
+      "这",
+      "本",
+      "书",
+      "很",
+      "有用"
+    ]
+  },
+  {
+    "id": 370,
+    "tu_vung": "右手",
+    "pinyin_tu_vung": "yòushǒu",
+    "nghia_tu_vung": "tay phải",
+    "cau_di_kem": "我常用右手。",
+    "pinyin_cau_di_kem": "Wǒ cháng yòng yòushǒu.",
+    "nghia_cau_di_kem": "Tôi thường dùng tay phải.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "常",
+      "用",
+      "右手"
+    ]
+  },
+  {
+    "id": 371,
+    "tu_vung": "右边",
+    "pinyin_tu_vung": "yòubiān",
+    "nghia_tu_vung": "bên phải",
+    "cau_di_kem": "他右边的那个女生是谁？",
+    "pinyin_cau_di_kem": "Tā yòubiān de nàge nǚshēng shì shéi?",
+    "nghia_cau_di_kem": "Cô gái bên phải anh ấy là ai thế?",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "右边",
+      "的",
+      "那个",
+      "女生",
+      "是",
+      "谁"
+    ]
+  },
+  {
+    "id": 372,
+    "tu_vung": "雨",
+    "pinyin_tu_vung": "yǔ",
+    "nghia_tu_vung": "mưa",
+    "cau_di_kem": "下雨了，我们不能去打球了。",
+    "pinyin_cau_di_kem": "Xiàyǔ le, wǒmen bù néng qù dǎqiú le.",
+    "nghia_cau_di_kem": "Mưa rồi, chúng ta không đi chơi bóng được nữa rồi.",
+    "danh_sach_tu_trong_cau": [
+      "下雨",
+      "了",
+      "我们",
+      "不能",
+      "去",
+      "打球",
+      "了"
+    ]
+  },
+  {
+    "id": 373,
+    "tu_vung": "元",
+    "pinyin_tu_vung": "yuán",
+    "nghia_tu_vung": "nhân dân tệ (tệ)",
+    "cau_di_kem": "这本书三十元。",
+    "pinyin_cau_di_kem": "Zhè běn shū sānshí yuán.",
+    "nghia_cau_di_kem": "Quyển sách này ba mươi tệ.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "本",
+      "书",
+      "三十",
+      "元"
+    ]
+  },
+  {
+    "id": 374,
+    "tu_vung": "远",
+    "pinyin_tu_vung": "yuǎn",
+    "nghia_tu_vung": "xa",
+    "cau_di_kem": "家里离学校很远。",
+    "pinyin_cau_di_kem": "Jiālǐ lí xuéxiào hěn yuǎn.",
+    "nghia_cau_di_kem": "Nhà cách trường học rất xa.",
+    "danh_sach_tu_trong_cau": [
+      "家里",
+      "离",
+      "学校",
+      "很",
+      "远"
+    ]
+  },
+  {
+    "id": 375,
+    "tu_vung": "月",
+    "pinyin_tu_vung": "yuè",
+    "nghia_tu_vung": "tháng",
+    "cau_di_kem": "今天是四月十九号。",
+    "pinyin_cau_di_kem": "Jīntiān shì sì yuè shíjiǔ hào.",
+    "nghia_cau_di_kem": "Hôm nay là ngày 19 tháng 4.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "是",
+      "四",
+      "月",
+      "十九",
+      "号"
+    ]
+  },
+  {
+    "id": 376,
+    "tu_vung": "再见",
+    "pinyin_tu_vung": "zàijiàn",
+    "nghia_tu_vung": "tạm biệt",
+    "cau_di_kem": "老师再见，同学们再见。",
+    "pinyin_cau_di_kem": "Lǎoshī zàijiàn, tóngxuémen zàijiàn.",
+    "nghia_cau_di_kem": "Chào tạm biệt thầy cô, tạm biệt các bạn.",
+    "danh_sach_tu_trong_cau": [
+      "老师",
+      "再见",
+      "同学们",
+      "再见"
+    ]
+  },
+  {
+    "id": 377,
+    "tu_vung": "在",
+    "pinyin_tu_vung": "zài",
+    "nghia_tu_vung": "ở",
+    "cau_di_kem": "我的家在河内。",
+    "pinyin_cau_di_kem": "Wǒ de jiā zài Hénèi.",
+    "nghia_cau_di_kem": "Nhà tôi ở Hà Nội.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "家",
+      "在",
+      "河内"
+    ]
+  },
+  {
+    "id": 378,
+    "tu_vung": "昨天",
+    "pinyin_tu_vung": "zuótiān",
+    "nghia_tu_vung": "hôm qua",
+    "cau_di_kem": "昨天我在家做作业。",
+    "pinyin_cau_di_kem": "Zuótiān wǒ zài jiā zuò zuòyè.",
+    "nghia_cau_di_kem": "Hôm qua tôi làm bài tập ở nhà.",
+    "danh_sach_tu_trong_cau": [
+      "昨天",
+      "我",
+      "在",
+      "家",
+      "做",
+      "作业"
+    ]
+  },
+  {
+    "id": 379,
+    "tu_vung": "早",
+    "pinyin_tu_vung": "zǎo",
+    "nghia_tu_vung": "sớm",
+    "cau_di_kem": "他很早就去上课了。",
+    "pinyin_cau_di_kem": "Tā hěn zǎo jiù qù shàngkè le.",
+    "nghia_cau_di_kem": "Cậu ấy đã đi học từ rất sớm.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "很",
+      "早",
+      "就",
+      "去",
+      "上课",
+      "了"
+    ]
+  },
+  {
+    "id": 380,
+    "tu_vung": "早饭",
+    "pinyin_tu_vung": "zǎofàn",
+    "nghia_tu_vung": "bữa sáng",
+    "cau_di_kem": "你今天吃早饭了吗？",
+    "pinyin_cau_di_kem": "Nǐ jīntiān chī zǎofàn le ma?",
+    "nghia_cau_di_kem": "Hôm nay bạn ăn sáng chưa?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "今天",
+      "吃",
+      "早饭",
+      "了",
+      "吗"
+    ]
+  },
+  {
+    "id": 381,
+    "tu_vung": "早上",
+    "pinyin_tu_vung": "zǎoshang",
+    "nghia_tu_vung": "buổi sáng",
+    "cau_di_kem": "我每天早上都跑步。",
+    "pinyin_cau_di_kem": "Wǒ měitiān zǎoshang dōu pǎobù.",
+    "nghia_cau_di_kem": "Sáng nào tôi cũng chạy bộ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "每天",
+      "早上",
+      "都",
+      "跑步"
+    ]
+  },
+  {
+    "id": 382,
+    "tu_vung": "怎么",
+    "pinyin_tu_vung": "zěnme",
+    "nghia_tu_vung": "sao, tại sao",
+    "cau_di_kem": "他怎么还不回来？",
+    "pinyin_cau_di_kem": "Tā zěnme hái bù huílái?",
+    "nghia_cau_di_kem": "Sao anh ấy vẫn chưa về?",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "怎么",
+      "还",
+      "不",
+      "回来"
+    ]
+  },
+  {
+    "id": 383,
+    "tu_vung": "站",
+    "pinyin_tu_vung": "zhàn",
+    "nghia_tu_vung": "bến, nhà ga",
+    "cau_di_kem": "我在火车站等朋友。",
+    "pinyin_cau_di_kem": "Wǒ zài huǒchēzhàn děng péngyou.",
+    "nghia_cau_di_kem": "Tôi đợi bạn ở ga tàu hỏa.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "在",
+      "火车站",
+      "等",
+      "朋友"
+    ]
+  },
+  {
+    "id": 384,
+    "tu_vung": "找",
+    "pinyin_tu_vung": "zhǎo",
+    "nghia_tu_vung": "tìm",
+    "cau_di_kem": "我去图书馆找一些书。",
+    "pinyin_cau_di_kem": "Wǒ qù túshūguǎn zhǎo yīxiē shū.",
+    "nghia_cau_di_kem": "Tôi đến thư viện tìm một ít sách.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "去",
+      "图书馆",
+      "找",
+      "一些",
+      "书"
+    ]
+  },
+  {
+    "id": 385,
+    "tu_vung": "找到",
+    "pinyin_tu_vung": "zhǎodào",
+    "nghia_tu_vung": "tìm thấy",
+    "cau_di_kem": "找到包了。",
+    "pinyin_cau_di_kem": "Zhǎodào bāo le.",
+    "nghia_cau_di_kem": "Tìm thấy túi rồi.",
+    "danh_sach_tu_trong_cau": [
+      "找到",
+      "包",
+      "了"
+    ]
+  },
+  {
+    "id": 386,
+    "tu_vung": "这边",
+    "pinyin_tu_vung": "zhèbiān",
+    "nghia_tu_vung": "bên này, phía này",
+    "cau_di_kem": "这边是教学楼。",
+    "pinyin_cau_di_kem": "Zhèbiān shì jiàoxuélóu.",
+    "nghia_cau_di_kem": "Phía này là tòa nhà giảng đường.",
+    "danh_sach_tu_trong_cau": [
+      "这边",
+      "是",
+      "教学楼"
+    ]
+  },
+  {
+    "id": 387,
+    "tu_vung": "这里",
+    "pinyin_tu_vung": "zhèlǐ",
+    "nghia_tu_vung": "ở đây",
+    "cau_di_kem": "去年这里还是个学校。",
+    "pinyin_cau_di_kem": "Qùnián zhèlǐ hái shì gè xuéxiào.",
+    "nghia_cau_di_kem": "Năm ngoái ở đây vẫn là một trường học.",
+    "danh_sach_tu_trong_cau": [
+      "去年",
+      "这里",
+      "还",
+      "是",
+      "个",
+      "学校"
+    ]
+  },
+  {
+    "id": 388,
+    "tu_vung": "这些",
+    "pinyin_tu_vung": "zhèxiē",
+    "nghia_tu_vung": "những cái này",
+    "cau_di_kem": "这些都是我妹妹的东西。",
+    "pinyin_cau_di_kem": "Zhèxiē dōu shì wǒ mèimei de dōngxi.",
+    "nghia_cau_di_kem": "Những thứ này đều là đồ của em gái tôi.",
+    "danh_sach_tu_trong_cau": [
+      "这些",
+      "都",
+      "是",
+      "我",
+      "妹妹",
+      "的",
+      "东西"
+    ]
+  },
+  {
+    "id": 389,
+    "tu_vung": "着",
+    "pinyin_tu_vung": "zhe",
+    "nghia_tu_vung": "đang (trợ từ trạng thái)",
+    "cau_di_kem": "房间里的灯还开着。",
+    "pinyin_cau_di_kem": "Fángjiān lǐ de dēng hái kāi zhe.",
+    "nghia_cau_di_kem": "Đèn trong phòng vẫn đang bật.",
+    "danh_sach_tu_trong_cau": [
+      "房间",
+      "里",
+      "的",
+      "灯",
+      "还",
+      "开着"
+    ]
+  },
+  {
+    "id": 390,
+    "tu_vung": "真",
+    "pinyin_tu_vung": "zhēn",
+    "nghia_tu_vung": "thật, rất",
+    "cau_di_kem": "这件衣服真漂亮。",
+    "pinyin_cau_di_kem": "Zhè jiàn yīfu zhēn piàoliang.",
+    "nghia_cau_di_kem": "Bộ quần áo này thật đẹp.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "件",
+      "衣服",
+      "真",
+      "漂亮"
+    ]
+  },
+  {
+    "id": 391,
+    "tu_vung": "真的",
+    "pinyin_tu_vung": "zhēnde",
+    "nghia_tu_vung": "thật sự",
+    "cau_di_kem": "你说是真的吗？",
+    "pinyin_cau_di_kem": "Nǐ shuō shì zhēnde ma?",
+    "nghia_cau_di_kem": "Bạn nói là thật sao?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "说",
+      "是",
+      "真的",
+      "吗"
+    ]
+  },
+  {
+    "id": 392,
+    "tu_vung": "正好",
+    "pinyin_tu_vung": "zhènghǎo",
+    "nghia_tu_vung": "vừa khéo, đúng lúc",
+    "cau_di_kem": "今天正好也是我的生日。",
+    "pinyin_cau_di_kem": "Jīntiān zhènghǎo yě shì wǒ de shēngrì.",
+    "nghia_cau_di_kem": "Hôm nay vừa khéo cũng là sinh nhật tôi.",
+    "danh_sach_tu_trong_cau": [
+      "今天",
+      "正好",
+      "也",
+      "是",
+      "我",
+      "的",
+      "生日"
+    ]
+  },
+  {
+    "id": 393,
+    "tu_vung": "正在",
+    "pinyin_tu_vung": "zhèngzài",
+    "nghia_tu_vung": "đang",
+    "cau_di_kem": "我正在上课。",
+    "pinyin_cau_di_kem": "Wǒ zhèngzài shàngkè.",
+    "nghia_cau_di_kem": "Tôi đang lên lớp.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "正在",
+      "上课"
+    ]
+  },
+  {
+    "id": 394,
+    "tu_vung": "知道",
+    "pinyin_tu_vung": "zhīdào",
+    "nghia_tu_vung": "biết",
+    "cau_di_kem": "你知道他在哪吗？",
+    "pinyin_cau_di_kem": "Nǐ zhīdào tā zài nǎ ma?",
+    "nghia_cau_di_kem": "Bạn biết anh ấy ở đâu không?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "知道",
+      "他",
+      "在",
+      "哪",
+      "吗"
+    ]
+  },
+  {
+    "id": 395,
+    "tu_vung": "知识",
+    "pinyin_tu_vung": "zhīshi",
+    "nghia_tu_vung": "kiến thức",
+    "cau_di_kem": "这都是我学过的知识。",
+    "pinyin_cau_di_kem": "Zhè dōu shì wǒ xué guo de zhīshi.",
+    "nghia_cau_di_kem": "Đây đều là kiến thức tôi đã từng học qua.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "都",
+      "是",
+      "我",
+      "学",
+      "过",
+      "的",
+      "知识"
+    ]
+  },
+  {
+    "id": 396,
+    "tu_vung": "中",
+    "pinyin_tu_vung": "zhōng",
+    "nghia_tu_vung": "trong số",
+    "cau_di_kem": "在我们三个人中，他是最高的。",
+    "pinyin_cau_di_kem": "Zài wǒmen sān gè rén zhōng, tā shì zuì gāo de.",
+    "nghia_cau_di_kem": "Trong ba người chúng tôi, anh ấy là người cao nhất.",
+    "danh_sach_tu_trong_cau": [
+      "在",
+      "我们",
+      "三",
+      "个",
+      "人",
+      "中",
+      "他",
+      "是",
+      "最",
+      "高",
+      "的"
+    ]
+  },
+  {
+    "id": 397,
+    "tu_vung": "中国",
+    "pinyin_tu_vung": "Zhōngguó",
+    "nghia_tu_vung": "Trung Quốc",
+    "cau_di_kem": "我朋友是中国人。",
+    "pinyin_cau_di_kem": "Wǒ péngyou shì Zhōngguórén.",
+    "nghia_cau_di_kem": "Bạn tôi là người Trung Quốc.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "朋友",
+      "是",
+      "中国人"
+    ]
+  },
+  {
+    "id": 398,
+    "tu_vung": "中间",
+    "pinyin_tu_vung": "zhōngjiān",
+    "nghia_tu_vung": "ở giữa",
+    "cau_di_kem": "他站在我们中间。",
+    "pinyin_cau_di_kem": "Tā zhàn zài wǒmen zhōngjiān.",
+    "nghia_cau_di_kem": "Anh ấy đứng ở giữa chúng tôi.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "站",
+      "在",
+      "我们",
+      "中间"
+    ]
+  },
+  {
+    "id": 399,
+    "tu_vung": "中文",
+    "pinyin_tu_vung": "Zhōngwén",
+    "nghia_tu_vung": "tiếng Trung",
+    "cau_di_kem": "我在学习中文。",
+    "pinyin_cau_di_kem": "Wǒ zài xuéxí Zhōngwén.",
+    "nghia_cau_di_kem": "Tôi đang học tiếng Trung.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "在",
+      "学习",
+      "中文"
+    ]
+  },
+  {
+    "id": 400,
+    "tu_vung": "中午",
+    "pinyin_tu_vung": "zhōngwǔ",
+    "nghia_tu_vung": "buổi trưa",
+    "cau_di_kem": "你中午在哪里吃饭？",
+    "pinyin_cau_di_kem": "Nǐ zhōngwǔ zài nǎlǐ chīfàn?",
+    "nghia_cau_di_kem": "Buổi trưa bạn ăn cơm ở đâu?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "中午",
+      "在",
+      "哪里",
+      "吃饭"
+    ]
+  },
+  {
+    "id": 401,
+    "tu_vung": "中学",
+    "pinyin_tu_vung": "zhōngxué",
+    "nghia_tu_vung": "trường trung học",
+    "cau_di_kem": "这是一所中学。",
+    "pinyin_cau_di_kem": "Zhè shì yī suǒ zhōngxué.",
+    "nghia_cau_di_kem": "Đây là một trường trung học.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "是",
+      "一",
+      "所",
+      "中学"
+    ]
+  },
+  {
+    "id": 402,
+    "tu_vung": "中学生",
+    "pinyin_tu_vung": "zhōngxuéshēng",
+    "nghia_tu_vung": "học sinh trung học",
+    "cau_di_kem": "你是小学生吗？不是，我是中学生。",
+    "pinyin_cau_di_kem": "Nǐ shì xiǎoxuéshēng ma? Bù shì, wǒ shì zhōngxuéshēng.",
+    "nghia_cau_di_kem": "Bạn là học sinh tiểu học à? Không phải, tôi là học sinh trung học.",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "是",
+      "小学生",
+      "吗",
+      "不是",
+      "我",
+      "是",
+      "中学生"
+    ]
+  },
+  {
+    "id": 403,
+    "tu_vung": "重",
+    "pinyin_tu_vung": "zhòng",
+    "nghia_tu_vung": "nặng",
+    "cau_di_kem": "这些东西太重了。",
+    "pinyin_cau_di_kem": "Zhèxiē dōngxi tài zhòng le.",
+    "nghia_cau_di_kem": "Những thứ này nặng quá rồi.",
+    "danh_sach_tu_trong_cau": [
+      "这些",
+      "东西",
+      "太",
+      "重",
+      "了"
+    ]
+  },
+  {
+    "id": 404,
+    "tu_vung": "重要",
+    "pinyin_tu_vung": "zhòngyào",
+    "nghia_tu_vung": "quan trọng",
+    "cau_di_kem": "这件事情很重要。",
+    "pinyin_cau_di_kem": "Zhè jiàn shìqing hěn zhòngyào.",
+    "nghia_cau_di_kem": "Chuyện này rất quan trọng.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "件",
+      "事情",
+      "很",
+      "重要"
+    ]
+  },
+  {
+    "id": 405,
+    "tu_vung": "住",
+    "pinyin_tu_vung": "zhù",
+    "nghia_tu_vung": "sống, cư trú",
+    "cau_di_kem": "你住在哪里？",
+    "pinyin_cau_di_kem": "Nǐ zhù zài nǎlǐ?",
+    "nghia_cau_di_kem": "Bạn sống ở đâu?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "住",
+      "在",
+      "哪里"
+    ]
+  },
+  {
+    "id": 406,
+    "tu_vung": "准备",
+    "pinyin_tu_vung": "zhǔnbèi",
+    "nghia_tu_vung": "chuẩn bị",
+    "cau_di_kem": "我爸爸准备要出国。",
+    "pinyin_cau_di_kem": "Wǒ bàba zhǔnbèi yào chūguó.",
+    "nghia_cau_di_kem": "Bố tôi chuẩn bị ra nước ngoài.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "爸爸",
+      "准备",
+      "要",
+      "出国"
+    ]
+  },
+  {
+    "id": 407,
+    "tu_vung": "桌子",
+    "pinyin_tu_vung": "zhuōzi",
+    "nghia_tu_vung": "cái bàn",
+    "cau_di_kem": "这张桌子是白色的。",
+    "pinyin_cau_di_kem": "Zhè zhāng zhuōzi shì báisè de.",
+    "nghia_cau_di_kem": "Cái bàn này màu trắng.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "张",
+      "桌子",
+      "是",
+      "白色",
+      "的"
+    ]
+  },
+  {
+    "id": 408,
+    "tu_vung": "字",
+    "pinyin_tu_vung": "zì",
+    "nghia_tu_vung": "chữ viết",
+    "cau_di_kem": "他写字写得很漂亮。",
+    "pinyin_cau_di_kem": "Tā xiězì xiě de hěn piàoliang.",
+    "nghia_cau_di_kem": "Anh ấy viết chữ rất đẹp.",
+    "danh_sach_tu_trong_cau": [
+      "他",
+      "写字",
+      "写",
+      "得",
+      "很",
+      "漂亮"
+    ]
+  },
+  {
+    "id": 409,
+    "tu_vung": "子",
+    "pinyin_tu_vung": "zi",
+    "nghia_tu_vung": "hậu tố danh từ",
+    "cau_di_kem": "这个杯子是我的。",
+    "pinyin_cau_di_kem": "Zhège bēizi shì wǒ de.",
+    "nghia_cau_di_kem": "Cái cốc này là của tôi.",
+    "danh_sach_tu_trong_cau": [
+      "这个",
+      "杯子",
+      "是",
+      "我",
+      "的"
+    ]
+  },
+  {
+    "id": 410,
+    "tu_vung": "走",
+    "pinyin_tu_vung": "zǒu",
+    "nghia_tu_vung": "đi",
+    "cau_di_kem": "我们快走吧。",
+    "pinyin_cau_di_kem": "Wǒmen kuài zǒu ba.",
+    "nghia_cau_di_kem": "Chúng ta mau đi thôi.",
+    "danh_sach_tu_trong_cau": [
+      "我们",
+      "快",
+      "走",
+      "吧"
+    ]
+  },
+  {
+    "id": 411,
+    "tu_vung": "走路",
+    "pinyin_tu_vung": "zǒulù",
+    "nghia_tu_vung": "đi bộ",
+    "cau_di_kem": "我的车坏了，要走路去上课。",
+    "pinyin_cau_di_kem": "Wǒ de chē huài le, yào zǒulù qù shàngkè.",
+    "nghia_cau_di_kem": "Xe tôi hỏng rồi, phải đi bộ đi học.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "的",
+      "车",
+      "坏",
+      "了",
+      "要",
+      "走路",
+      "去",
+      "上课"
+    ]
+  },
+  {
+    "id": 412,
+    "tu_vung": "最",
+    "pinyin_tu_vung": "zuì",
+    "nghia_tu_vung": "nhất",
+    "cau_di_kem": "我最喜欢吃中国菜。",
+    "pinyin_cau_di_kem": "Wǒ zuì xǐhuan chī Zhōngguó cài.",
+    "nghia_cau_di_kem": "Tôi thích ăn món Trung Quốc nhất.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "最",
+      "喜欢",
+      "吃",
+      "中国",
+      "菜"
+    ]
+  },
+  {
+    "id": 413,
+    "tu_vung": "最好",
+    "pinyin_tu_vung": "zuìhǎo",
+    "nghia_tu_vung": "tốt nhất",
+    "cau_di_kem": "这是最好的办法。",
+    "pinyin_cau_di_kem": "Zhè shì zuì hǎo de bànfǎ.",
+    "nghia_cau_di_kem": "Đây là cách tốt nhất.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "是",
+      "最好",
+      "的",
+      "办法"
+    ]
+  },
+  {
+    "id": 414,
+    "tu_vung": "最后",
+    "pinyin_tu_vung": "zuìhòu",
+    "nghia_tu_vung": "cuối cùng",
+    "cau_di_kem": "这是课本的最后一课。",
+    "pinyin_cau_di_kem": "Zhè shì kèběn de zuìhòu yī kè.",
+    "nghia_cau_di_kem": "Đây là bài học cuối cùng của sách giáo khoa.",
+    "danh_sach_tu_trong_cau": [
+      "这",
+      "是",
+      "课本",
+      "的",
+      "最后",
+      "一",
+      "课"
+    ]
+  },
+  {
+    "id": 415,
+    "tu_vung": "昨天",
+    "pinyin_tu_vung": "zuótiān",
+    "nghia_tu_vung": "hôm qua",
+    "cau_di_kem": "昨天你跟他去王老师家，是吗？",
+    "pinyin_cau_di_kem": "Zuótiān nǐ gēn tā qù Wáng lǎoshī jiā, shì ma?",
+    "nghia_cau_di_kem": "Hôm qua bạn đi cùng anh ấy đến nhà thầy Vương phải không?",
+    "danh_sach_tu_trong_cau": [
+      "昨天",
+      "你",
+      "跟",
+      "他",
+      "去",
+      "王",
+      "老师",
+      "家",
+      "是吗"
+    ]
+  },
+  {
+    "id": 416,
+    "tu_vung": "左手",
+    "pinyin_tu_vung": "zuǒshǒu",
+    "nghia_tu_vung": "tay trái",
+    "cau_di_kem": "我用左手写字。",
+    "pinyin_cau_di_kem": "Wǒ yòng zuǒshǒu xiězì.",
+    "nghia_cau_di_kem": "Tôi dùng tay trái viết chữ.",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "用",
+      "左手",
+      "写字"
+    ]
+  },
+  {
+    "id": 417,
+    "tu_vung": "坐",
+    "pinyin_tu_vung": "zuò",
+    "nghia_tu_vung": "ngồi",
+    "cau_di_kem": "我能坐这儿吗？",
+    "pinyin_cau_di_kem": "Wǒ néng zuò zhèr ma?",
+    "nghia_cau_di_kem": "Tôi có thể ngồi đây không?",
+    "danh_sach_tu_trong_cau": [
+      "我",
+      "能",
+      "坐",
+      "这儿",
+      "吗"
+    ]
+  },
+  {
+    "id": 418,
+    "tu_vung": "坐下",
+    "pinyin_tu_vung": "zuòxià",
+    "nghia_tu_vung": "ngồi xuống",
+    "cau_di_kem": "我们坐下喝杯茶吧。",
+    "pinyin_cau_di_kem": "Wǒmen zuòxià hē bēi chá ba.",
+    "nghia_cau_di_kem": "Chúng ta ngồi xuống uống chén trà nhé.",
+    "danh_sach_tu_trong_cau": [
+      "我们",
+      "坐下",
+      "喝",
+      "杯",
+      "茶",
+      "吧"
+    ]
+  },
+  {
+    "id": 419,
+    "tu_vung": "做",
+    "pinyin_tu_vung": "zuò",
+    "nghia_tu_vung": "làm",
+    "cau_di_kem": "你做什么工作？",
+    "pinyin_cau_di_kem": "Nǐ zuò shénme gōngzuò?",
+    "nghia_cau_di_kem": "Bạn làm công việc gì?",
+    "danh_sach_tu_trong_cau": [
+      "你",
+      "做",
+      "什么",
+      "工作"
+    ]
+}]
+
