@@ -119,6 +119,48 @@ body.sound-muted .sound:hover{
  color:#7c6770
 }
 
+/* Trạng thái đang chọn H/V (tự động nhường khi thẻ mở full bằng ↑) */
+body.hide-zh .word:not(.revealed) .hanzi,
+body.hide-zh .word:not(.revealed) .pinyin,
+body.hide-zh .step-reader:not(.revealed) .step-hanzi-large,
+body.hide-zh .step-reader:not(.revealed) .pinyin,
+body.hide-zh .solo-hanzi,
+body.hide-zh .solo-right-hint:not(.show) .pinyin,
+body.hide-zh .yt-single:not(.full-reveal) .yt-hanzi,
+body.hide-zh .yt-single:not(.full-reveal) .yt-pinyin,
+body.hide-zh .yt-single:not(.full-reveal) .yt-sentence-zh,
+body.hide-zh .yt-single:not(.full-reveal) .yt-sentence-py,
+body.hide-zh .yt-single:not(.full-reveal) .yt-tokens,
+body.hide-zh .yt-single:not(.full-reveal) .yt-token-zh,
+body.hide-zh .yt-single:not(.full-reveal) .yt-token-py{
+ display:none !important
+}
+body.hide-vi .word:not(.revealed) .meaning,
+body.hide-vi .word:not(.revealed) .mnemonic-box,
+body.hide-vi .step-reader:not(.revealed) .meaning,
+body.hide-vi .step-reader:not(.revealed) .mnemonic-box,
+body.hide-vi .solo-right-hint:not(.show) .meaning,
+body.hide-vi .solo-right-hint:not(.show) .mnemonic-box,
+body.hide-vi .yt-single:not(.full-reveal) .yt-meaning,
+body.hide-vi .yt-single:not(.full-reveal) .yt-sentence-vi,
+body.hide-vi .yt-single:not(.full-reveal) .yt-token-vi,
+body.hide-vi .detailpanel{
+ display:none !important
+}
+body.hide-zh .solo-hanzi-box.zh-hidden-placeholder::before{
+ content:"(Đã ẩn chữ Hán — bấm ♫ để nghe)";
+ font-size:15px;
+ color:var(--muted);
+ font-weight:600;
+ padding:8px 4px
+}
+.btn.lang-off{
+ background:#f6eef1;
+ border-color:#e3cfd7;
+ color:#9c8890;
+ text-decoration:line-through
+}
+
 .wrap{
  width:100%;
  max-width:1060px;
@@ -467,7 +509,7 @@ body.sound-muted .sound:hover{
 .detailpanel .vocab{display:flex;flex-wrap:wrap;gap:6px}
 .vocabitem{background:#fffdfd;border:1px solid #f1dce4;padding:4px 8px;border-radius:7px}
 
-/* Chế độ Từ vựng ngoài (m.json) — hiện từng từ một */
+/* Chế độ Từ vựng ngoài (m.json) */
 .yt-single{
  background:var(--paper);
  border:1px solid var(--line);
@@ -477,6 +519,10 @@ body.sound-muted .sound:hover{
  display:flex;
  flex-direction:column;
  gap:16px
+}
+.yt-single.full-reveal{
+ border-color:#e2b3c6;
+ box-shadow:0 12px 30px rgba(200,109,136,.13)
 }
 .yt-single-head{
  display:flex;
@@ -526,14 +572,6 @@ body.sound-muted .sound:hover{
  font-size:16px;
  font-weight:650;
  color:#4d3d44
-}
-.yt-id{
- font-size:12px;
- color:var(--muted);
- background:#fdf6f8;
- border:1px solid var(--line);
- border-radius:999px;
- padding:4px 10px
 }
 .yt-sentence{
  background:#fff8fa;
@@ -1000,7 +1038,7 @@ body.sound-muted .sound:hover{
      <button class="mode-btn" id="modeYt" role="tab" aria-selected="false">📚 Từ vựng ngoài</button>
     </div>
    </div>
-   <p id="lessonDesc">[↑] hiện pinyin, nghĩa &amp; cách nhớ · [↓] ẩn · [←][→] chuyển từ.</p>
+   <p id="lessonDesc">[↑] hiện full · [↓] về trạng thái H/V · [←][→] chuyển từ.</p>
   </section>
   <div class="toolbar">
    <div class="lesson-col" id="lessonCol">
@@ -1025,14 +1063,16 @@ body.sound-muted .sound:hover{
    <span class="count" id="count"></span>
    <button class="btn" id="importYtBtn" style="display:none">＋ Nhập m.json</button>
    <input class="fileinput" type="file" id="ytFileInput" accept=".json,application/json">
-   <button class="btn" id="toggleAllReveal" title="Hiện hoặc ẩn toàn bộ Pinyin, Nghĩa & Cách nhớ">👁 Hiện tất cả</button>
+   <button class="btn" id="toggleZhBtn" type="button" aria-pressed="true" title="Bật/tắt hiển thị tiếng Hán & Pinyin (Phím H)">漢 Hán</button>
+   <button class="btn" id="toggleViBtn" type="button" aria-pressed="true" title="Bật/tắt hiển thị nghĩa tiếng Việt (Phím V)">🇻🇳 Việt</button>
+   <button class="btn" id="toggleAllReveal" title="Hiện hoặc ẩn toàn bộ dữ liệu">👁 Hiện tất cả</button>
    <button class="btn" id="readAll">▶ Đọc bài</button>
   </div>
  </div>
  <div class="cards-scroll" id="cardsScroll">
   <section class="cards" id="cards"></section>
  </div>
- <div class="footer">❀ 中文阅读室 · [↑] Hiện pinyin, nghĩa &amp; cách nhớ · [↓] Ẩn · [←][→] Chuyển từ · [M] Tiếng ✿</div>
+ <div class="footer">❀ 中文阅读室 · [↑] Hiện full · [↓] Về H/V · [←][→] Chuyển từ · [H] Hán · [V] Việt · [M] Tiếng ✿</div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
@@ -1044,8 +1084,12 @@ let current=0, mode='scroll', allRevealed=false;
 let speechQueue=[], queueIndex=0, isDropdownOpen=false, toastTimer=null, isReadingSequence=false, cachedVoices=[];
 
 let isSoundMuted=false;
+let showZh=true;
+let showVi=true;
 try{
  isSoundMuted=localStorage.getItem('zh_reader_muted')==='1';
+ if(localStorage.getItem('zh_reader_show_zh')==='0')showZh=false;
+ if(localStorage.getItem('zh_reader_show_vi')==='0')showVi=false;
 }catch(_){}
 
 let scrollFocusedIdx=0;
@@ -1061,11 +1105,47 @@ let quizAdvanceTimer=null;
 let ytItems=null;
 let ytIdx=0;
 let ytSelectedToken='';
+let ytFullReveal=false;
 
 const $=id=>document.getElementById(id);
 function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function getPinyin(item){return item?.pinyin ?? item?.pynin ?? "";}
 function getMnemonic(item){return item?.['gợi ý cách nhớ'] || 'Chưa có gợi ý cách nhớ.';}
+
+function updateLangUI(){
+ document.body.classList.toggle('hide-zh',!showZh);
+ document.body.classList.toggle('hide-vi',!showVi);
+ const zhBtn=$('toggleZhBtn');
+ const viBtn=$('toggleViBtn');
+ if(zhBtn){
+  zhBtn.classList.toggle('lang-off',!showZh);
+  zhBtn.setAttribute('aria-pressed',String(showZh));
+  zhBtn.textContent=showZh?'漢 Hán':'漢 Ẩn Hán';
+ }
+ if(viBtn){
+  viBtn.classList.toggle('lang-off',!showVi);
+  viBtn.setAttribute('aria-pressed',String(showVi));
+  viBtn.textContent=showVi?'🇻🇳 Việt':'🇻🇳 Ẩn Việt';
+ }
+ const soloBox=$('soloHanziBox');
+ if(soloBox){
+  soloBox.classList.toggle('zh-hidden-placeholder',!showZh);
+ }
+}
+
+function toggleZh(announce=true){
+ showZh=!showZh;
+ try{localStorage.setItem('zh_reader_show_zh',showZh?'1':'0');}catch(_){}
+ updateLangUI();
+ if(announce)showToast(showZh?'漢 Đã bật hiển thị tiếng Hán & Pinyin':'漢 Đã ẩn tiếng Hán & Pinyin');
+}
+
+function toggleVi(announce=true){
+ showVi=!showVi;
+ try{localStorage.setItem('zh_reader_show_vi',showVi?'1':'0');}catch(_){}
+ updateLangUI();
+ if(announce)showToast(showVi?'🇻🇳 Đã bật hiển thị tiếng Việt':'🇻🇳 Đã ẩn tiếng Việt');
+}
 
 function lookupTokenInfo(token){
  const key=String(token||'').trim();
@@ -1316,15 +1396,15 @@ function updateHeaderTexts(){
  }
 
  if(mode==='yt'){
-  $('lessonDesc').textContent='Hiển thị từng từ một. Bấm vào từng từ trong câu để nghe và hiện pinyin + nghĩa.';
+  $('lessonDesc').textContent='[↑] hiện full · [↓] về trạng thái H/V · [←][→] chuyển từ · bấm từ trong câu để nghe.';
  }else if(!hasItems){
   $('lessonDesc').textContent='Bài học này chưa có dữ liệu. Hãy nhập file JSON của bài tương ứng để bắt đầu.';
  }else if(mode==='scroll'){
-  $('lessonDesc').textContent='[↑] hiện pinyin, nghĩa & cách nhớ · [↓] ẩn · [←][→] chuyển từ.';
+  $('lessonDesc').textContent='[↑] hiện full · [↓] về trạng thái H/V · [←][→] chuyển từ.';
  }else if(mode==='step'){
-  $('lessonDesc').textContent='[↑] hiện pinyin, nghĩa & cách nhớ bên phải · [↓] ẩn · [←][→] chuyển từ.';
+  $('lessonDesc').textContent='[↑] hiện full bên phải · [↓] về trạng thái H/V · [←][→] chuyển từ.';
  }else{
-  $('lessonDesc').textContent='Gõ Pinyin (có dấu, số thanh ni3 hao3 hoặc không dấu). [↑] hiện pinyin, nghĩa & cách nhớ bên phải · [↓] ẩn.';
+  $('lessonDesc').textContent='Gõ Pinyin (có dấu, số thanh ni3 hao3 hoặc không dấu). [↑] hiện full gợi ý · [↓] về trạng thái H/V.';
  }
 
  const isReadingMode=(mode==='scroll' || mode==='step');
@@ -1370,6 +1450,7 @@ function setMode(newMode){
  scrollFocusedIdx=0;
  ytIdx=0;
  ytSelectedToken='';
+ ytFullReveal=false;
  if(mode==='quiz')resetQuizSession(false);
  if(mode==='yt' && ytItems===null)autoLoadYtJson();
  updateHeaderTexts();
@@ -1467,6 +1548,14 @@ function setStepCardRevealed(show){
  card.classList.toggle('revealed',stepRevealed);
 }
 
+function setYtFullReveal(show){
+ ytFullReveal=Boolean(show);
+ const card=$('ytCard');
+ if(card)card.classList.toggle('full-reveal',ytFullReveal);
+ const showBtn=$('ytShowFullBtn');
+ if(showBtn)showBtn.classList.toggle('active-toggle',ytFullReveal);
+}
+
 function setQuizHintState(show){
  const hintBtn=$('soloHintBtn');
  const hintBox=$('soloRightHint');
@@ -1493,7 +1582,7 @@ function renderScrollCards(items){
   <div class="word-split">
    <div class="word-left">
     <div class="hanzi-row">
-     <div class="hanzi" role="button" tabindex="0" title="Bấm hoặc nhấn [↑] để hiện pinyin, nghĩa &amp; cách nhớ, [↓] để ẩn">${escapeHtml(x['hán tự'])}</div>
+     <div class="hanzi" role="button" tabindex="0" title="Bấm hoặc nhấn [↑] để hiện full, [↓] để về trạng thái H/V">${escapeHtml(x['hán tự'])}</div>
      <button class="sound" title="Nghe phát âm" aria-label="Nghe ${escapeHtml(x['hán tự'])}" data-say="${escapeHtml(x['hán tự'])}">♫</button>
     </div>
     <div class="details">
@@ -1563,8 +1652,8 @@ function renderStepCard(items){
    <div class="step-reader-head">
     <span class="step-badge">Từ ${stepIdx+1} / ${filtered.length}</span>
     <div class="step-nav-btns">
-     <button class="btn" id="stepShowBtn" type="button" title="Phím mũi tên Lên (↑)">↑ Hiện gợi ý</button>
-     <button class="btn" id="stepHideBtn" type="button" title="Phím mũi tên Xuống (↓)">↓ Ẩn gợi ý</button>
+     <button class="btn" id="stepShowBtn" type="button" title="Phím mũi tên Lên (↑)">↑ Hiện full</button>
+     <button class="btn" id="stepHideBtn" type="button" title="Phím mũi tên Xuống (↓)">↓ Về H/V</button>
      <button class="btn" id="stepPrevBtn" ${stepIdx===0?'disabled':''}>← Trước</button>
      <button class="btn" id="stepNextBtn" ${stepIdx===filtered.length-1?'disabled':''}>Sau →</button>
     </div>
@@ -1572,7 +1661,7 @@ function renderStepCard(items){
    <div class="step-grid">
     <div class="step-left">
      <div class="hanzi-row">
-      <div class="step-hanzi-large" id="stepHanzi" role="button" tabindex="0" title="Bấm hoặc nhấn [↑] để hiện gợi ý bên phải, [↓] để ẩn">${escapeHtml(x['hán tự'])}</div>
+      <div class="step-hanzi-large" id="stepHanzi" role="button" tabindex="0" title="Bấm hoặc nhấn [↑] để hiện full bên phải, [↓] để về H/V">${escapeHtml(x['hán tự'])}</div>
       <button class="sound" id="stepSoundBtn" title="Nghe phát âm" aria-label="Nghe ${escapeHtml(x['hán tự'])}">♫</button>
      </div>
      <div class="details">
@@ -1683,7 +1772,7 @@ function renderSoloQuiz(items){
    <div class="progress-track"><div class="progress-fill" style="width:${percent}%"></div></div>
    <div class="solo-grid">
     <div class="solo-stage">
-     <div class="solo-hanzi-box">
+     <div class="solo-hanzi-box ${showZh?'':'zh-hidden-placeholder'}" id="soloHanziBox">
       <span class="solo-hanzi">${escapeHtml(currentItem['hán tự'])}</span>
       <button class="sound" id="soloSoundBtn" title="Nghe phát âm" aria-label="Nghe ${escapeHtml(currentItem['hán tự'])}">♫</button>
      </div>
@@ -1692,7 +1781,7 @@ function renderSoloQuiz(items){
      </div>
      <div class="solo-status" id="soloStatus"></div>
      <div class="solo-bottom-actions">
-      <button class="btn" id="soloHintBtn" type="button" title="Nhấn phím Lên (↑) để hiện gợi ý bên phải, Xuống (↓) để ẩn">💡 ${quizShowHint?'Ẩn gợi ý (↓)':'Hiện gợi ý (↑)'}</button>
+      <button class="btn" id="soloHintBtn" type="button" title="Nhấn phím Lên (↑) để hiện full gợi ý, Xuống (↓) để về H/V">💡 ${quizShowHint?'Ẩn gợi ý (↓)':'Hiện gợi ý (↑)'}</button>
       <button class="btn" id="soloSkipBtn" type="button">Bỏ qua →</button>
      </div>
     </div>
@@ -1701,7 +1790,7 @@ function renderSoloQuiz(items){
      <div class="meaning">${escapeHtml(currentItem['nghĩa'])}</div>
      <div class="mnemonic-box"><strong>Gợi ý cách nhớ:</strong> ${escapeHtml(mn)}</div>
     </div>
-    <div class="solo-hint-placeholder">Nhấn [↑] hoặc bấm “Hiện gợi ý” để xem Pinyin, Nghĩa &amp; Cách nhớ bên phải</div>
+    <div class="solo-hint-placeholder">Nhấn [↑] để hiện full gợi ý · [↓] để về trạng thái H/V</div>
    </div>
   </div>
  `;
@@ -1798,10 +1887,12 @@ function renderYouTubeMode(){
  ` : '';
 
  $('cards').innerHTML=`
-  <article class="yt-single">
+  <article class="yt-single ${ytFullReveal?'full-reveal':''}" id="ytCard">
    <div class="yt-single-head">
     <span class="step-badge">Từ ${ytIdx+1} / ${filtered.length} · #${escapeHtml(x.id ?? ytIdx+1)}</span>
     <div class="step-nav-btns">
+     <button class="btn ${ytFullReveal?'active-toggle':''}" id="ytShowFullBtn" type="button" title="Phím mũi tên Lên (↑)">↑ Hiện full</button>
+     <button class="btn" id="ytHideFullBtn" type="button" title="Phím mũi tên Xuống (↓)">↓ Về H/V</button>
      ${hasQuery ? '<button class="btn" id="ytClearFilterBtn" type="button">↺ Xóa lọc</button>' : ''}
      <button class="btn" id="ytPrevBtn" ${ytIdx===0?'disabled':''}>← Trước</button>
      <button class="btn" id="ytNextBtn" ${ytIdx===filtered.length-1?'disabled':''}>Sau →</button>
@@ -1828,6 +1919,8 @@ function renderYouTubeMode(){
   </article>
  `;
 
+ $('ytShowFullBtn')?.addEventListener('click',()=>setYtFullReveal(true));
+ $('ytHideFullBtn')?.addEventListener('click',()=>setYtFullReveal(false));
  $('ytHanzi')?.addEventListener('click',()=>play(x.tu_vung));
  $('ytSayWord')?.addEventListener('click',()=>play(x.tu_vung));
  $('ytSaySent')?.addEventListener('click',()=>play(x.cau_di_kem));
@@ -1835,13 +1928,14 @@ function renderYouTubeMode(){
   $('search').value='';
   ytIdx=0;
   ytSelectedToken='';
+  ytFullReveal=false;
   renderYouTubeMode();
  });
  $('ytPrevBtn')?.addEventListener('click',()=>{
-  if(ytIdx>0){ytIdx--;ytSelectedToken='';renderYouTubeMode();}
+  if(ytIdx>0){ytIdx--;ytSelectedToken='';ytFullReveal=false;renderYouTubeMode();}
  });
  $('ytNextBtn')?.addEventListener('click',()=>{
-  if(ytIdx<filtered.length-1){ytIdx++;ytSelectedToken='';renderYouTubeMode();}
+  if(ytIdx<filtered.length-1){ytIdx++;ytSelectedToken='';ytFullReveal=false;renderYouTubeMode();}
  });
  $('cards').querySelectorAll('.yt-token').forEach(btn=>btn.addEventListener('click',()=>{
   const tok=btn.dataset.tok||'';
@@ -1858,6 +1952,7 @@ function renderYouTubeMode(){
   if(!ytSelectedToken)return;
   $('search').value=ytSelectedToken;
   ytIdx=0;
+  ytFullReveal=false;
   renderYouTubeMode();
  });
  $('ytTokenCloseBtn')?.addEventListener('click',()=>{
@@ -1903,13 +1998,29 @@ document.addEventListener('keydown',e=>{
   toggleGlobalMute(true);
   return;
  }
+ if(key==='h'){
+  e.preventDefault();
+  toggleZh(true);
+  return;
+ }
+ if(key==='v'){
+  e.preventDefault();
+  toggleVi(true);
+  return;
+ }
 
  if(e.key==='ArrowUp' || e.key==='ArrowDown'){
-  const showHint=(e.key==='ArrowUp');
+  const showFull=(e.key==='ArrowUp');
+  if(mode==='yt'){
+   if(!$('ytCard'))return;
+   e.preventDefault();
+   setYtFullReveal(showFull);
+   return;
+  }
   if(mode==='step'){
    if(!$('stepCard'))return;
    e.preventDefault();
-   setStepCardRevealed(showHint);
+   setStepCardRevealed(showFull);
    return;
   }
   if(mode==='scroll'){
@@ -1917,7 +2028,9 @@ document.addEventListener('keydown',e=>{
    if(!cards.length)return;
    e.preventDefault();
    const idx=Math.max(0,Math.min(scrollFocusedIdx,cards.length-1));
-   setScrollCardRevealed(cards[idx],showHint);
+   if(!showFull)allRevealed=false;
+   setScrollCardRevealed(cards[idx],showFull);
+   $('toggleAllReveal').textContent=allRevealed?'🙈 Ẩn tất cả':'👁 Hiện tất cả';
    return;
   }
  }
@@ -1932,6 +2045,7 @@ document.addEventListener('keydown',e=>{
     e.preventDefault();
     ytIdx=nextIdx;
     ytSelectedToken='';
+    ytFullReveal=false;
     renderYouTubeMode();
    }
   }else if(mode==='step'){
@@ -1985,12 +2099,15 @@ async function autoLoadYtJson(){
    ytItems=parsed;
    ytIdx=0;
    ytSelectedToken='';
+   ytFullReveal=false;
    if(mode==='yt')renderYouTubeMode();
   }
  }catch(_){}
 }
 
 $('globalMuteBtn').addEventListener('click',()=>toggleGlobalMute(true));
+$('toggleZhBtn').addEventListener('click',()=>toggleZh(true));
+$('toggleViBtn').addEventListener('click',()=>toggleVi(true));
 $('modeScroll').addEventListener('click',()=>setMode('scroll'));
 $('modeStep').addEventListener('click',()=>setMode('step'));
 $('modeQuiz').addEventListener('click',()=>setMode('quiz'));
@@ -2024,6 +2141,7 @@ $('search').addEventListener('input',()=>{
  stepRevealed=false;
  ytIdx=0;
  ytSelectedToken='';
+ ytFullReveal=false;
  renderCards();
 });
 $('speed').addEventListener('input',e=>{
@@ -2048,6 +2166,7 @@ $('ytFileInput').addEventListener('change',async e=>{
   ytItems=parsed;
   ytIdx=0;
   ytSelectedToken='';
+  ytFullReveal=false;
   renderYouTubeMode();
   showToast(`Đã tải ${parsed.length} từ từ ${file.name}.`);
  }catch(err){showToast('Không đọc được m.json: '+err.message);}
@@ -2055,6 +2174,7 @@ $('ytFileInput').addEventListener('change',async e=>{
 });
 
 updateMuteUI();
+updateLangUI();
 renderLessons();
 selectLesson(0);
 autoLoadLessonFiles();
